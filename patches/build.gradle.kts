@@ -27,7 +27,7 @@ group = "app.morphe"
 patches {
     about {
         // Pull request builds pass -PpatchesName to tell test builds apart from releases.
-        name = providers.gradleProperty("patchesName").getOrElse("G Tube Patches")
+        name = "G Tube Patches"
         description = "Patches for G Tube (fork of Morphe Patches)"
         source = "git@github.com:geeenzee/G-Tube-Patches.git"
         author = "geeenzee"
