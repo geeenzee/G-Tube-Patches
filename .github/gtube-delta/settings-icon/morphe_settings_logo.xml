@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- G Tube settings logo: gradient G (owner choice 2026-12-21, replaces Morphe M). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path
+        android:strokeWidth="64"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M423,175 A180,180 0 1,0 423,337 L423,269 L286,269">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="83"
+                android:startY="256"
+                android:endX="429"
+                android:endY="256"
+                android:type="linear">
+                <item android:offset="0" android:color="#7C3AED" />
+                <item android:offset="1" android:color="#2563EB" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
