@@ -1,0 +1,182 @@
+name: Sync Morphe patches (draft only)
+
+# Auto-sync G Tube Patches from upstream MorpheApp/morphe-patches.
+# Safety rules (owner-approved 2026-12-21):
+#  - If upstream patches require a newer patcher than G Tube ships
+#    (GTUBE_PATCHER_VERSION), the run FAILS before changing anything:
+#    no build, no release. Update G Tube first, patches follow.
+#  - Our delta (SponsorBlock default off) must re-apply cleanly and
+#    verify, otherwise the run fails. Nothing is silently overwritten.
+#  - The result is a DRAFT release only. Publishing needs the owner's
+#    separate ACC after a phone patch test.
+
+on:
+  schedule:
+    # Daily 03:17 UTC = 10:17 WIB.
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Rebuild draft even if upstream base is unchanged'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-morphe
+  cancel-in-progress: false
+
+env:
+  UPSTREAM_REPO: MorpheApp/morphe-patches
+  # Patcher version inside the current G Tube release (2.0.0).
+  # Raise this only together with a G Tube release that ships it.
+  GTUBE_PATCHER_VERSION: '2.9.1'
+  STATE_FILE: .github/gtube-upstream-base.txt
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check upstream latest release vs our base
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          LATEST=$(gh api "repos/${UPSTREAM_REPO}/releases/latest" --jq .tag_name)
+          BASE=$(tr -d '[:space:]' < "$STATE_FILE")
+          echo "upstream latest: $LATEST | our base: $BASE"
+          echo "latest=$LATEST" >> "$GITHUB_OUTPUT"
+          echo "base=$BASE" >> "$GITHUB_OUTPUT"
+          if [ "$LATEST" = "$BASE" ] && [ "${{ inputs.force }}" != "true" ]; then
+            echo "Sudah sinkron, tidak ada yang dikerjakan." >> "$GITHUB_STEP_SUMMARY"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Fetch upstream release tree
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git remote add upstream "https://github.com/${UPSTREAM_REPO}.git" || true
+          git fetch --depth 1 upstream "refs/tags/${{ steps.check.outputs.latest }}:refs/tags/upstream-latest"
+
+      - name: Version-pair gate (patcher-required vs G Tube)
+        if: steps.check.outputs.changed == 'true'
+        id: gate
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/upstream-meta
+          git show upstream-latest:gradle/libs.versions.toml > /tmp/upstream-meta/libs.versions.toml
+          REQUIRED=$(python3 .github/scripts/gtube_sync.py patcher-version /tmp/upstream-meta/libs.versions.toml)
+          echo "required=$REQUIRED" >> "$GITHUB_OUTPUT"
+          # Fails the run (exit 2) if upstream needs a newer patcher than
+          # G Tube ships. Nothing has been modified or built at this point.
+          python3 .github/scripts/gtube_sync.py gate "$REQUIRED" "$GTUBE_PATCHER_VERSION"
+
+      - name: Apply upstream tree + our delta
+        if: steps.check.outputs.changed == 'true'
+        id: apply
+        run: |
+          set -euo pipefail
+          # Preserve our sync machinery across the tree replacement.
+          cp -r .github/workflows /tmp/gtube-workflows
+          cp .github/scripts/gtube_sync.py /tmp/gtube_sync.py
+          git checkout upstream-latest -- .
+          # Remove files upstream deleted since our base (tree replace):
+          git ls-tree -r --name-only upstream-latest | sort > /tmp/upstream-files.txt
+          git ls-files | sort > /tmp/our-files.txt
+          comm -23 /tmp/our-files.txt /tmp/upstream-files.txt \
+            | grep -v '^\.github/workflows/' \
+            | grep -v '^\.github/scripts/gtube_sync.py$' \
+            | grep -v '^\.github/gtube-upstream-base.txt$' \
+            | xargs -r git rm -q --ignore-unmatch --
+          mkdir -p .github/workflows .github/scripts
+          cp /tmp/gtube-workflows/*.yml .github/workflows/
+          cp /tmp/gtube_sync.py .github/scripts/gtube_sync.py
+          # Our delta; fails loudly on upstream shape change/conflict.
+          python3 .github/scripts/gtube_sync.py apply-sponsorblock-off .
+          NEW_VERSION=$(python3 .github/scripts/gtube_sync.py bump-version gradle.properties)
+          echo "new_version=$NEW_VERSION" >> "$GITHUB_OUTPUT"
+          echo "${{ steps.check.outputs.latest }}" > "$STATE_FILE"
+          git add -A
+          git status --short | head -50
+
+      - name: Set up JDK 21
+        if: steps.check.outputs.changed == 'true'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Cache Gradle
+        if: steps.check.outputs.changed == 'true'
+        uses: burrunan/gradle-cache-action@v3
+
+      - name: Build patches bundle
+        if: steps.check.outputs.changed == 'true'
+        env:
+          MORPHE_SIGNING_KEY: ${{ secrets.MORPHE_SIGNING_KEY }}
+        run: |
+          set -euo pipefail
+          chmod +x ./gradlew
+          ./gradlew :patches:generatePatchesList --no-daemon
+          ./gradlew :patches:buildAndroid --no-daemon
+          ls -lh patches/build/libs/
+          # Re-verify our delta survived the build inputs untouched.
+          python3 .github/scripts/gtube_sync.py verify-sponsorblock-off .
+
+      - name: Prepare draft assets
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          V="${{ steps.apply.outputs.new_version }}"
+          MPP=$(find patches/build/libs -name '*.mpp' | head -1)
+          test -n "$MPP"
+          cp "$MPP" "G-Tube-Patches-${V}.mpp"
+          cp patches-list.json "G-Tube-Patches-${V}-patches-list.json"
+          sha256sum "G-Tube-Patches-${V}.mpp"
+          ls -lh "G-Tube-Patches-${V}"*
+
+      - name: Commit sync to main
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "geeenzee"
+          git config user.email "geeenzee@users.noreply.github.com"
+          git add -A
+          git commit -m "Sync Morphe Patches ${{ steps.check.outputs.latest }} (SponsorBlock off, patcher-required ${{ steps.gate.outputs.required }} <= G Tube ${GTUBE_PATCHER_VERSION})"
+          git push origin HEAD:main
+
+      - name: Create DRAFT release (owner ACC still required)
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          V="${{ steps.apply.outputs.new_version }}"
+          cat > /tmp/draft-notes.md <<EOF
+          ## G Tube Patches ${V} (DRAFT — belum rilis)
+
+          Sync otomatis dari Morphe Patches ${{ steps.check.outputs.latest }}.
+          - Patcher-required: ${{ steps.gate.outputs.required }} (G Tube 2.0.0 membawa patcher ${GTUBE_PATCHER_VERSION} — pasangan versi aman)
+          - SponsorBlock: off by default (delta kita, terverifikasi di build)
+          - GPL-3.0, based on MorpheApp/morphe-patches.
+
+          **Menunggu ACC Achmad**: tes patch 1 app di HP dulu, baru publish.
+          Setelah publish, perbarui patches-bundle.json di main ke versi ini.
+          EOF
+          gh release create "v${V}" \
+            "G-Tube-Patches-${V}.mpp" \
+            "G-Tube-Patches-${V}-patches-list.json" \
+            --draft \
+            --title "G Tube Patches ${V}" \
+            --notes-file /tmp/draft-notes.md
+          echo "Draft release v${V} dibuat. Publish menunggu ACC owner." >> "$GITHUB_STEP_SUMMARY"
