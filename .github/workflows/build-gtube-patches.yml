@@ -44,7 +44,7 @@ jobs:
         run: |
           set -euo pipefail
           V=$(grep -E '^version\s*=' gradle.properties | cut -d= -f2 | tr -d '[:space:]')
-          MPP=$(find patches/build/libs -name '*.mpp' | head -1)
+          MPP=$(find patches/build/libs -name '*.mpp' ! -name '*-javadoc.mpp' ! -name '*-sources.mpp' | head -1)
           test -n "$MPP"
           echo "Built bundle: $MPP (version $V)"
           cp "$MPP" "G-Tube-Patches-${V}.mpp"
