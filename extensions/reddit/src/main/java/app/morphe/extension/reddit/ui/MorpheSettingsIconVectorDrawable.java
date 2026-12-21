@@ -53,9 +53,9 @@ import android.graphics.drawable.shapes.PathShape;
 @SuppressWarnings("unused")
 public class MorpheSettingsIconVectorDrawable {
     private static final Path PATH_START =
-            createPathFromPathData("M19.8,8.2 A8.4,8.4 0 1,0 19.8,15.8 L19.8,12.6 L13.4,12.6") // G Tube: G letter icon;
+            createPathFromPathData("M19.8,8.2 A8.4,8.4 0 1,0 19.8,15.8 L19.8,12.6 L13.4,12.6"); // G Tube: G letter icon
     private static final Path PATH_END =
-            createPathFromPathData("M0,0") // G Tube: single-path G, no second stroke;
+            createPathFromPathData("M0,0"); // G Tube: single-path G, no second stroke
     private static final int INTRINSIC_SIZE_PX = (int) (100 * Resources.getSystem().getDisplayMetrics().density);
     private static final float VIEW_PORT_SIZE = 24f; // viewportWidth, viewportHeight
 
