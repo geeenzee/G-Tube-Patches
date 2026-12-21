@@ -1,0 +1,63 @@
+name: Build G Tube Patches
+
+# Manual build of the patches bundle. Artifact only — creating a
+# Release needs the owner's separate approval after a phone test.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Verify our delta
+        run: |
+          python3 .github/scripts/gtube_sync.py verify-sponsorblock-off .
+          python3 .github/scripts/gtube_sync.py verify-gtube-branding .
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Cache Gradle
+        uses: burrunan/gradle-cache-action@v3
+
+      - name: Build patches bundle
+        env:
+          MORPHE_SIGNING_KEY: ${{ secrets.MORPHE_SIGNING_KEY }}
+        run: |
+          set -euo pipefail
+          chmod +x ./gradlew
+          ./gradlew :patches:generatePatchesList --no-daemon
+          ./gradlew :patches:buildAndroid --no-daemon
+          ls -lh patches/build/libs/
+
+      - name: Prepare artifact files
+        run: |
+          set -euo pipefail
+          V=$(grep -E '^version\s*=' gradle.properties | cut -d= -f2 | tr -d '[:space:]')
+          MPP=$(find patches/build/libs -name '*.mpp' | head -1)
+          test -n "$MPP"
+          echo "Built bundle: $MPP (version $V)"
+          cp "$MPP" "G-Tube-Patches-${V}.mpp"
+          cp patches-list.json "G-Tube-Patches-${V}-patches-list.json"
+          sha256sum "G-Tube-Patches-${V}.mpp"
+          ls -lh "G-Tube-Patches-${V}"*
+
+      - name: Upload artifact (no Release)
+        uses: actions/upload-artifact@v4
+        with:
+          name: G-Tube-Patches
+          path: |
+            G-Tube-Patches-*.mpp
+            G-Tube-Patches-*-patches-list.json

@@ -5,7 +5,8 @@ name: Sync Morphe patches (draft only)
 #  - If upstream patches require a newer patcher than G Tube ships
 #    (GTUBE_PATCHER_VERSION), the run FAILS before changing anything:
 #    no build, no release. Update G Tube first, patches follow.
-#  - Our delta (SponsorBlock default off) must re-apply cleanly and
+#  - Our delta (SponsorBlock default off + G Tube branding: name/icon/
+#    splash defaults for YouTube) must re-apply cleanly and
 #    verify, otherwise the run fails. Nothing is silently overwritten.
 #  - The result is a DRAFT release only. Publishing needs the owner's
 #    separate ACC after a phone patch test.
@@ -88,6 +89,7 @@ jobs:
           set -euo pipefail
           # Preserve our sync machinery across the tree replacement.
           cp -r .github/workflows /tmp/gtube-workflows
+          cp -r .github/gtube-delta /tmp/gtube-delta
           cp .github/scripts/gtube_sync.py /tmp/gtube_sync.py
           git checkout upstream-latest -- .
           # Remove files upstream deleted since our base (tree replace):
@@ -96,13 +98,16 @@ jobs:
           comm -23 /tmp/our-files.txt /tmp/upstream-files.txt \
             | grep -v '^\.github/workflows/' \
             | grep -v '^\.github/scripts/gtube_sync.py$' \
+            | grep -v '^\.github/gtube-delta/' \
             | grep -v '^\.github/gtube-upstream-base.txt$' \
             | xargs -r git rm -q --ignore-unmatch --
           mkdir -p .github/workflows .github/scripts
           cp /tmp/gtube-workflows/*.yml .github/workflows/
+          cp -r /tmp/gtube-delta .github/gtube-delta
           cp /tmp/gtube_sync.py .github/scripts/gtube_sync.py
           # Our delta; fails loudly on upstream shape change/conflict.
           python3 .github/scripts/gtube_sync.py apply-sponsorblock-off .
+          python3 .github/scripts/gtube_sync.py apply-gtube-branding .
           NEW_VERSION=$(python3 .github/scripts/gtube_sync.py bump-version gradle.properties)
           echo "new_version=$NEW_VERSION" >> "$GITHUB_OUTPUT"
           echo "${{ steps.check.outputs.latest }}" > "$STATE_FILE"
@@ -132,6 +137,7 @@ jobs:
           ls -lh patches/build/libs/
           # Re-verify our delta survived the build inputs untouched.
           python3 .github/scripts/gtube_sync.py verify-sponsorblock-off .
+          python3 .github/scripts/gtube_sync.py verify-gtube-branding .
 
       - name: Prepare draft assets
         if: steps.check.outputs.changed == 'true'
@@ -152,7 +158,7 @@ jobs:
           git config user.name "geeenzee"
           git config user.email "geeenzee@users.noreply.github.com"
           git add -A
-          git commit -m "Sync Morphe Patches ${{ steps.check.outputs.latest }} (SponsorBlock off, patcher-required ${{ steps.gate.outputs.required }} <= G Tube ${GTUBE_PATCHER_VERSION})"
+          git commit -m "Sync Morphe Patches ${{ steps.check.outputs.latest }} (SponsorBlock off, branding G Tube, patcher-required ${{ steps.gate.outputs.required }} <= G Tube ${GTUBE_PATCHER_VERSION})"
           git push origin HEAD:main
 
       - name: Create DRAFT release (owner ACC still required)
@@ -168,6 +174,7 @@ jobs:
           Sync otomatis dari Morphe Patches ${{ steps.check.outputs.latest }}.
           - Patcher-required: ${{ steps.gate.outputs.required }} (G Tube 2.0.0 membawa patcher ${GTUBE_PATCHER_VERSION} — pasangan versi aman)
           - SponsorBlock: off by default (delta kita, terverifikasi di build)
+          - Branding YouTube: nama G Tube, ikon G, splash G (delta kita, terverifikasi di build)
           - GPL-3.0, based on MorpheApp/morphe-patches.
 
           **Menunggu ACC Achmad**: tes patch 1 app di HP dulu, baru publish.

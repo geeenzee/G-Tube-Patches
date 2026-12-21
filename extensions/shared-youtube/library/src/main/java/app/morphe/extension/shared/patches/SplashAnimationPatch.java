@@ -136,9 +136,10 @@ public class SplashAnimationPatch {
      * The default style, which is the Morphe glow animation if the app has the Rive animations.
      */
     public static SplashScreenAnimationStyle getDefaultStyle() {
-        return isRiveIncluded()
-                ? SplashScreenAnimationStyle.RIVE_GLOW_MORPHE
-                : getDefaultLottieStyle();
+        // G Tube: default splash is the Lottie animation matching the
+        // launcher icon (the G animation for the G icon), not the
+        // Morphe Rive glow. Glow styles stay selectable in settings.
+        return getDefaultLottieStyle();
     }
 
     /**

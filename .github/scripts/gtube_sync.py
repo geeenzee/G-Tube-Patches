@@ -14,6 +14,13 @@ Subcommands:
       is not found exactly once per file; never silently overwrites.
   verify-sponsorblock-off <repo-root>
       Exit 0 only if both SponsorBlock patches carry our off default.
+  apply-gtube-branding <repo-root>
+      Apply our branding delta (patched YouTube defaults to name
+      "G Tube", G icon, G startup animation; YT Music upstream
+      defaults). Assets from .github/gtube-delta. Fails loudly on
+      upstream shape change; never silently overwrites.
+  verify-gtube-branding <repo-root>
+      Exit 0 only if the branding delta is fully applied.
   bump-version <gradle.properties>
       Bump patch version in gradle.properties, print the new version.
 """
@@ -117,6 +124,215 @@ def bump_version(properties_path):
     print(new)
     return 0
 
+# --- G Tube branding delta -------------------------------------------------
+# Owner choice 2026-12-21: patched YouTube defaults to name "G Tube",
+# the G launcher icon, and the G startup animation (not Morphe M).
+# YT Music keeps upstream defaults. Assets live in .github/gtube-delta/
+# (preserved across sync tree replacement, like the workflows) and are
+# copied over the bundled "custom" template resources, so the existing
+# Custom branding machinery carries them. Every text edit below must
+# match upstream exactly once, or already be applied; anything else is
+# a conflict and the sync fails instead of silently overwriting.
+
+BRANDING_BASE = "patches/src/main/kotlin/app/morphe/patches/shared/layout/branding/BaseCustomBrandingPatch.kt"
+BRANDING_FINGERPRINTS = "patches/src/main/kotlin/app/morphe/patches/shared/layout/branding/Fingerprints.kt"
+BRANDING_STARTUP = "patches/src/main/kotlin/app/morphe/patches/shared/layout/branding/StartupAnimationResourcePatch.kt"
+EXT_BRANDING = "extensions/shared-youtube/library/src/main/java/app/morphe/extension/shared/patches/CustomBrandingPatch.java"
+EXT_SPLASH = "extensions/shared-youtube/library/src/main/java/app/morphe/extension/shared/patches/SplashAnimationPatch.java"
+STRINGS_YOUTUBE = "patches/src/main/resources/addresources/values/youtube/strings.xml"
+STRINGS_SHARED = "patches/src/main/resources/addresources/values/shared-youtube/strings.xml"
+
+BRANDING_EDITS = [
+    (BRANDING_BASE,
+     "                val iconStyle = resolveIconStyle(appIconStyle, customIcon)\n\n                // The icon the app starts with",
+     "                val iconStyle = resolveIconStyle(appIconStyle, customIcon, isYouTubeMusic)\n\n                // The icon the app starts with"),
+    (BRANDING_BASE,
+     "                    val enabledIconStyle = resolveIconStyle(appIconStyle, customIcon)",
+     "                    val enabledIconStyle = resolveIconStyle(appIconStyle, customIcon, isYouTubeMusic)"),
+    (BRANDING_BASE,
+     "    val iconStyle = resolveIconStyle(appIconStyle, customIcon)\n\n    // Nothing to replace",
+     "    val iconStyle = resolveIconStyle(appIconStyle, customIcon, isYouTubeMusic)\n\n    // Nothing to replace"),
+    (BRANDING_BASE,
+     "                    val enabledNameIndex = if (useCustomName) numberOfPresetAppNames else 1 // 1 indexing",
+     "                    // G Tube: YouTube defaults to preset name 2 (\"G Tube\"); YT Music keeps 1.\n"
+     "                    val enabledNameIndex = if (useCustomName) numberOfPresetAppNames else if (isYouTubeMusic) 1 else 2 // 1 indexing"),
+    (BRANDING_BASE,
+     "        if (appIconStyle == CUSTOM_USER_ICON_STYLE_NAME && !useCustomIcon) {",
+     "        // G Tube: for YouTube the bundled custom icon is the G icon, so no folder is required.\n"
+     "        if (appIconStyle == CUSTOM_USER_ICON_STYLE_NAME && !useCustomIcon && isYouTubeMusic) {"),
+    (BRANDING_BASE,
+     "        if (useCustomIcon) {\n            preferences += ListPreference(\n                key = \"morphe_custom_branding_icon\",",
+     "        // G Tube: YouTube defaults to the bundled G icon, so its icon\n"
+     "        // preference must list the custom style even without a user folder.\n"
+     "        if (useCustomIcon || !isYouTubeMusic) {\n            preferences += ListPreference(\n                key = \"morphe_custom_branding_icon\","),
+    (BRANDING_BASE,
+     "                NumberOfPresetAppNamesExtensionFingerprint.method.returnEarly(numberOfPresetAppNames)",
+     "                NumberOfPresetAppNamesExtensionFingerprint.method.returnEarly(numberOfPresetAppNames)\n"
+     "                // G Tube: default app name index 2 (\"G Tube\") for YouTube, 1 for YT Music.\n"
+     "                PatchedDefaultAppNameIndexExtensionFingerprint.method.returnEarly(if (isYouTubeMusic) 1 else 2)"),
+    (BRANDING_BASE,
+     "                        customIcon,\n                        customName\n                    )",
+     "                        customIcon,\n                        customName,\n                        isYouTubeMusic\n                    )"),
+    (BRANDING_BASE,
+     "    customIcon: String?,\n    customName: String?\n) {",
+     "    customIcon: String?,\n    customName: String?,\n    isYouTubeMusic: Boolean\n) {"),
+    (BRANDING_BASE,
+     "/**\n * The icon style to use, resolving the 'Automatic' option value.\n */\n"
+     "private fun resolveIconStyle(appIconStyle: String?, customIcon: String?): String =\n"
+     "    appIconStyle\n"
+     "        ?: if (customIcon != null) CUSTOM_USER_ICON_STYLE_NAME else DEFAULT_ICON_STYLE_NAME",
+     "/**\n * The icon style to use, resolving the 'Automatic' option value.\n"
+     " * G Tube: YouTube defaults to the bundled G icon (the custom template);\n"
+     " * YT Music keeps the upstream default.\n */\n"
+     "private fun resolveIconStyle(appIconStyle: String?, customIcon: String?, isYouTubeMusic: Boolean): String =\n"
+     "    appIconStyle\n"
+     "        ?: if (customIcon != null || !isYouTubeMusic) CUSTOM_USER_ICON_STYLE_NAME else DEFAULT_ICON_STYLE_NAME"),
+    (BRANDING_BASE,
+     "            'Automatic' uses the custom icon if one is provided, and otherwise 'Black'.",
+     "            'Automatic' uses the custom icon if one is provided, otherwise the G Tube icon for YouTube and 'Black' for YT Music."),
+    (BRANDING_FINGERPRINTS,
+     "internal object NotificationBuilderFingerprint",
+     "internal object PatchedDefaultAppNameIndexExtensionFingerprint : Fingerprint(\n"
+     "    definingClass = EXTENSION_CLASS,\n"
+     "    name = \"patchedDefaultAppNameIndex\",\n"
+     "    accessFlags = listOf(AccessFlags.PRIVATE, AccessFlags.STATIC),\n"
+     "    returnType = \"I\",\n"
+     "    parameters = listOf()\n"
+     ")\n\n"
+     "internal object NotificationBuilderFingerprint"),
+    (BRANDING_STARTUP,
+     '                "morphe_startup_animation_play.json"',
+     '                "morphe_startup_animation_play.json",\n'
+     '                // G Tube startup animation for the bundled G icon.\n'
+     '                "gtube_startup_animation.json"'),
+    (EXT_BRANDING,
+     '                case PLAY, PLAY_BLACK -> "morphe_startup_animation_play";\n                default -> null;',
+     '                case PLAY, PLAY_BLACK -> "morphe_startup_animation_play";\n'
+     '                // G Tube: the bundled custom icon is the G icon, with its own animation.\n'
+     '                case CUSTOM -> "gtube_startup_animation";\n'
+     '                default -> null;'),
+    (EXT_BRANDING,
+     "    public static int getDefaultAppNameIndex() {\n"
+     "        return userProvidedCustomName()\n"
+     "                ? numberOfPresetAppNames()\n"
+     "                : 1;\n"
+     "    }",
+     "    public static int getDefaultAppNameIndex() {\n"
+     "        return userProvidedCustomName()\n"
+     "                ? numberOfPresetAppNames()\n"
+     "                : patchedDefaultAppNameIndex();\n"
+     "    }\n\n"
+     "    /**\n"
+     "     * Injection point. G Tube patches set this to 2 (\"G Tube\") for\n"
+     "     * YouTube and keep 1 for YT Music.\n"
+     "     */\n"
+     "    @SuppressWarnings(\"SameReturnValue\")\n"
+     "    private static int patchedDefaultAppNameIndex() {\n"
+     "        // Modified during patching, but requires a default if custom branding is excluded.\n"
+     "        return 1;\n"
+     "    }"),
+    (EXT_SPLASH,
+     "    public static SplashScreenAnimationStyle getDefaultStyle() {\n"
+     "        return isRiveIncluded()\n"
+     "                ? SplashScreenAnimationStyle.RIVE_GLOW_MORPHE\n"
+     "                : getDefaultLottieStyle();\n"
+     "    }",
+     "    public static SplashScreenAnimationStyle getDefaultStyle() {\n"
+     "        // G Tube: default splash is the Lottie animation matching the\n"
+     "        // launcher icon (the G animation for the G icon), not the\n"
+     "        // Morphe Rive glow. Glow styles stay selectable in settings.\n"
+     "        return getDefaultLottieStyle();\n"
+     "    }"),
+    (STRINGS_YOUTUBE,
+     '<string name="morphe_custom_branding_name_entry_2" translatable="false">YouTube Morphe</string>',
+     '<string name="morphe_custom_branding_name_entry_2" translatable="false">G Tube</string>'),
+    (STRINGS_SHARED,
+     '<string name="morphe_splash_screen_style_entry_3">Morphe Color</string>',
+     '<string name="morphe_splash_screen_style_entry_3">G Tube Color</string>'),
+    (STRINGS_SHARED,
+     '<string name="morphe_splash_screen_style_entry_5">Morphe Monochrome</string>',
+     '<string name="morphe_splash_screen_style_entry_5">G Tube Monochrome</string>'),
+    (STRINGS_SHARED,
+     '<string name="morphe_custom_branding_icon_entry_7">Custom</string>',
+     '<string name="morphe_custom_branding_icon_entry_7">G Tube</string>'),
+]
+
+# Delta asset (relative to .github/gtube-delta) -> resource path in repo.
+BRANDING_ASSETS = [
+    ("gtube_startup_animation.json",
+     "patches/src/main/resources/custom-branding/raw/gtube_startup_animation.json"),
+    ("morphe_notification_icon_custom.xml",
+     "patches/src/main/resources/custom-branding/drawable/morphe_notification_icon_custom.xml"),
+    ("morphe_adaptive_monochrome_custom.xml",
+     "patches/src/main/resources/custom-branding/drawable/morphe_adaptive_monochrome_custom.xml"),
+] + [
+    (f"icon/mipmap-{dpi}/morphe_adaptive_{layer}_custom.png",
+     f"patches/src/main/resources/custom-branding/mipmap-{dpi}/morphe_adaptive_{layer}_custom.png")
+    for dpi in ("mdpi", "hdpi", "xhdpi", "xxhdpi", "xxxhdpi")
+    for layer in ("background", "foreground")
+]
+
+
+def apply_gtube_branding(root):
+    root = Path(root)
+    delta = root / ".github" / "gtube-delta"
+    if not delta.is_dir():
+        print("STOP: .github/gtube-delta tidak ada; delta branding tidak bisa diterapkan.",
+              file=sys.stderr)
+        return 2
+    for rel, old, new in BRANDING_EDITS:
+        path = root / rel
+        if not path.is_file():
+            print(f"STOP: file branding tidak ada: {rel}", file=sys.stderr)
+            return 2
+        text = path.read_text()
+        if new in text:
+            if text.count(new) != 1:
+                print(f"STOP: delta branding dobel di {rel}. Konflik — sync dibatalkan.",
+                      file=sys.stderr)
+                return 2
+            print(f"sudah branding G Tube: {rel} ({new[:48]}...)")
+            continue
+        if text.count(old) != 1:
+            print(
+                f"STOP: pola upstream berubah di {rel} "
+                f"(pola ditemukan {text.count(old)}x). "
+                f"Konflik delta branding — sync dibatalkan, tidak ditimpa diam-diam.",
+                file=sys.stderr,
+            )
+            return 2
+        path.write_text(text.replace(old, new, 1))
+        print(f"branding G Tube diterapkan: {rel}")
+    for src_rel, dst_rel in BRANDING_ASSETS:
+        src = delta / src_rel
+        dst = root / dst_rel
+        if not src.is_file():
+            print(f"STOP: aset delta hilang: .github/gtube-delta/{src_rel}", file=sys.stderr)
+            return 2
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        if not dst.is_file() or dst.read_bytes() != src.read_bytes():
+            dst.write_bytes(src.read_bytes())
+            print(f"aset branding G Tube disalin: {dst_rel}")
+    return verify_gtube_branding(root)
+
+
+def verify_gtube_branding(root):
+    root = Path(root)
+    delta = root / ".github" / "gtube-delta"
+    for rel, _old, new in BRANDING_EDITS:
+        text = (root / rel).read_text()
+        if text.count(new) != 1:
+            print(f"STOP: branding G Tube tidak terverifikasi di {rel}", file=sys.stderr)
+            return 2
+    for src_rel, dst_rel in BRANDING_ASSETS:
+        src, dst = delta / src_rel, root / dst_rel
+        if not dst.is_file() or dst.read_bytes() != src.read_bytes():
+            print(f"STOP: aset branding G Tube tidak terverifikasi: {dst_rel}",
+                  file=sys.stderr)
+            return 2
+    print("OK: branding G Tube terverifikasi (nama G Tube, ikon G, splash G; Music default upstream)")
+    return 0
+
 
 def main(argv):
     if len(argv) < 2:
@@ -131,6 +347,10 @@ def main(argv):
         return apply_sponsorblock_off(*args)
     if cmd == "verify-sponsorblock-off" and len(args) == 1:
         return verify_sponsorblock_off(*args)
+    if cmd == "apply-gtube-branding" and len(args) == 1:
+        return apply_gtube_branding(args[0])
+    if cmd == "verify-gtube-branding" and len(args) == 1:
+        return verify_gtube_branding(args[0])
     if cmd == "bump-version" and len(args) == 1:
         return bump_version(*args)
     print(__doc__, file=sys.stderr)

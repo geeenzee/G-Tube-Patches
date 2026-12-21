@@ -22,7 +22,9 @@ val startupAnimationResourcePatch = patch {
             ResourceGroup(
                 "raw",
                 "morphe_startup_animation.json",
-                "morphe_startup_animation_play.json"
+                "morphe_startup_animation_play.json",
+                // G Tube startup animation for the bundled G icon.
+                "gtube_startup_animation.json"
             )
         )
     }

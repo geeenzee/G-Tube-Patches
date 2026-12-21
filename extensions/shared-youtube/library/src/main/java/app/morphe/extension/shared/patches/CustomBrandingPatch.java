@@ -111,6 +111,8 @@ public class CustomBrandingPatch {
             return switch (this) {
                 case LIGHT, DARK, BLACK -> "morphe_startup_animation";
                 case PLAY, PLAY_BLACK -> "morphe_startup_animation_play";
+                // G Tube: the bundled custom icon is the G icon, with its own animation.
+                case CUSTOM -> "gtube_startup_animation";
                 default -> null;
             };
         }
@@ -419,7 +421,17 @@ public class CustomBrandingPatch {
     public static int getDefaultAppNameIndex() {
         return userProvidedCustomName()
                 ? numberOfPresetAppNames()
-                : 1;
+                : patchedDefaultAppNameIndex();
+    }
+
+    /**
+     * Injection point. G Tube patches set this to 2 ("G Tube") for
+     * YouTube and keep 1 for YT Music.
+     */
+    @SuppressWarnings("SameReturnValue")
+    private static int patchedDefaultAppNameIndex() {
+        // Modified during patching, but requires a default if custom branding is excluded.
+        return 1;
     }
 
     public static BrandingTheme getDefaultIconStyle() {

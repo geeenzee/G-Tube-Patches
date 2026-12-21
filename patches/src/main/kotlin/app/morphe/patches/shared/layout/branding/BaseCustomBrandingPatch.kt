@@ -219,7 +219,7 @@ internal fun baseCustomBrandingPatch(
         description = """
             The app icon to use, including the notification icon.
 
-            'Automatic' uses the custom icon if one is provided, and otherwise 'Black'.
+            'Automatic' uses the custom icon if one is provided, otherwise the G Tube icon for YouTube and 'Black' for YT Music.
             Select 'Original' to keep the icon of the unpatched app.
 
             The icon can be changed later in the app settings, but only for the launcher.
@@ -245,6 +245,8 @@ internal fun baseCustomBrandingPatch(
                 )
 
                 NumberOfPresetAppNamesExtensionFingerprint.method.returnEarly(numberOfPresetAppNames)
+                // G Tube: default app name index 2 ("G Tube") for YouTube, 1 for YT Music.
+                PatchedDefaultAppNameIndexExtensionFingerprint.method.returnEarly(if (isYouTubeMusic) 1 else 2)
                 UserProvidedCustomNameExtensionFingerprint.method.returnEarly(customName != null)
                 UserProvidedCustomIconExtensionFingerprint.method.returnEarly(customIcon != null)
                 OriginalLauncherIconNameExtensionFingerprint.method.returnEarly(originalLauncherIconName())
@@ -287,7 +289,7 @@ internal fun baseCustomBrandingPatch(
             }
 
             finalize {
-                val iconStyle = resolveIconStyle(appIconStyle, customIcon)
+                val iconStyle = resolveIconStyle(appIconStyle, customIcon, isYouTubeMusic)
 
                 // The icon the app starts with, before the user selects one in the app settings.
                 DefaultIconStyleNameExtensionFingerprint.method.returnEarly(iconStyle)
@@ -323,7 +325,8 @@ internal fun baseCustomBrandingPatch(
                         originalAppName,
                         appIconStyle,
                         customIcon,
-                        customName
+                        customName,
+                        isYouTubeMusic
                     )
 
                     return@finalize
@@ -377,8 +380,9 @@ internal fun baseCustomBrandingPatch(
                         }
                     }
 
-                    val enabledNameIndex = if (useCustomName) numberOfPresetAppNames else 1 // 1 indexing
-                    val enabledIconStyle = resolveIconStyle(appIconStyle, customIcon)
+                    // G Tube: YouTube defaults to preset name 2 ("G Tube"); YT Music keeps 1.
+                    val enabledNameIndex = if (useCustomName) numberOfPresetAppNames else if (isYouTubeMusic) 1 else 2 // 1 indexing
+                    val enabledIconStyle = resolveIconStyle(appIconStyle, customIcon, isYouTubeMusic)
 
                     // The application icon ('static' icon) is used wherever a launch alias is not,
                     // such as Android Auto, the app list of the system settings, the push
@@ -492,7 +496,8 @@ internal fun baseCustomBrandingPatch(
         val useCustomName = customName != null
         val useCustomIcon = customIcon != null
 
-        if (appIconStyle == CUSTOM_USER_ICON_STYLE_NAME && !useCustomIcon) {
+        // G Tube: for YouTube the bundled custom icon is the G icon, so no folder is required.
+        if (appIconStyle == CUSTOM_USER_ICON_STYLE_NAME && !useCustomIcon && isYouTubeMusic) {
             throw PatchException("The 'Custom' app icon requires the 'Custom icon' option.")
         }
 
@@ -510,7 +515,9 @@ internal fun baseCustomBrandingPatch(
 
         val arrayKeySuffix = iconArrayKeySuffix()
 
-        if (useCustomIcon) {
+        // G Tube: YouTube defaults to the bundled G icon, so its icon
+        // preference must list the custom style even without a user folder.
+        if (useCustomIcon || !isYouTubeMusic) {
             preferences += ListPreference(
                 key = "morphe_custom_branding_icon",
                 tag = "app.morphe.extension.shared.settings.preference.IconListPreference",
@@ -613,7 +620,8 @@ private fun applyMountedBranding(
     originalAppName: String,
     appIconStyle: String?,
     customIcon: String?,
-    customName: String?
+    customName: String?,
+    isYouTubeMusic: Boolean
 ) {
     if (customName != null) {
         val resourceNames = appNameResourceNames(originalAppName)
@@ -633,7 +641,7 @@ private fun applyMountedBranding(
         logger.info("Mounted install app name: $customName (${resourceNames.joinToString()})")
     }
 
-    val iconStyle = resolveIconStyle(appIconStyle, customIcon)
+    val iconStyle = resolveIconStyle(appIconStyle, customIcon, isYouTubeMusic)
 
     // Nothing to replace, the app already uses the original icon.
     if (iconStyle == ORIGINAL_USER_ICON_STYLE_NAME) return
@@ -682,10 +690,12 @@ private fun hasMountedNotificationIcon(iconStyle: String, customIcon: String?): 
 
 /**
  * The icon style to use, resolving the 'Automatic' option value.
+ * G Tube: YouTube defaults to the bundled G icon (the custom template);
+ * YT Music keeps the upstream default.
  */
-private fun resolveIconStyle(appIconStyle: String?, customIcon: String?): String =
+private fun resolveIconStyle(appIconStyle: String?, customIcon: String?, isYouTubeMusic: Boolean): String =
     appIconStyle
-        ?: if (customIcon != null) CUSTOM_USER_ICON_STYLE_NAME else DEFAULT_ICON_STYLE_NAME
+        ?: if (customIcon != null || !isYouTubeMusic) CUSTOM_USER_ICON_STYLE_NAME else DEFAULT_ICON_STYLE_NAME
 
 /**
  * The names of the string resources that decide the app name a launcher and the system show.
