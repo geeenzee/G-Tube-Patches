@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Animuotas logotipas, rodomas programelės paleidimo metu</string>
   <string name="morphe_splash_screen_style_entry_1">Išjungta</string>
   <string name="morphe_splash_screen_style_entry_2">Spalva</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe spalvota versija</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube spalvota versija</string>
   <string name="morphe_splash_screen_style_entry_4">Vienspalvė</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe monochrominė versija</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube monochrominė versija</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Paleiskite iš naujo, kad užbaigtumėte sąranką</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Norėdami pakeisti piktogramą visur, įdiekite pataisą iš naujo ir pakeiskite
   <string name="morphe_custom_branding_notification_icon_entry_1">Atitikti programos piktogramą</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe paleisti</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe pranešimas</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube pranešimas</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Jūsų žiūrėjimo istorija nesaugoma.&lt;br&gt;&lt;br&gt;Tai greičiausiai sukelta DNS reklamų blokatoriaus arba tinklo proxy.&lt;br&gt;&lt;br&gt;Norėdami tai sutvarkyti, pridėkite &lt;b&gt;s.youtube.com&lt;/b&gt; į baltąjį sąrašą arba išjunkite visus DNS blokatorius ir proxy</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Maskuoti vaizdo įrašų srautus</string>
@@ -210,7 +210,7 @@ Kad prisijungtumėte, paspauskite Tęsti žemiau"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Sėkmingai prisijungta</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Autentifikavimas išsaugotas
 
-• Jūsų „Morphe“ nustatymai neimportuos ir neeksportuos „Android VR“ autentifikavimo
+• Jūsų „G Tube“ nustatymai neimportuos ir neeksportuos „Android VR“ autentifikavimo
 • Jei ši programa nenaudojama 6 mėnesius, „Google“ pašalins šį autentifikavimą
 • Turėsite prisijungti iš naujo, jei pakeisite „Google“ slaptažodį arba išregistruosite šį įrenginį „Google“ nustatymuose"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Prisijungimas per svetainę</string>
@@ -230,7 +230,7 @@ Kad prisijungtumėte, paspauskite Tęsti žemiau"</string>
 Norėdami prisijungti, žemiau spauskite „Tęsti“"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Prisijungimas išsaugotas
 
-• Jūsų \"Morphe\" nustatymai neimportuos ir neeksportuos prisijungimo prie „YouTube“ svetainės
+• Jūsų \"G Tube\" nustatymai neimportuos ir neeksportuos prisijungimo prie „YouTube“ svetainės
 • Jei „Google“ nutrauks prisijungimą, vaizdo įrašai bus naudojami be prisijungimo, kol prisijungsite vėl
 • Atsijungus, ši įrenginio paskyrota sesija taip pat bus užbaigta ir „YouTube“ svetainėje"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Tinklo prisijungimo galiojimas baigėsi, pabandykite prisijungti dar kartą</string>

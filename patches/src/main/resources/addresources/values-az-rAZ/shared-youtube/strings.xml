@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Tətbiq açılış zamanı göstərilən animasiyalı loqo</string>
   <string name="morphe_splash_screen_style_entry_1">Qapalıdı</string>
   <string name="morphe_splash_screen_style_entry_2">Rəng</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe Rəngi</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube Rəngi</string>
   <string name="morphe_splash_screen_style_entry_4">Saya</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Saya</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Saya</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Tənzimləməni bitirmək üçün yenidən başlat</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Simvolu hər yerdə dəyişdirmək üçün təkrar yamaqlayın və 'Tətbiq simv
   <string name="morphe_custom_branding_notification_icon_entry_1">Uyğun tətbiq simvolu</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe oynat</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe Bildirişi</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube Bildirişi</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Baxış tarixçəniz saxlanılmır.&lt;br&gt;&lt;br&gt;Bu çox güman ki, DNS reklam əngəlləyici və ya şəbəkə proksisinə görədir.&lt;br&gt;&lt;br&gt;Bunu düzəltmək üçün s.youtube.com-u&lt;/b&gt; &lt;b&gt;ağ siyahıya salın və ya bütün DNS əngəlləyiciləri və proksiləri bağlayın</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Video yayımların saxtalaşdır</string>
@@ -210,7 +210,7 @@ Daxil olmaq üçün aşağıda davam et-i vurun"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Uğurla daxil olundu</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Təsdiqlənmə saxlanıldı
 
-• Morphe tənzimləmələriniz Android VR təsdiqlənməsini idxal/ixrac etməyəcək
+• G Tube tənzimləmələriniz Android VR təsdiqlənməsini idxal/ixrac etməyəcək
 • Bu tətbiq 6 ay ərzində istifadə olunmazsa, Google bu təsdiqlənməni siləcək
 • Google parolunuzu dəyişdirsəniz və ya bu cihazı Google tənzimləmələrinizdən çıxarsanız, təkrar daxil olmalı olacaqsınız"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Web girişi</string>
@@ -230,7 +230,7 @@ Daxil olmaq üçün aşağıda davam et-i vurun"</string>
 ​Daxil olmaq üçün aşağıdakı davam edinə toxun"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Giriş saxlanıldı
 
-​• Morphe tənzimləmələriniz YouTube veb-sayt girişini idxal/ixrac etməyəcək
+​• G Tube tənzimləmələriniz YouTube veb-sayt girişini idxal/ixrac etməyəcək
 • Google girişi sonlandırarsa, siz təkrar daxil olana qədər videolar hesabdan çıxmış kimi oynadılır
 • Çıxmaq bu cihazı həm də YouTube veb saytından çıxarır"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Web girişi sonlandı, təkrar daxil olmağa cəhd et</string>

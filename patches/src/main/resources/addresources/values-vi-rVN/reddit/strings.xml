@@ -340,8 +340,8 @@ Second \"item\" text"</string>
   <string name="morphe_navigation_bar_shortcut_favorite">Yêu thích</string>
   <string name="morphe_navigation_bar_shortcut_favorite_editor">Subreddit yêu thích</string>
   <string name="morphe_navigation_bar_shortcut_modqueue">Hàng chờ mod</string>
-  <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-  <string name="morphe_navigation_bar_shortcut_morphe_editor">Cài đặt Morphe</string>
+  <string name="morphe_navigation_bar_shortcut_morphe">G Tube</string>
+  <string name="morphe_navigation_bar_shortcut_morphe_editor">Cài đặt G Tube</string>
   <string name="morphe_navigation_bar_shortcut_popular">Phổ biến</string>
   <string name="morphe_navigation_bar_shortcut_popular_editor">r/phổ biến</string>
   <string name="morphe_navigation_bar_shortcut_saved">Đã lưu</string>
@@ -459,8 +459,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_resources_shelf_title">Ẩn kệ Tài nguyên</string>
   <string name="morphe_hide_start_a_community_shelf_title">Ẩn kệ \"Bắt đầu một cộng đồng\"</string>
   <!-- layout.sidebar.settingsInSidebarPatch -->
-  <string name="morphe_settings_in_sidebar_title">Hiển thị cài đặt Morphe</string>
-  <string name="morphe_settings_in_sidebar_summary">Hiển thị cài đặt Morphe ở đầu thanh bên</string>
+  <string name="morphe_settings_in_sidebar_title">Hiển thị cài đặt G Tube</string>
+  <string name="morphe_settings_in_sidebar_summary">Hiển thị cài đặt G Tube ở đầu thanh bên</string>
   <!-- layout.sidepanel.postSidePanelPatch -->
   <string name="morphe_post_bottom_sheet_title">Bảng dưới bài viết</string>
   <string name="morphe_post_bottom_sheet_summary">Trên màn hình hẹp hơn, các bài viết sẽ mở trong một bảng phía trên feed. Vuốt xuống ở đầu bài viết hoặc chạm vào feed để đóng</string>

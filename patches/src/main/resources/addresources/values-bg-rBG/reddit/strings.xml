@@ -340,8 +340,8 @@ Second \"item\" text"</string>
   <string name="morphe_navigation_bar_shortcut_favorite">Любими</string>
   <string name="morphe_navigation_bar_shortcut_favorite_editor">Любим subreddit</string>
   <string name="morphe_navigation_bar_shortcut_modqueue">Опашка за модерация</string>
-  <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-  <string name="morphe_navigation_bar_shortcut_morphe_editor">Настройки на Morphe</string>
+  <string name="morphe_navigation_bar_shortcut_morphe">G Tube</string>
+  <string name="morphe_navigation_bar_shortcut_morphe_editor">Настройки на G Tube</string>
   <string name="morphe_navigation_bar_shortcut_popular">Популярни</string>
   <string name="morphe_navigation_bar_shortcut_popular_editor">r/popular</string>
   <string name="morphe_navigation_bar_shortcut_saved">Запазени</string>
@@ -459,8 +459,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_resources_shelf_title">Скриване на рафта \"Ресурси\"</string>
   <string name="morphe_hide_start_a_community_shelf_title">Скрийте рафта „Създайте общност“</string>
   <!-- layout.sidebar.settingsInSidebarPatch -->
-  <string name="morphe_settings_in_sidebar_title">Покажи настройките на Morphe</string>
-  <string name="morphe_settings_in_sidebar_summary">Показва настройките на Morphe в горната част на страничната лента</string>
+  <string name="morphe_settings_in_sidebar_title">Покажи настройките на G Tube</string>
+  <string name="morphe_settings_in_sidebar_summary">Показва настройките на G Tube в горната част на страничната лента</string>
   <!-- layout.sidepanel.postSidePanelPatch -->
   <string name="morphe_post_bottom_sheet_title">Долен панел на публикацията</string>
   <string name="morphe_post_bottom_sheet_summary">На по-тесните екрани публикациите се отварят в панел над фийда. Плъзнете надолу в горната част на публикацията или докоснете фийда, за да я затворите</string>

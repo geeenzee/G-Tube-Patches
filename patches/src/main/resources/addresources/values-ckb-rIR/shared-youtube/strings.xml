@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">لۆگۆ ئەنیمەیشنەکەی کە لە کاتی کردنەوەی ئەپەکەدا دەردەکەوێت</string>
   <string name="morphe_splash_screen_style_entry_1">لەکارخراو</string>
   <string name="morphe_splash_screen_style_entry_2">ڕەنگ</string>
-  <string name="morphe_splash_screen_style_entry_3">ڕەنگی Morphe</string>
+  <string name="morphe_splash_screen_style_entry_3">ڕەنگی G Tube</string>
   <string name="morphe_splash_screen_style_entry_4">مۆنۆکرۆم</string>
-  <string name="morphe_splash_screen_style_entry_5">مۆنۆکرۆمی Morphe</string>
+  <string name="morphe_splash_screen_style_entry_5">مۆنۆکرۆمی G Tube</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">دەستپێکردنەوە بۆ تەواوکردنی ئامادەکردن</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Second \"item\" text"</string>
   <string name="morphe_custom_branding_notification_icon_entry_1">هاوتاکردنی وێنۆکەی ئەپ</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">ڕاگەیاندنی Morphe</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">ڕاگەیاندنی G Tube</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">مێژووی بینینت پاشکەوت ناکرێت.&lt;br&gt;&lt;br&gt;ئەمە زۆر ئەگەری هەیە بەهۆی بلۆککەری ڕیکلامی DNS یان پرۆکسیی تۆڕ بێت.&lt;br&gt;&lt;br&gt;بۆ چاککردنی ئەمە، &lt;b&gt;s.youtube.com&lt;/b&gt; بخەرە لیستی ڕێگەپێدراوەکان یان هەموو بلۆککەرە DNSەکان و پرۆکسییەکان بکوژێنەوە</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">چەواککردنی ڕەوتی ڤیدیۆ</string>
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">بە سەرکەوتوویی چوویتە ژوورەوە</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"پشتڕاستکردنەکە پاشکەوت کرا
 
-• ڕێکخستنەکانی Morphe پشتڕاستکردنی Android VR ناهێنێت یان هەناردە ناکات
+• ڕێکخستنەکانی G Tube پشتڕاستکردنی Android VR ناهێنێت یان هەناردە ناکات
 • ئەگەر ئەم ئەپە بۆ ٦ مانگ بەکار نەهێنرێت، گوگڵ ئەم پشتڕاستکردنە لا دەبات
 • ئەگەر وشەی نهێنی گوگڵەکەت بگۆڕیت یان ئەم ئامێرە لە ڕێکخستنەکانی گوگڵدا لاببەیت، پێویست دەبێت دووبارە بچیتە ژوورەوە"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">چوونەژوورەوەی وێب</string>
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 بۆ چوونەژوور، لە خوارەوە پەستان بدە لە بەردەوامبە"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"چوونەژوورەوە هەژمارکرا
 
-• ڕێکخستنەکانی Morphe ڕێگەی بە ئیمپۆرت/ئێکسپۆرت ناکات بۆ چوونەژوورەوەی ماڵپەڕی YouTube
+• ڕێکخستنەکانی G Tube ڕێگەی بە ئیمپۆرت/ئێکسپۆرت ناکات بۆ چوونەژوورەوەی ماڵپەڕی YouTube
 • ئەگەر Google چوونەژوورەوەکەی کۆتایی پێبکات، ڤیدیۆکان بەبێ چوونەژوورەوە دەلەکەن تاوەکو دووبارە بچیتە ژوورەوە
 • دەرچوون لە هەژمار، ئەم ئامێرەش لە ماڵپەڕی YouTube دەردەهێنێت"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">ماوەی چوونەژوورەوەی وێب بەسەرچووە، هەوڵ بدە دووبارە بچیتە ژوورەوە</string>

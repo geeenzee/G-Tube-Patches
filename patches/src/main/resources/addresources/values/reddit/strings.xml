@@ -385,8 +385,8 @@ Second \"item\" text"</string>
     <string name="morphe_navigation_bar_shortcut_favorite">Favorite</string>
     <string name="morphe_navigation_bar_shortcut_favorite_editor">Favorite subreddit</string>
     <string name="morphe_navigation_bar_shortcut_modqueue">Mod queue</string>
-    <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-    <string name="morphe_navigation_bar_shortcut_morphe_editor">Morphe settings</string>
+    <string name="morphe_navigation_bar_shortcut_morphe">G Tube</string>
+    <string name="morphe_navigation_bar_shortcut_morphe_editor">G Tube settings</string>
     <string name="morphe_navigation_bar_shortcut_popular">Popular</string>
     <string name="morphe_navigation_bar_shortcut_popular_editor">r/popular</string>
     <string name="morphe_navigation_bar_shortcut_saved">Saved</string>
@@ -518,8 +518,8 @@ Second \"item\" text"</string>
     <string name="morphe_hide_start_a_community_shelf_title">Hide \'Start a community\' shelf</string>
 
     <!-- layout.sidebar.settingsInSidebarPatch -->
-    <string name="morphe_settings_in_sidebar_title">Show Morphe settings</string>
-    <string name="morphe_settings_in_sidebar_summary">Shows the Morphe settings at the top of the sidebar</string>
+    <string name="morphe_settings_in_sidebar_title">Show G Tube settings</string>
+    <string name="morphe_settings_in_sidebar_summary">Shows the G Tube settings at the top of the sidebar</string>
 
     <!-- layout.sidepanel.postSidePanelPatch -->
     <string name="morphe_post_bottom_sheet_title">Post bottom sheet</string>

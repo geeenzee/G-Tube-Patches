@@ -215,7 +215,7 @@ val settingsPatch = patch(
             // This also renames the privacy policy link of the community drawer.
             listDecodableFiles("res/values*/strings.xml").forEach { path ->
                 resourceXml(path).use { strings ->
-                    strings.resourceOrNull("label_privacy_policy")?.text = "Morphe"
+                    strings.resourceOrNull("label_privacy_policy")?.text = "G Tube"
                 }
             }
 

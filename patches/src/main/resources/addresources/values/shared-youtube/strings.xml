@@ -120,7 +120,7 @@ To change the icon everywhere, patch again and change the \'App icon\' patch opt
     <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
 
     <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-    <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe Notice</string>
+    <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube Notice</string>
     <string name="morphe_check_watch_history_domain_name_dialog_message">Your watch history is not being saved.&lt;br>&lt;br>This most likely is caused by a DNS ad blocker or network proxy.&lt;br>&lt;br>To fix this, whitelist &lt;b>s.youtube.com&lt;/b> or turn off all DNS blockers and proxies</string>
 
     <!-- misc.spoof.spoofVideoStreamsPatch -->
@@ -235,7 +235,7 @@ To sign in, press continue below"</string>
     <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Successfully signed in</string>
     <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Authentication saved
 
-• Your Morphe settings will not import/export Android VR authentication
+• Your G Tube settings will not import/export Android VR authentication
 • If this app is unused for 6 months then Google will remove this authentication
 • You will need to sign in again if you change your Google password or deregister this device from your Google settings"</string>
     <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Web sign in</string>
@@ -255,7 +255,7 @@ To sign in, press continue below"</string>
 To sign in, press continue below"</string>
     <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Sign-in saved
 
-• Your Morphe settings will not import/export the YouTube website sign-in
+• Your G Tube settings will not import/export the YouTube website sign-in
 • If Google ends the sign-in, videos are played signed out until you sign in again
 • Signing out also signs this device out of the YouTube website"</string>
     <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Web sign in expired, try signing in again</string>

@@ -340,8 +340,8 @@ Second \"item\" text"</string>
   <string name="morphe_navigation_bar_shortcut_favorite">收藏</string>
   <string name="morphe_navigation_bar_shortcut_favorite_editor">收藏的 subreddit</string>
   <string name="morphe_navigation_bar_shortcut_modqueue">版主队列</string>
-  <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-  <string name="morphe_navigation_bar_shortcut_morphe_editor">Morphe 设置</string>
+  <string name="morphe_navigation_bar_shortcut_morphe">G Tube</string>
+  <string name="morphe_navigation_bar_shortcut_morphe_editor">G Tube 设置</string>
   <string name="morphe_navigation_bar_shortcut_popular">热门</string>
   <string name="morphe_navigation_bar_shortcut_popular_editor">r/popular</string>
   <string name="morphe_navigation_bar_shortcut_saved">已保存</string>
@@ -459,8 +459,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_resources_shelf_title">隐藏“资源”专栏</string>
   <string name="morphe_hide_start_a_community_shelf_title">隐藏“创建社区”板块</string>
   <!-- layout.sidebar.settingsInSidebarPatch -->
-  <string name="morphe_settings_in_sidebar_title">显示 Morphe 设置</string>
-  <string name="morphe_settings_in_sidebar_summary">在侧边栏顶部显示 Morphe 设置</string>
+  <string name="morphe_settings_in_sidebar_title">显示 G Tube 设置</string>
+  <string name="morphe_settings_in_sidebar_summary">在侧边栏顶部显示 G Tube 设置</string>
   <!-- layout.sidepanel.postSidePanelPatch -->
   <string name="morphe_post_bottom_sheet_title">帖子底部工作表</string>
   <string name="morphe_post_bottom_sheet_summary">在较窄的屏幕上，帖子将在 feed 之上的工作表中打开。向下轻扫帖子顶部，或点击 feed 即可将其关闭</string>

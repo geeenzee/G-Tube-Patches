@@ -340,8 +340,8 @@ Second \"item\" text"</string>
   <string name="morphe_navigation_bar_shortcut_favorite">Favorito</string>
   <string name="morphe_navigation_bar_shortcut_favorite_editor">Subreddit favorito</string>
   <string name="morphe_navigation_bar_shortcut_modqueue">Fila de mod</string>
-  <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-  <string name="morphe_navigation_bar_shortcut_morphe_editor">Definições do Morphe</string>
+  <string name="morphe_navigation_bar_shortcut_morphe">G Tube</string>
+  <string name="morphe_navigation_bar_shortcut_morphe_editor">Definições do G Tube</string>
   <string name="morphe_navigation_bar_shortcut_popular">Popular</string>
   <string name="morphe_navigation_bar_shortcut_popular_editor">r/popular</string>
   <string name="morphe_navigation_bar_shortcut_saved">Guardado</string>
@@ -459,8 +459,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_resources_shelf_title">Ocultar prateleira de Recursos</string>
   <string name="morphe_hide_start_a_community_shelf_title">Ocultar prateleira \"Criar uma comunidade\"</string>
   <!-- layout.sidebar.settingsInSidebarPatch -->
-  <string name="morphe_settings_in_sidebar_title">Mostrar definições do Morphe</string>
-  <string name="morphe_settings_in_sidebar_summary">Mostra as definições do Morphe no topo da barra lateral</string>
+  <string name="morphe_settings_in_sidebar_title">Mostrar definições do G Tube</string>
+  <string name="morphe_settings_in_sidebar_summary">Mostra as definições do G Tube no topo da barra lateral</string>
   <!-- layout.sidepanel.postSidePanelPatch -->
   <string name="morphe_post_bottom_sheet_title">Folha inferior da postagem</string>
   <string name="morphe_post_bottom_sheet_summary">Em telas mais estreitas, as postagens abrem em uma folha sobre o feed. Deslize para baixo no topo de uma postagem ou toque no feed para fechá-la</string>

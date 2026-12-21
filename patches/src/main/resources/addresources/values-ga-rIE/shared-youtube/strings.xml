@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">An lógó beoite a thaispeántar agus an aip á hoscailt nuair a sheoltar í</string>
   <string name="morphe_splash_screen_style_entry_1">Díchumasaithe</string>
   <string name="morphe_splash_screen_style_entry_2">Dath</string>
-  <string name="morphe_splash_screen_style_entry_3">Dath Morphe</string>
+  <string name="morphe_splash_screen_style_entry_3">Dath G Tube</string>
   <string name="morphe_splash_screen_style_entry_4">Monacrómach</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monacrómach</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monacrómach</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Atosaigh chun an socrú a chríochnú</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Chun an deilbhín a athrú i ngach áit, déan an paisteáil arís agus athraigh
   <string name="morphe_custom_branding_notification_icon_entry_1">Deilbhín aip mheaitseála</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Fógra Morphe</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">Fógra G Tube</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Níl do stair féachana á sábháil.&lt;br&gt;&lt;br&gt;Is dócha gurb é bacaire fógraí DNS nó seachfhreastalaí líonra is cúis leis seo.&lt;br&gt;&lt;br&gt;Chun é seo a réiteach, cuir &lt;b&gt;s.youtube.com&lt;/b&gt; ar an liosta bán, nó díchumasaigh gach bacaire DNS agus seachfhreastalaí.</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Sruthanna físe bréige</string>
@@ -210,7 +210,7 @@ Chun síniú isteach, brúigh lean ar aghaidh thíos"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Sínithe isteach go rathúil</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Fíordheimhniú sábháilte
 
-• Ní dhéanfaidh do shocruithe Morphe fíordheimhniú Android VR a allmhairiú/a onnmhairiú
+• Ní dhéanfaidh do shocruithe G Tube fíordheimhniú Android VR a allmhairiú/a onnmhairiú
 • Mura n-úsáidtear an aip seo ar feadh 6 mhí, bainfidh Google an fíordheimhniú seo
 • Beidh ort síniú isteach arís má athraíonn tú do phasfhocal Google nó má dhíchláraíonn tú an gléas seo ó do shocruithe Google"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Logáil isteach gréasáin</string>
@@ -230,7 +230,7 @@ Chun síniú isteach, brúigh lean ar aghaidh thíos"</string>
 Chun logáil isteach, brúigh 'lean ar aghaidh' thíos"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Sábháladh an logáil isteach
 
-• Ní dhéanfaidh socruithe Morphe logáil isteach shuíomh gréasáin YouTube a allmhairiú ná a onnmhairiú
+• Ní dhéanfaidh socruithe G Tube logáil isteach shuíomh gréasáin YouTube a allmhairiú ná a onnmhairiú
 • Má chuireann Google deireadh leis an logáil isteach, seinnfear físeáin agus tú logáilte amach, go dtí go logálfaidh tú isteach arís
 • Má logálann tú amach, logálfar an gléas seo amach ó shuíomh gréasáin YouTube freisin"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Tá an logáil isteach gréasáin imithe in éag; déan iarracht logáil isteach arís</string>

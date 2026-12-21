@@ -445,7 +445,7 @@ Pauziranje Crossfade-a da biste gledali muzički spot može ostaviti neke spotov
   <string name="morphe_music_hide_navigation_bar_upgrade_button_title">Sakrij dugme „Nadogradi”</string>
   <!-- 'Downloads' should be translated using the same localized wording YouTube Music displays for the tab. -->
   <string name="morphe_music_show_navigation_bar_downloads_button_title">Prikaži dugme Preuzimanja</string>
-  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Kada je omogućeno, dodirivanje otvara podešavanja Morphe-a, a držanje otvara podešavanja YouTube Music-a. Onemogućite da zamenite</string>
+  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Kada je omogućeno, dodirivanje otvara podešavanja G Tube-a, a držanje otvara podešavanja YouTube Music-a. Onemogućite da zamenite</string>
   <string name="morphe_music_navigation_bar_glass_summary">Prikazuje traku za navigaciju kao plutajuću, zaobljenu, polutransparentnu kapsulu</string>
   <string name="morphe_music_navigation_bar_glass_size_title">Veličina i stil staklene navigacione trake</string>
   <string name="morphe_music_navigation_bar_glass_size_summary">Prilagodite visinu, širinu, razmak između dugmadi, providnost i osvetljenost ivice staklene navigacione trake, uz pregled. Dugmad koja ne stanu u širinu ekrana su skrivene</string>
@@ -1129,7 +1129,7 @@ Dodirnite ispod dva puta da snimite SponsorBlock segment"</string>
   <string name="morphe_music_lyrics_transcribe_out_of_credits">QuickLRC krediti su potrošeni za ovu numeru</string>
   <string name="morphe_music_lyrics_about_summary">"Tekstovi pesama se uparuju po naslovu i izvođaču, neuobičajeni metapodaci mogu ništa ne pronaći ili pogrešnu verziju. Koristite osvežavanje za prelazak na druge verzije. Provajderi označeni * zahtevaju token. Svi omogućeni provajderi nisu uvek traženi redom, već odgovaraju na osnovu svoje brzine.
 
-Tekstovi pesama dolaze od usluga trećih strana koje nisu povezane s Morphe-om, niti ga sponzorišu ili podržavaju. Svaka se koristi onako kako jeste: tekstovi pesama, njihova dostupnost i licenciranje ostaju kod tih usluga i njihovih davalaca dozvole, a njihovo korišćenje može biti podložno njihovim uslovima korišćenja. Ono što stigne do omogućene usluge je samo pretraga koju ste tražili - naslov, izvođač i, gde ta usluga to zahteva, video ID. Opcionu AI krajnju tačku i QuickLRC transkripciju pokreću tek nakon što ih podesite i one primaju tekst pesme ili video URL numere"</string>
+Tekstovi pesama dolaze od usluga trećih strana koje nisu povezane s G Tube-om, niti ga sponzorišu ili podržavaju. Svaka se koristi onako kako jeste: tekstovi pesama, njihova dostupnost i licenciranje ostaju kod tih usluga i njihovih davalaca dozvole, a njihovo korišćenje može biti podložno njihovim uslovima korišćenja. Ono što stigne do omogućene usluge je samo pretraga koju ste tražili - naslov, izvođač i, gde ta usluga to zahteva, video ID. Opcionu AI krajnju tačku i QuickLRC transkripciju pokreću tek nakon što ih podesite i one primaju tekst pesme ili video URL numere"</string>
   <string name="morphe_music_lyrics_source_advice_summary">Uključite samo pružače koje koristite ili zadržite podrazumevano - stalni zahtevi mogu preopteretiti male zajedničke stranice sa tekstovima</string>
   <string name="morphe_music_lyrics_hide_info_title">Sakrij red s informacijama</string>
   <string name="morphe_music_lyrics_hide_info_summary">Sakrij red s informacijama prikazan ispod stihova.</string>

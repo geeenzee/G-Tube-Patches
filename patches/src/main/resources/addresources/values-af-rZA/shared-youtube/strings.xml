@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Die geanimeerde logo wat gewys word terwyl die toepassing by bekendstelling oopmaak</string>
   <string name="morphe_splash_screen_style_entry_1">Deaktiveer</string>
   <string name="morphe_splash_screen_style_entry_2">Kleur</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe Kleur</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube Kleur</string>
   <string name="morphe_splash_screen_style_entry_4">Monochroom</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monochroom</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monochroom</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Herbegin om die opstelling te voltooi</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Om die ikoon oral te verander, pas die patch weer toe en verander die patchopsie
   <string name="morphe_custom_branding_notification_icon_entry_1">Pas by app-ikoon</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe speel</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe Kennisgewing</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube Kennisgewing</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Jou kykgeskiedenis word nie gestoor nie.&lt;br&gt;&lt;br&gt;Dit word heel waarskynlik veroorsaak deur \'n DNS-advertensieblokkeerder of \'n netwerkproxy.&lt;br&gt;&lt;br&gt;Om dit op te los, voeg &lt;b&gt;s.youtube.com&lt;/b&gt; by die witlys of skakel alle DNS-blokkeerders en -proxies af</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Videostrome naboots</string>
@@ -210,7 +210,7 @@ Om aan te meld, tik hieronder op Gaan voort"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Suksesvol annteken</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Verifikasie is gestoor
 
-• U Morphe-instellings sal nie Android VR-verifikasie invoer/uitvoer nie.
+• U G Tube-instellings sal nie Android VR-verifikasie invoer/uitvoer nie.
 • Indien hierdie app vir 6 maande nie gebruik word nie, sal Google hierdie verifikasie verwyder nie.
 • U moet weer aanteken indien u u Google-wagwoord verander of hierdie toestel van u Google-instellings deregistreer."</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Web-intekening</string>
@@ -230,7 +230,7 @@ Om aan te meld, tik hieronder op Gaan voort"</string>
 Om in te teken, druk voortgaan hieronder"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Teken-in gestoor
 
-• Jou Morphe-instellings sal nie die YouTube-webwerf teken-in invoer/uitvoer nie
+• Jou G Tube-instellings sal nie die YouTube-webwerf teken-in invoer/uitvoer nie
 • As Google die teken-in beëindig, word video's sonder teken-in gespeel totdat jy weer teken in
 • Deur uit te teken, teken hierdie toestel ook uit van die YouTube-webwerf"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Web teken-in het verval, probeer om weer teken in</string>

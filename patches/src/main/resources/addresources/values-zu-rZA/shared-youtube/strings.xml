@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Ilogo ehambayo ebonakala ngenkathi uhlelo luvulwa ukusungula</string>
   <string name="morphe_splash_screen_style_entry_1">Idisayizelwe</string>
   <string name="morphe_splash_screen_style_entry_2">Umbala</string>
-  <string name="morphe_splash_screen_style_entry_3">Imibala ye-Morphe</string>
+  <string name="morphe_splash_screen_style_entry_3">Imibala ye-G Tube</string>
   <string name="morphe_splash_screen_style_entry_4">Okumnyama nokumhlophe</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monochrome</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monochrome</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Qala kabusha ukuze uqedele ukusetha</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Ukuze ushintshe i-icon yonke indawo, patch futhi ushintshe i-option ye-patch eth
   <string name="morphe_custom_branding_notification_icon_entry_1">Fanisa i-icon yohlelo</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Isaziso seMorphe</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">Isaziso seG Tube</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Umlando wakho wokubuka awugcinwa.&lt;br&gt;&lt;br&gt;Lokhu kudalwa kakhulu yi-DNS ad blocker noma i-network proxy.&lt;br&gt;&lt;br&gt;Ukuze ukulungise lokhu, faka i-&lt;b&gt;s.youtube.com&lt;/b&gt; ohwelwini lwezinto ezivumelekile noma ucishe zonke izivimbi ze-DNS nama-proxies</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Lingisa ama-stream evidiyo</string>
@@ -210,7 +210,7 @@ Ukuze ungene, cindezela uqhubeke ngezansi"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Ungene ngempumelelo</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Ukuqinisekisa kugcinwe
 
-• Izilungiselelo zakho zeMorphe ngeke zingenise/zikhiphe ukuqinisekisa kwe-Android VR
+• Izilungiselelo zakho zeG Tube ngeke zingenise/zikhiphe ukuqinisekisa kwe-Android VR
 • Uma lolu hlelo lungasetshenziswa iminyaka eyi-6, i-Google izosusa lokuqinisekisa
 • Kuzodingeka ungene futhi uma ushintsha ipasiwedi lakho loku-Google noma ususa leli kifu ezilungiselelweni zakho ze-Google"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Ukungena kuwebhu</string>
@@ -230,7 +230,7 @@ Ukuze ungene, cindezela uqhubeke ngezansi"</string>
 Ukuze ungene, press qhubeka ngezansi"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Ukungena kugcinwe
 
-• Izilungiselelo zakho ze-Morphe ngeke zifake/zikhiphe ukungena kuwebhusayithi ye-YouTube
+• Izilungiselelo zakho ze-G Tube ngeke zifake/zikhiphe ukungena kuwebhusayithi ye-YouTube
 • Uma i-Google iqeda ukungena, amavidiyo adlalwa ungangenile kuze kube yilapho ungena futhi
 • Ukuphuma kuphuma futhi leli device kuwebhusayithi ye-YouTube"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Ukungena kuwebu kuphelelwe isikhathi, zama ukungena futhi</string>

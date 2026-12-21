@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">لوگوی متحرکی که هنگام باز شدن برنامه در زمان اجرا نمایش داده می‌شود</string>
   <string name="morphe_splash_screen_style_entry_1">غیرفعال</string>
   <string name="morphe_splash_screen_style_entry_2">رنگی</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe رنگی</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube رنگی</string>
   <string name="morphe_splash_screen_style_entry_4">تک‌رنگ</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe تک‌رنگ</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube تک‌رنگ</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">برای پایان راه‌اندازی، مجدداً راه‌اندازی کنید</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Second \"item\" text"</string>
   <string name="morphe_custom_branding_notification_icon_entry_1">همسان با آیکون برنامه</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">اعلان Morphe</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">اعلان G Tube</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">سابقهٔ تماشای شما ذخیره نمی‌شود.&lt;br&gt;&lt;br&gt;این مشکل به احتمال زیاد ناشی از مسدودکنندهٔ تبلیغات DNS یا پروکسی شبکه است.&lt;br&gt;&lt;br&gt;برای رفع آن، &lt;b&gt;s.youtube.com&lt;/b&gt; را در فهرست مجاز قرار دهید یا همهٔ مسدودکننده‌ها و پروکسی‌های DNS را خاموش کنید</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">جعل جریان‌های ویدئویی</string>
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">ورود با موفقیت انجام شد</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"احراز هویت ذخیره شد
 
-• تنظیمات Morphe شما احراز هویت Android VR را وارد یا صادر نمی‌کنند
+• تنظیمات G Tube شما احراز هویت Android VR را وارد یا صادر نمی‌کنند
 • اگر این برنامه به مدت ۶ ماه استفاده نشود، Google این احراز هویت را حذف می‌کند
 • اگر گذرواژهٔ Google خود را تغییر دهید یا این دستگاه را از تنظیمات Google لغو ثبت کنید، باید دوباره وارد شوید"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">ورود به حساب وب</string>
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 برای ورود به حساب، دکمه ادامه در پایین را فشار دهید"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"ورود ذخیره شد
 
-• تنظیمات Morphe شما، ورود به وب‌سایت YouTube را وارد/خارج نخواهد کرد
+• تنظیمات G Tube شما، ورود به وب‌سایت YouTube را وارد/خارج نخواهد کرد
 • اگر Google ورود را پایان دهد، ویدیوها تا زمانی که دوباره وارد شوید، در حالت خارج از حساب پخش می‌شوند
 • خارج شدن از حساب، این دستگاه را از وب‌سایت YouTube نیز خارج می‌کند"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">ورود به وب منقضی شده است، دوباره برای ورود تلاش کنید</string>

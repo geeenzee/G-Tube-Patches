@@ -340,8 +340,8 @@ Second \"item\" text"</string>
   <string name="morphe_navigation_bar_shortcut_favorite">Obľúbené</string>
   <string name="morphe_navigation_bar_shortcut_favorite_editor">Obľúbený subreddit</string>
   <string name="morphe_navigation_bar_shortcut_modqueue">Moderatorský front</string>
-  <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-  <string name="morphe_navigation_bar_shortcut_morphe_editor">Nastavenia Morphe</string>
+  <string name="morphe_navigation_bar_shortcut_morphe">G Tube</string>
+  <string name="morphe_navigation_bar_shortcut_morphe_editor">Nastavenia G Tube</string>
   <string name="morphe_navigation_bar_shortcut_popular">Populárne</string>
   <string name="morphe_navigation_bar_shortcut_popular_editor">r/popular</string>
   <string name="morphe_navigation_bar_shortcut_saved">Uložené</string>
@@ -459,8 +459,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_resources_shelf_title">Skryť ponuku \'Resources\'</string>
   <string name="morphe_hide_start_a_community_shelf_title">Skryť ponuku \'Vytvoriť komunitu\'</string>
   <!-- layout.sidebar.settingsInSidebarPatch -->
-  <string name="morphe_settings_in_sidebar_title">Zobraziť nastavenia Morphe</string>
-  <string name="morphe_settings_in_sidebar_summary">Zobrazuje nastavenia Morphe v hornej časti bočného panela</string>
+  <string name="morphe_settings_in_sidebar_title">Zobraziť nastavenia G Tube</string>
+  <string name="morphe_settings_in_sidebar_summary">Zobrazuje nastavenia G Tube v hornej časti bočného panela</string>
   <!-- layout.sidepanel.postSidePanelPatch -->
   <string name="morphe_post_bottom_sheet_title">Spodný panel príspevku</string>
   <string name="morphe_post_bottom_sheet_summary">Na užších obrazovkách sa príspevky otvárajú v paneli nad feedom. Ak chcete panel zatvoriť, zmavenite nadol v hornej časti príspevku alebo klepnite na feed</string>

@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Аппликейшн ачааллах үед гардаг хөдөлгөөнт лого</string>
   <string name="morphe_splash_screen_style_entry_1">Идэвхгүй</string>
   <string name="morphe_splash_screen_style_entry_2">Өнгө</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe Өнгөт</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube Өнгөт</string>
   <string name="morphe_splash_screen_style_entry_4">Монохром</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monochrome</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monochrome</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Тохиргоог дуусгахын тулд дахин ачаална уу</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -112,7 +112,7 @@ Second \"item\" text"</string>
   <string name="morphe_custom_branding_notification_icon_entry_1">Апп-ын дүрстэй тааруулах</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe-ийн мэдэгдэл</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube-ийн мэдэгдэл</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Таны үзсэн түүх хадгалагдахгүй байна.&lt;br&gt;&lt;br&gt;Энэ нь ихэвчлэн DNS зар шугалуулагч эсвэл сүлжээний прокси-оос болсон байж болно.&lt;br&gt;&lt;br&gt;Үүнийг засахын тулд &lt;b&gt;s.youtube.com&lt;/b&gt; хаягийг зөвшөөрөгдсөн жагсаалтад нэмэх эсвэл бүх DNS шугалуулагч болон прокси-г унтраана уу</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Видео урсгалыг дуурайх</string>
@@ -211,7 +211,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Амжилттай нэвтэрлээ</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Баталгаажуулалт хадгалагдлаа
 
-• Таны Morphe тохиргоо Android VR баталгаажуулалтыг импортлах/экспортлохгүй
+• Таны G Tube тохиргоо Android VR баталгаажуулалтыг импортлах/экспортлохгүй
 • Хэрэв энэ аппликейшнийг 6 сарын турш ашиглаагүй бол Google энэ баталгаажуулалтыг устгах болно
 • Хэрэв та Google нууц үгээ сольсон эсвэл Google тохиргооноосоо энэ төхөөрөмжийг хассан бол дахин нэвтрэх шаардлагатай болно"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Вебээр нэвтрэх</string>
@@ -231,7 +231,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 Нэвтрэхийн тулд доорх үргэлжлүүлэх товчийг дарна уу"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Нэвтрэлт хадгалагдлаа
 
-• Таны Morphe тохиргоо нь YouTube вэб сайтын нэвтрэлтийг импортлох/экспортлохгүй
+• Таны G Tube тохиргоо нь YouTube вэб сайтын нэвтрэлтийг импортлох/экспортлохгүй
 • Хэрэв Google нэвтрэлтийг дуусгавал, та дахин нэвтрэх хүртэл видеонууд нэвтрээгүй төлөвт тоглогдоно
 • Гарцах нь энэ төхөөрөмжийг YouTube вэб сайтаас мөн гаргадаг"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Вэб нэвтрэлт дууссан тул дахин нэвтрэхийг оролдоно уу</string>

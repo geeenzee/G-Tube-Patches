@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Logo hoạt họa hiển thị khi ứng dụng mở lúc khởi chạy</string>
   <string name="morphe_splash_screen_style_entry_1">Tắt</string>
   <string name="morphe_splash_screen_style_entry_2">Màu</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe Có màu</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube Có màu</string>
   <string name="morphe_splash_screen_style_entry_4">Đơn sắc</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Đơn sắc</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Đơn sắc</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Khởi động lại để hoàn tất thiết lập</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Cài đặt này sẽ không thay đổi biểu tượng ở bất kỳ vị tr�
   <string name="morphe_custom_branding_notification_icon_entry_1">Khớp biểu tượng ứng dụng</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Thông báo Morphe</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">Thông báo G Tube</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Nhật ký xem của bạn hiện không được lưu lại.&lt;br&gt;&lt;br&gt;Nguyên nhân thường là do DNS chặn quảng cáo hoặc proxy mạng.&lt;br&gt;&lt;br&gt;Để khắc phục, hãy thêm &lt;b&gt;s.youtube.com&lt;/b&gt; vào danh sách cho phép, hoặc tắt tất cả DNS và proxy</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Giả mạo luồng phát video</string>
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Đã đăng nhập thành công</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Đã lưu xác thực
 
-• Các cài đặt Morphe của bạn sẽ không nhập/xuất xác thực Android VR
+• Các cài đặt G Tube của bạn sẽ không nhập/xuất xác thực Android VR
 • Nếu ứng dụng này không được sử dụng trong 6 tháng thì Google sẽ xóa xác thực này
 • Nếu bạn thay đổi mật khẩu Google hoặc xóa bỏ cài đặt thiết bị này khỏi cài đặt Google thì cần đăng nhập lại"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Đăng nhập Web</string>
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 Để đăng nhập, hãy nhấn tiếp tục bên dưới"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Đã lưu thông tin đăng nhập
 
-• Các cài đặt Morphe của bạn sẽ không nhập/xuất thông tin đăng nhập trang web YouTube
+• Các cài đặt G Tube của bạn sẽ không nhập/xuất thông tin đăng nhập trang web YouTube
 • Nếu Google kết thúc phiên đăng nhập, video sẽ được phát ở trạng thái chưa đăng nhập cho đến khi bạn đăng nhập lại
 • Đăng xuất cũng sẽ đăng xuất thiết bị này khỏi trang web YouTube"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Phiên đăng nhập web đã hết hạn, hãy thử đăng nhập lại</string>

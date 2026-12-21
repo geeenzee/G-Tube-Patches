@@ -445,7 +445,7 @@ Menjeda crossfade untuk menonton video musik dapat membuat beberapa video menjad
   <string name="morphe_music_hide_navigation_bar_upgrade_button_title">Sembunyikan tombol Upgrade</string>
   <!-- 'Downloads' should be translated using the same localized wording YouTube Music displays for the tab. -->
   <string name="morphe_music_show_navigation_bar_downloads_button_title">Tampilkan tombol Download</string>
-  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Saat diaktifkan, ketuk membuka setelan Morphe dan tahan membuka setelan YouTube Music, nonaktifkan untuk menukarnya</string>
+  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Saat diaktifkan, ketuk membuka setelan G Tube dan tahan membuka setelan YouTube Music, nonaktifkan untuk menukarnya</string>
   <string name="morphe_music_navigation_bar_glass_summary">Menampilkan bilah navigasi sebagai kapsul transparan, bulat, dan mengapung</string>
   <string name="morphe_music_navigation_bar_glass_size_title">Ukuran dan gaya bilah navigasi kaca</string>
   <string name="morphe_music_navigation_bar_glass_size_summary">Sesuaikan tinggi, lebar, jarak tombol, opasitas, dan kecerahan tepi bilah navigasi kaca, dengan pratinjau. Tombol yang tidak pas dengan lebar layar akan disembunyikan</string>
@@ -1129,7 +1129,7 @@ Ketuk dua kali di bawah untuk merekam segmen SponsorBlock"</string>
   <string name="morphe_music_lyrics_transcribe_out_of_credits">Kredit QuickLRC telah habis untuk trek ini</string>
   <string name="morphe_music_lyrics_about_summary">"Lirik dicocokkan berdasarkan judul dan artis, metadata yang tidak biasa mungkin tidak menemukan apa-apa atau versi yang salah. Gunakan refresh untuk beralih versi. Penyedia yang ditandai * memerlukan token. Tidak semua penyedia yang diaktifkan selalu diminta sesuai urutan Anda, tetapi merespons berdasarkan kecepatan mereka.
 
-Lirik berasal dari layanan pihak ketiga yang tidak berafiliasi, disponsori, atau didukung oleh Morphe. Masing-masing digunakan apa adanya: lirik, ketersediaan, dan lisensinya tetap berada di layanan tersebut dan pemberi lisensi, serta menggunakannya dapat tunduk pada syarat layanan mereka. Yang dikirim ke layanan yang diaktifkan hanyalah lookup yang Anda minta - yaitu judul, artis, dan, dimana layanan itu memerlukannya, ID video. Titik akhir AI opsional dan transkripsi QuickLRC hanya berjalan setelah Anda mengkonfigurasinya, dan menerima teks lirik atau URL video trek."</string>
+Lirik berasal dari layanan pihak ketiga yang tidak berafiliasi, disponsori, atau didukung oleh G Tube. Masing-masing digunakan apa adanya: lirik, ketersediaan, dan lisensinya tetap berada di layanan tersebut dan pemberi lisensi, serta menggunakannya dapat tunduk pada syarat layanan mereka. Yang dikirim ke layanan yang diaktifkan hanyalah lookup yang Anda minta - yaitu judul, artis, dan, dimana layanan itu memerlukannya, ID video. Titik akhir AI opsional dan transkripsi QuickLRC hanya berjalan setelah Anda mengkonfigurasinya, dan menerima teks lirik atau URL video trek."</string>
   <string name="morphe_music_lyrics_source_advice_summary">Hanya aktifkan penyedia yang Anda gunakan, atau biarkan default - permintaan terus-menerus dapat membebani situs lirik komunitas kecil</string>
   <string name="morphe_music_lyrics_hide_info_title">Sembunyikan baris kredit</string>
   <string name="morphe_music_lyrics_hide_info_summary">Sembunyikan baris kredit yang ditampilkan di bawah lirik</string>

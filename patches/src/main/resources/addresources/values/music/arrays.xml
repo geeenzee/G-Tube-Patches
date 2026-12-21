@@ -389,9 +389,9 @@
     </string-array>
 <string-array name="morphe_discord_rpc_activity_name_entries">
         <item>YouTube Music</item>
-        <item>YouTube Music Morphe</item>
+        <item>YouTube Music G Tube</item>
         <item>YT Music</item>
-        <item>YT Music Morphe</item>
+        <item>YT Music G Tube</item>
         <item>@string/morphe_discord_rpc_activity_name_entry_author</item>
         <item>@string/morphe_discord_rpc_activity_name_entry_title</item>
     </string-array>

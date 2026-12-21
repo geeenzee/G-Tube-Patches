@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">ॲप सुरू होताना दिसणारा अ‍ॅनिमेटेड लोगो</string>
   <string name="morphe_splash_screen_style_entry_1">बंद</string>
   <string name="morphe_splash_screen_style_entry_2">रंग</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe कलर</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube कलर</string>
   <string name="morphe_splash_screen_style_entry_4">मोनोक्रोम</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe मोनोक्रोम</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube मोनोक्रोम</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">सेटअप पूर्ण करण्यासाठी रीस्टार्ट करा</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">सक्सेसफुली साइन इन झाले</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"ऑथेंटिकेशन सेव्ह झाले
 
-• तुमचे Morphe सेटिंग्ज Android VR ऑथेंटिकेशन इम्पोर्ट/एक्सपोर्ट करणार नाहीत
+• तुमचे G Tube सेटिंग्ज Android VR ऑथेंटिकेशन इम्पोर्ट/एक्सपोर्ट करणार नाहीत
 • जर हे ॲप 6 महिन्यांसाठी वापरले नसेल, तर Google हे ऑथेंटिकेशन काढून टाकेल
 • तुम्ही तुमचे Google पासवर्ड बदलल्यास किंवा तुमच्या Google सेटिंग्जमधून हे डिव्हाइस अनरजिस्टर केल्यास तुम्हाला पुन्हा साइन इन करावे लागेल"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">वेब साइन इन</string>
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 साइन इन करण्यासाठी, खाली 'कंटिन्यू' दाबा"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"साइन-इन सेव्ह केले
 
-• तुमच्या Morphe सेटिंग्ज YouTube वेबसाइट साइन-इन इम्पोर्ट/एक्सपोर्ट करणार नाहीत
+• तुमच्या G Tube सेटिंग्ज YouTube वेबसाइट साइन-इन इम्पोर्ट/एक्सपोर्ट करणार नाहीत
 • जर Google ने साइन-इन समाप्त केले, तर तुम्ही पुन्हा साइन इन करेपर्यंत व्हिडिओ साइन आउट होऊन प्ले होतील
 • साइन आउट केल्याने हे डिव्हाइस YouTube वेबसाइटवरून देखील साइन आउट होईल"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">वेब साइन इनची मुदत संपली आहे, कृपया पुन्हा साइन इन करण्याचा प्रयत्न करा</string>

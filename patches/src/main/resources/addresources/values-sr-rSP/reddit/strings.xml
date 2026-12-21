@@ -340,8 +340,8 @@ Second \"item\" text"</string>
   <string name="morphe_navigation_bar_shortcut_favorite">Омиљено</string>
   <string name="morphe_navigation_bar_shortcut_favorite_editor">Омиљени subreddit</string>
   <string name="morphe_navigation_bar_shortcut_modqueue">Ред за модерирање</string>
-  <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-  <string name="morphe_navigation_bar_shortcut_morphe_editor">Morphe подешавања</string>
+  <string name="morphe_navigation_bar_shortcut_morphe">G Tube</string>
+  <string name="morphe_navigation_bar_shortcut_morphe_editor">G Tube подешавања</string>
   <string name="morphe_navigation_bar_shortcut_popular">Популарно</string>
   <string name="morphe_navigation_bar_shortcut_popular_editor">r/popular</string>
   <string name="morphe_navigation_bar_shortcut_saved">Сачувано</string>
@@ -459,8 +459,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_resources_shelf_title">Сакриј полицу „Ресурси“</string>
   <string name="morphe_hide_start_a_community_shelf_title">Сакриј полицу „Покрени заједницу“</string>
   <!-- layout.sidebar.settingsInSidebarPatch -->
-  <string name="morphe_settings_in_sidebar_title">Прикажи подешавања Morphe-а</string>
-  <string name="morphe_settings_in_sidebar_summary">Приказује подешавања Morphe-а на врху бочне траке</string>
+  <string name="morphe_settings_in_sidebar_title">Прикажи подешавања G Tube-а</string>
+  <string name="morphe_settings_in_sidebar_summary">Приказује подешавања G Tube-а на врху бочне траке</string>
   <!-- layout.sidepanel.postSidePanelPatch -->
   <string name="morphe_post_bottom_sheet_title">Дно листа објаве</string>
   <string name="morphe_post_bottom_sheet_summary">На ужем екранима, објаве се отварају у листу преко фида. Превуците надоле на врху објаве или додирните фид да бисте га затворили</string>

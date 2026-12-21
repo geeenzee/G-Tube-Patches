@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Het geanimeerde logo dat wordt getoond wanneer de app bij het opstarten opent</string>
   <string name="morphe_splash_screen_style_entry_1">Uitgeschakeld</string>
   <string name="morphe_splash_screen_style_entry_2">Kleur</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe Kleur</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube Kleur</string>
   <string name="morphe_splash_screen_style_entry_4">Monochroom</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monochrome</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monochrome</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Herstarten om de installatie te voltooien</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Om het pictogram overal te wijzigen, moet je opnieuw patchen en de patchoptie 'A
   <string name="morphe_custom_branding_notification_icon_entry_1">Match app-icoon</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe Melding</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube Melding</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Uw kijkgeschiedenis wordt niet opgeslagen.&lt;br&gt;&lt;br&gt;Dit wordt hoogstwaarschijnlijk veroorzaakt door een DNS-adblocker of netwerkproxy.&lt;br&gt;&lt;br&gt;Om dit te verhelpen, voegt u &lt;b&gt;s.youtube.com&lt;/b&gt; toe aan de witte lijst of schakelt u alle DNS-blokkers en proxies uit</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Videostreams spoofen</string>
@@ -210,7 +210,7 @@ Klik hieronder op doorgaan om aan te melden"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Succesvol ingelogd</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Authenticatie is opgeslagen
 
-• Je Morphe-instellingen importeren of exporteren de Android VR-authenticatie niet
+• Je G Tube-instellingen importeren of exporteren de Android VR-authenticatie niet
 • Als deze app 6 maanden niet wordt gebruikt, verwijdert Google deze authenticatie
 • Je moet opnieuw inloggen als je je Google-wachtwoord wijzigt of dit apparaat verwijdert uit je Google-instellingen"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Web-aanmelding</string>
@@ -230,7 +230,7 @@ Klik hieronder op doorgaan om aan te melden"</string>
 Druk hieronder op doorgaan om aan te melden"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Aanmelding opgeslagen
 
-• Je Morphe-instellingen importeren/exporteren de aanmelding van de YouTube-website niet
+• Je G Tube-instellingen importeren/exporteren de aanmelding van de YouTube-website niet
 • Als Google de aanmelding beëindigt, worden video's afgespeeld zonder aanmelding totdat je opnieuw aanmeldt
 • Afmelden logt dit apparaat ook uit bij de YouTube-website"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Webaanmelding verlopen, probeer opnieuw aan te melden</string>

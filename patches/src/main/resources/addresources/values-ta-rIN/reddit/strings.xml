@@ -308,8 +308,8 @@ Second \"item\" text"</string>
   <string name="morphe_navigation_bar_shortcut_favorite">விருப்பமானது</string>
   <string name="morphe_navigation_bar_shortcut_favorite_editor">விருப்பமான சப்ரெடிட்</string>
   <string name="morphe_navigation_bar_shortcut_modqueue">மாடரேட்டர் வரிசை</string>
-  <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-  <string name="morphe_navigation_bar_shortcut_morphe_editor">Morphe அமைப்புகள்</string>
+  <string name="morphe_navigation_bar_shortcut_morphe">G Tube</string>
+  <string name="morphe_navigation_bar_shortcut_morphe_editor">G Tube அமைப்புகள்</string>
   <string name="morphe_navigation_bar_shortcut_popular">பிரபலமானவை</string>
   <string name="morphe_navigation_bar_shortcut_popular_editor">r/popular</string>
   <string name="morphe_navigation_bar_shortcut_saved">சேமிக்கப்பட்டது</string>
@@ -419,8 +419,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_reddit_pro_shelf_title">\'Reddit Pro\' அலமாரியை மறைக்கவும்</string>
   <string name="morphe_hide_start_a_community_shelf_title">\'ஒரு சமூகத்தைத் தொடங்குங்கள்\' அடுக்கு மறைக்கவும்</string>
   <!-- layout.sidebar.settingsInSidebarPatch -->
-  <string name="morphe_settings_in_sidebar_title">Morphe அமைப்புகளைக் காட்டு</string>
-  <string name="morphe_settings_in_sidebar_summary">சைட்பாரின் மேற்பகுதியில் Morphe அமைப்புகளைக் காட்டுகிறது</string>
+  <string name="morphe_settings_in_sidebar_title">G Tube அமைப்புகளைக் காட்டு</string>
+  <string name="morphe_settings_in_sidebar_summary">சைட்பாரின் மேற்பகுதியில் G Tube அமைப்புகளைக் காட்டுகிறது</string>
   <!-- layout.sidepanel.postSidePanelPatch -->
   <string name="morphe_post_bottom_sheet_title">பதிவு அடிப் பகுதித் தாள்</string>
   <string name="morphe_post_bottom_sheet_summary">குறுகிய திரைகளில், பதிவுகள் ஃபீடிற்கு மேல் ஒரு தாளில் திறக்கும். அதை மூட, பதிவின் மேற்புறத்தில் கீழ்நோக்கி நகர்த்தவும் அல்லது ஃபீடைத் தட்டவும்</string>

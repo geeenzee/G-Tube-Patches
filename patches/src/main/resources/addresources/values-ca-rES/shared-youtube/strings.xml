@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">El logotip animat que es mostra mentre l\'aplicació s\'obre en l\'inici</string>
   <string name="morphe_splash_screen_style_entry_1">Desactivada</string>
   <string name="morphe_splash_screen_style_entry_2">Color</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe Color</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube Color</string>
   <string name="morphe_splash_screen_style_entry_4">Monocrom</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monocrom</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monocrom</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Reinicia per acabar la configuració</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Per canviar la icona a tot arreu, aplica el patch novament i canvia l'opció de 
   <string name="morphe_custom_branding_notification_icon_entry_1">Igual que la icona de l\'app</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Avís de Morphe</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">Avís de G Tube</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">L\'historial de visionat no s\'està desant.&lt;br&gt;&lt;br&gt; Això és causat molt probablement per un bloquejador d\'anuncis DNS o un proxy de xarxa.&lt;br&gt;&lt;br&gt; Per solucionar-ho, afegiu &lt;b&gt;s.youtube.com&lt;/b&gt; a la llista blanca o desactiveu tots els bloquejadors DNS i proxies</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Simular fluxos de vídeo</string>
@@ -210,7 +210,7 @@ Per iniciar la sessió, premeu continuar a continuació"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">S\'ha iniciat la sessió correctament</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Autenticació desada
 
-• La configuració de Morphe no importarà/exportarà l'autenticació d'Android VR
+• La configuració de G Tube no importarà/exportarà l'autenticació d'Android VR
 • Si aquesta aplicació no s'utilitza durant 6 mesos, Google eliminarà aquesta autenticació
 • Haurà de tornar a iniciar la sessió si canvia la contrasenya de Google o desregistra aquest dispositiu de la configuració de Google"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Inici de sessió web</string>
@@ -230,7 +230,7 @@ Per iniciar la sessió, premeu continuar a continuació"</string>
 Per iniciar la sessió, premeu continuar a continuació"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Inici de sessió desat
 
-• Els vostres ajusts de Morphe no importaran/exportaran l'inici de sessió del lloc web de YouTube
+• Els vostres ajusts de G Tube no importaran/exportaran l'inici de sessió del lloc web de YouTube
 • Si Google finalitza l'inici de sessió, els vídeos es reproduiran sense iniciar sessió fins que torneu a iniciar-la
 • Tancar la sessió també tancarà la sessió d'aquest dispositiu al lloc web de YouTube"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">L\'inici de sessió web ha caducat, intenteu iniciar sessió novament</string>

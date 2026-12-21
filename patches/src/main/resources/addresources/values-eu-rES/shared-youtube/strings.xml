@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Appa abiaritzean agertzen den logotipo animatua</string>
   <string name="morphe_splash_screen_style_entry_1">Desaktibatuta</string>
   <string name="morphe_splash_screen_style_entry_2">Kolorea</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe Kolorea</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube Kolorea</string>
   <string name="morphe_splash_screen_style_entry_4">Monokromoa</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monokromoa</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monokromoa</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Berrabiarazi konfigurazioa amaitzeko</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Ikonoa leku guztietan aldatzeko, berriro patch-atu eta aldatu 'Aplikazioaren iko
   <string name="morphe_custom_branding_notification_icon_entry_1">Aplikazioaren ikonoarekin bat etorri</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe oharra</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube oharra</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Zure ikusi-historia ez da gordetzen.&lt;br&gt;&lt;br&gt;Hau DNS publizitate-blokeatzaile batek edo sare-proxy batek eragin dezake.&lt;br&gt;&lt;br&gt;Hau konpontzeko, gehitu &lt;b&gt;s.youtube.com&lt;/b&gt; zerrenda zurian edo desaktibatu DNS blokeatzaile eta proxy guztiak</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Bideo-fluxuak imitatu</string>
@@ -210,7 +210,7 @@ Saioa hasteko, sakatu behean jarraitu"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Saioa ongi hasi da</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Autentifikazioa gorde da
 
-• Morphe konfigurazioek ez dute Android VR autentifikazioa inportatu/esportatuko
+• G Tube konfigurazioek ez dute Android VR autentifikazioa inportatu/esportatuko
 • Aplikazio hau 6 hilabetez erabili gabe badago, Googlek autentifikazio hau kenduko du
 • Google pasahitza aldatzen baduzu edo gailu hau Google ezarpenetatik kentzen baduzu, berriro saioa hasi beharko duzu"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Web bidean saioa hasi insurgents</string>
@@ -230,7 +230,7 @@ Saioa hasteko, sakatu behean jarraitu"</string>
 Saioa hasteko, sakatu beheko jarraipena"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Sarrera gorde da
 
-• Zure Morphe konfigurazioek ez dute YouTube webguneko sarrera inportatuko/esportatuko
+• Zure G Tube konfigurazioek ez dute YouTube webguneko sarrera inportatuko/esportatuko
 • Googlek sarrera amaituta, bideoak saioa hasi gabe joko dira berriro saioa hasi arte
 • Saioa itxilota, gailu honek ere YouTube webguneko saioa itxildu egingo du"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Web sarrera iraungi da, saiatu berriro saioa hasten</string>

@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Қосымша іске қосылғанда көрсетілетін анимацияланған логотип рұксқаты</string>
   <string name="morphe_splash_screen_style_entry_1">Өшірілген</string>
   <string name="morphe_splash_screen_style_entry_2">Түс</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe түсі</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube түсі</string>
   <string name="morphe_splash_screen_style_entry_4">Монохромды</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monochrome</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monochrome</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Баптауды аяқтау үшін қайта қосыңыз</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Second \"item\" text"</string>
   <string name="morphe_custom_branding_notification_icon_entry_1">Қолданба белгішесіне сәйкестендіру</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe хабарламасы</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube хабарламасы</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Сіздің қарау тарихыңыз сақталмай тұр.&lt;br&gt;&lt;br&gt;Бұл, сірә, DNS жарнама бұғаттағышының немесе желілік проксидің әсерінен болуы мүмкін.&lt;br&gt;&lt;br&gt;Мұны түзету үшін &lt;b&gt;s.youtube.com&lt;/b&gt; адресын ақ тізімге қосыңыз немесе барлық DNS бұғаттағыштар мен проксилерді өшіріңіз</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Бейне ағындарын имитациялау</string>
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Жүйеге сәтті кірдіңіз</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Аутентификация сақталды
 
-• Morphe баптаулары Android VR аутентификациясын импорттамайды/экспорттамайды
+• G Tube баптаулары Android VR аутентификациясын импорттамайды/экспорттамайды
 • Егер бұл қолданба 6 ай бойы пайдаланылмаса, Google бұл аутентификацияны жояды
 • Егер Google құпия сөзіңізді өзгертсеңіз немесе бұл құрылғыны Google баптауларынан тіркеуден шығарсаңыз, қайта кіруіңіз қажет болады"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Веб-кіру кіру</string>
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 Кіру үшін төмендегі \"Жалғастыру\" батырмасын басыңыз"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Кіру сақталды
 
-• Morphe параметрлері YouTube веб-сайтына кіруді импорттамайды/экспорттамайды
+• G Tube параметрлері YouTube веб-сайтына кіруді импорттамайды/экспорттамайды
 • Егер Google сеансты аяқтаса, қайта кіргеніңіз əзірге бейнелер жүйеге кірмей ойнатылады
 • Жүйеден шығу бұл құрылғыны YouTube веб-сайтынан да шығарады"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Веб-кіру мерзімі аяқталды, қайта кіріп көріңіз</string>

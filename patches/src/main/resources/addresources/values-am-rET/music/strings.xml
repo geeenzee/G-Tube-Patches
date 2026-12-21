@@ -445,7 +445,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_navigation_bar_upgrade_button_title">የማሻሻያ ቁልፍን ደብቅ</string>
   <!-- 'Downloads' should be translated using the same localized wording YouTube Music displays for the tab. -->
   <string name="morphe_music_show_navigation_bar_downloads_button_title">የየመውረጃዎች ቁልፍን አሳይ</string>
-  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">ሲበራ፣ አንዴ በመንካት የMorphe ቅንብሮችን ይከፍታል እና ረጅም ተጭኖ በመያዝ የYouTube Music ቅንብሮችን ይከፍታል፤ ለመቀያየር ያጥፉት</string>
+  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">ሲበራ፣ አንዴ በመንካት የG Tube ቅንብሮችን ይከፍታል እና ረጅም ተጭኖ በመያዝ የYouTube Music ቅንብሮችን ይከፍታል፤ ለመቀያየር ያጥፉት</string>
   <string name="morphe_music_navigation_bar_glass_summary">የአሰሳ አሞሌውን እንደ ተንሳፋሪ፣ ክብ እና ግልጽ ካፕሱል ያሳያል</string>
   <string name="morphe_music_navigation_bar_glass_size_title">የብርጭቆ ናቪጌሽን ባር መጠን እና ስታይል</string>
   <string name="morphe_music_navigation_bar_glass_size_summary">የብርጭቆ ናቪጌሽን ባርን ቁመት፣ ስፋት፣ የቁልፎች ክፍተት፣ ግልጽነት እና የጠርዙን ብርሃን በቅድመ እይታ ያስተካክሉ። በስክሪኑ ስፋት ውስጥ የማይገቡ ቁልፎች ይደበቃሉ</string>
@@ -1129,7 +1129,7 @@ Rime Wordlist ሊያነባቸው የሚገቡትን ዝርዝሮች ምልክት
   <string name="morphe_music_lyrics_transcribe_out_of_credits">ለዚህ ትራክ የ QuickLRC ክሬዲቶች አልቀዋል</string>
   <string name="morphe_music_lyrics_about_summary">"የዘፈን ግጥሞች በርዕስ እና በዘፋኝ ይዛመዳሉ፣ ያልተለመዱ ሜታዳታዎች ምንም ነገር ላይያገኙ ወይም የተሳሳተ ስሪት ሊያሳዩ ይችላሉ። ስሪቶችን ለመቀየር refresh ይጠቀሙ። በ * ምልክት የተደረገላቸው አቅራቢዎች ቶከን (token) ያስፈልጋቸዋል። ሁሉም የነቁ አቅራቢዎች ሁልጊዜ በእርስዎ ቅደም ተከተል ላይጠየቁ ይችላሉ፣ ነገር ግን ምላሽ የሚሰጡት በፍጥነታቸው ላይ ተመስርቶ ነው።
 
-ግጥሞች ከ Morphe ጋር ግንኙነት በሌላቸው፣ ስፖንሰር ካልተደረጉ ወይም በ Morphe ካልጸደቁ የሶስተኛ ወገን አገልግሎቶች የሚመጡ ናቸው። እያንዳንዱ አገልግሎት እንዳለ ጥቅም ላይ ይውላል፡ ግጥሞቹ፣ ተገኝነት እና ፈቃዶቻቸው በእነዚያ አገልግሎቶች እና ፈቃድ ሰጪዎቻቸው ዘንድ ይቀራሉ፣ እና እነሱን መጠቀም የአገልግሎት ውላቸውን ሊያስገድድ ይችላል። ወደሚሠራ አገልግሎት የሚላከው እርስዎ የጠየቁት ፍለጋ ብቻ ነው - ርዕሱ፣ ዘፋኙ እና አገልግሎቱ በሚፈልግበት ጊዜ የቪዲዮ መታወቂያው (ID)። አማራጭ የ AI endpoint እና QuickLRC ትራንስክሪፕሽን የሚሰሩት እርስዎ ካስተካከሏቸው በኋላ ብቻ ነው፣ እና የግጥሙን ጽሑፍ ወይም የትራኩን የቪዲዮ URL ይቀበላሉ።"</string>
+ግጥሞች ከ G Tube ጋር ግንኙነት በሌላቸው፣ ስፖንሰር ካልተደረጉ ወይም በ G Tube ካልጸደቁ የሶስተኛ ወገን አገልግሎቶች የሚመጡ ናቸው። እያንዳንዱ አገልግሎት እንዳለ ጥቅም ላይ ይውላል፡ ግጥሞቹ፣ ተገኝነት እና ፈቃዶቻቸው በእነዚያ አገልግሎቶች እና ፈቃድ ሰጪዎቻቸው ዘንድ ይቀራሉ፣ እና እነሱን መጠቀም የአገልግሎት ውላቸውን ሊያስገድድ ይችላል። ወደሚሠራ አገልግሎት የሚላከው እርስዎ የጠየቁት ፍለጋ ብቻ ነው - ርዕሱ፣ ዘፋኙ እና አገልግሎቱ በሚፈልግበት ጊዜ የቪዲዮ መታወቂያው (ID)። አማራጭ የ AI endpoint እና QuickLRC ትራንስክሪፕሽን የሚሰሩት እርስዎ ካስተካከሏቸው በኋላ ብቻ ነው፣ እና የግጥሙን ጽሑፍ ወይም የትራኩን የቪዲዮ URL ይቀበላሉ።"</string>
   <string name="morphe_music_lyrics_source_advice_summary">የሚጠቀሙባቸውን አቅራቢዎች ብቻ ያብሩ፣ ወይም ነባሩን ይጠቀሙ - ተከታታይ ጥያቄዎች ትናንሽ የማህበረሰብ ግጥም ድረ-ገጾችን ሊያጨናንቁ ይችላሉ</string>
   <string name="morphe_music_lyrics_hide_info_title">የክሬዲት መስመሩን ደብቅ</string>
   <string name="morphe_music_lyrics_hide_info_summary">ከግጥሞቹ በታች የሚታየውን የክሬዲት መስመር ደብቅ</string>

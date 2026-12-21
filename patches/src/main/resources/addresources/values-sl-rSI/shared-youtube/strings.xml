@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Animirani logotip, ki se prikaže ob odpiranju aplikacije</string>
   <string name="morphe_splash_screen_style_entry_1">Onemogočeno</string>
   <string name="morphe_splash_screen_style_entry_2">Barva</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe v barvah</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube v barvah</string>
   <string name="morphe_splash_screen_style_entry_4">Enobarvno</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe monochromaticna</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube monochromaticna</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Za dokončanje nastavitve znova zaženite aplikacijo</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Ta nastavitev ne bo spremenila ikone na nobenem od teh mest:
   <string name="morphe_custom_branding_notification_icon_entry_1">Usklajena z ikono aplikacije</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe predvajaj</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe opozorilo</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube opozorilo</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Vaša zgodovina gledanja se ne shranjuje.&lt;br&gt;&lt;br&gt;To je verjetno posledica blokiranja DNS ali omrežnega posrednika.&lt;br&gt;&lt;br&gt;Da to popravite, dovolite &lt;b&gt;s.youtube.com&lt;/b&gt; ali izklopite vse blokatorje DNS in posrednike</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Ponarejanje video pretočnih poti</string>
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Uspešno ste prijavljeni</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Shranjeni so avtentikacijski podatki
 
-• Vaše nastavitve Morphe ne bodo uvažale/izvažale avtentikacije Android VR.
+• Vaše nastavitve G Tube ne bodo uvažale/izvažale avtentikacije Android VR.
 • Če te aplikacijo ne boste uporabljali 6 mesecev, bo Google izbrisal to avtentikacijo.
 • Ponovno se boste morali prijaviti, če spremenite geslo Google ali odstranite napravo iz nastavitev Google"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Spletna prijava</string>
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 Za prijavo pritisnite spodnji gumb za nadaljevanje"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Prijava shranjena
 
-• Vaše nastavitve Morphe ne bodo uvozile/izvozile prijave na spletno mesto YouTube
+• Vaše nastavitve G Tube ne bodo uvozile/izvozile prijave na spletno mesto YouTube
 • Če Google zaključi prijavo, se videi pred naslednjo prijavo predvajajo brez prijave
 • Odjava se prav tako izvede tudi na spletnem mestu YouTube na tej napravi"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Spletna prijava je potekla, poskusite se znova prijaviti</string>

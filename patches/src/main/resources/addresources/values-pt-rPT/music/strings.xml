@@ -165,7 +165,7 @@ Pasta de exportação: %s"</string>
   <string name="morphe_music_app_language_summary_unsupported">Requer Android 13 ou posterior</string>
   <!-- ad.hideAdsPatch -->
   <string name="morphe_music_hide_get_premium_label_title">Ocultar o rótulo \"Obter Music Premium\"</string>
-  <string name="morphe_music_hide_music_premium_promotions_title">Ocultar promoções Morphe Music Premium</string>
+  <string name="morphe_music_hide_music_premium_promotions_title">Ocultar promoções G Tube Music Premium</string>
   <!-- layout.hide.general.hideLayoutComponentsPatch -->
   <string name="morphe_music_hide_ask_for_music_shelf_title">Ocultar estante \"Pedir música\"</string>
   <string name="morphe_music_hide_podcast_episode_download_button_summary">Oculta o botão de transferência no podcast</string>
@@ -445,7 +445,7 @@ Pausar o crossfade para ver um videoclipe pode deixar alguns vídeos a preto. Pa
   <string name="morphe_music_hide_navigation_bar_upgrade_button_title">Ocultar botão de Atualizar</string>
   <!-- 'Downloads' should be translated using the same localized wording YouTube Music displays for the tab. -->
   <string name="morphe_music_show_navigation_bar_downloads_button_title">Mostrar botão de Downloads</string>
-  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Quando ativado, tocar abre as definições do Morphe e premir e manter abre as definições do YouTube Music; desativar para trocar</string>
+  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Quando ativado, tocar abre as definições do G Tube e premir e manter abre as definições do YouTube Music; desativar para trocar</string>
   <string name="morphe_music_navigation_bar_glass_summary">Exibe a barra de navegação como uma cápsula flutuante, arredondada e translúcida</string>
   <string name="morphe_music_navigation_bar_glass_size_title">Tamanho e estilo da barra de navegação de vidro</string>
   <string name="morphe_music_navigation_bar_glass_size_summary">Ajusta a altura, a largura, o espaçamento entre botões, a opacidade e o brilho da borda da barra de navegação de vidro, com uma pré-visualização. Botões que não cabem na largura da tela são ocultos</string>
@@ -1129,7 +1129,7 @@ Toque duas vezes abaixo para gravar um segmento do SponsorBlock"</string>
   <string name="morphe_music_lyrics_transcribe_out_of_credits">Os créditos do QuickLRC foram esgotados para esta faixa</string>
   <string name="morphe_music_lyrics_about_summary">"As letras são correspondidas por título e artista; metadados incomuns podem não encontrar nada ou a versão errada. Use atualizar para trocar versões. Fornecedores marcados * requerem um token. Nem todos os fornecedores ativados são sempre solicitados na sua ordem, mas respondem com base na sua velocidade.
 
-As letras vêm de serviços de terceiros que não são afiliados, patrocinados ou endossados pela Morphe. Cada um é usado tal como está: as letras, a sua disponibilidade e o seu licenciamento ficam com esses serviços e os seus licenciadores, e a sua utilização pode estar sujeita aos seus termos de serviço. O que chega a um serviço ativado é apenas a pesquisa que pediu - o título, o artista e, quando esse serviço o exige, o ID do vídeo. O endpoint de IA opcional e a transcrição QuickLRC só são executados depois de os configurar, e recebem o texto da letra ou o URL do vídeo da faixa."</string>
+As letras vêm de serviços de terceiros que não são afiliados, patrocinados ou endossados pela G Tube. Cada um é usado tal como está: as letras, a sua disponibilidade e o seu licenciamento ficam com esses serviços e os seus licenciadores, e a sua utilização pode estar sujeita aos seus termos de serviço. O que chega a um serviço ativado é apenas a pesquisa que pediu - o título, o artista e, quando esse serviço o exige, o ID do vídeo. O endpoint de IA opcional e a transcrição QuickLRC só são executados depois de os configurar, e recebem o texto da letra ou o URL do vídeo da faixa."</string>
   <string name="morphe_music_lyrics_source_advice_summary">Ative apenas os fornecedores que utiliza ou mantenha as predefinições - pedidos constantes podem sobrecarregar sites de letras de pequenas comunidades</string>
   <string name="morphe_music_lyrics_hide_info_title">Ocultar a linha de crédito</string>
   <string name="morphe_music_lyrics_hide_info_summary">Ocultar a linha de crédito exibida abaixo das letras</string>

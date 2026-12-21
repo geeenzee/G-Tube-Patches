@@ -445,7 +445,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_navigation_bar_upgrade_button_title">Сакриј дугме „Надоградња“</string>
   <!-- 'Downloads' should be translated using the same localized wording YouTube Music displays for the tab. -->
   <string name="morphe_music_show_navigation_bar_downloads_button_title">Прикажи дугме „Преузми”</string>
-  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Када је омогућено, додиром се отварају подешавања Morphe-а, а дугим притиском подешавања YouTube Music-а, онемогућите да бисте их заменили</string>
+  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Када је омогућено, додиром се отварају подешавања G Tube-а, а дугим притиском подешавања YouTube Music-а, онемогућите да бисте их заменили</string>
   <string name="morphe_music_navigation_bar_glass_summary">Приказује траку за навигацију као плутајућу, заобљену, полупрозирну капсулу</string>
   <string name="morphe_music_navigation_bar_glass_size_title">Величина и стил стаклене навигационе траке</string>
   <string name="morphe_music_navigation_bar_glass_size_summary">Прилагодите висину, ширину, размак између дугмади, провидност и осветљење ивице стаклене навигационе траке, уз преглед. Дугмад која не стају у ширину екрана су скраћене</string>
@@ -1129,7 +1129,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_transcribe_out_of_credits">Кредити за QuickLRC су потрошени за ову нумеру</string>
   <string name="morphe_music_lyrics_about_summary">"Песме се упарују према наслову и извођачу, а необични метаподаци могу не наћи ништа или погрешну верзију. Користите освежавање за пребацивање између верзија. Провајдери означени * захтевају токен. Нису сви омогућени провајдери увек позивани редом којим су наведени, већ одговарају према својој брзини.
 
-Песме долазе од услуга треће стране које нису повезане, спонзорисане нити одобрене од стране Morphe. Свака се користи онако како јесте: песме, њихова доступност и лиценце остају код тих услуга и њихових лиценцодаваца, а коришћење може бити предмет услова коришћења. Оно што стиже до укључене услуге је само упит који сте затражили: наслов, извођач и, тамо где та услуга то захтева, ID видеа. Опционална AI крајња тачка и QuickLRC транскрипција покрећу се тек након што их подесите, и примају текст песме или URL видеа нумере."</string>
+Песме долазе од услуга треће стране које нису повезане, спонзорисане нити одобрене од стране G Tube. Свака се користи онако како јесте: песме, њихова доступност и лиценце остају код тих услуга и њихових лиценцодаваца, а коришћење може бити предмет услова коришћења. Оно што стиже до укључене услуге је само упит који сте затражили: наслов, извођач и, тамо где та услуга то захтева, ID видеа. Опционална AI крајња тачка и QuickLRC транскрипција покрећу се тек након што их подесите, и примају текст песме или URL видеа нумере."</string>
   <string name="morphe_music_lyrics_source_advice_summary">Укључите само провајдере које користите, или оставите подразумевано - стални захтеви могу оптеретити мале заједничке сајтове са текстовима</string>
   <string name="morphe_music_lyrics_hide_info_title">Сакриј линију са заслугама</string>
   <string name="morphe_music_lyrics_hide_info_summary">Сакриј линију са заслугама приказану испод текстова.</string>

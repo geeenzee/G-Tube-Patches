@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Nembo inayocheza inayoonyeshwa wakati programu inafungua wakati wa kuanza</string>
   <string name="morphe_splash_screen_style_entry_1">Imezimwa</string>
   <string name="morphe_splash_screen_style_entry_2">Rangi</string>
-  <string name="morphe_splash_screen_style_entry_3">Rangi ya Morphe</string>
+  <string name="morphe_splash_screen_style_entry_3">Rangi ya G Tube</string>
   <string name="morphe_splash_screen_style_entry_4">Rangi moja</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monochrome</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monochrome</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Anzisha upya ili kumalizia usanidi</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Ili kubadilisha aikoni kila mahali, patch tena na ubadilishe chaguo la patch la 
   <string name="morphe_custom_branding_notification_icon_entry_1">Linganisha na aikoni ya programu</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Ilani ya Morphe</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">Ilani ya G Tube</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Historia yako ya kutazama haihifadhiwi.&lt;br&gt;&lt;br&gt;Hii inasababishwa zaidi na kizuia matangazo cha DNS au proksi ya mtandao.&lt;br&gt;&lt;br&gt;Ili kurekebisha hili, weka &lt;b&gt;s.youtube.com&lt;/b&gt; kwenye orodha nyeupe au zima vizuia DNS na proksi zote</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Ghushi mkondo wa video</string>
@@ -210,7 +210,7 @@ Ili kuingia, bonyeza endelea hapa chini"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Umeingia kikamilifu</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Uthibitisho umehifadhiwa
 
-• Mipangilio yako ya Morphe haitaagiza/kuhamisha uthibitisho wa Android VR
+• Mipangilio yako ya G Tube haitaagiza/kuhamisha uthibitisho wa Android VR
 • Ikiwa programu hii haitatumika kwa miezi 6 basi Google itaondoa uthibitisho huu
 • Utahitajika kuingia tena ikiwa utabadilisha nywila yako ya Google au kuondoa kifaa hiki kwenye mipangilio yako ya Google"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Ingia kwenye wavuti</string>
@@ -230,7 +230,7 @@ Ili kuingia, bonyeza endelea hapa chini"</string>
 Ili kuingia, bonyeza endelea hapa chini"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Kuingia kuhifadhiwa
 
-• mipangilio yako ya Morphe haitaingiza/kutoa kuingia kwa tovuti ya YouTube
+• mipangilio yako ya G Tube haitaingiza/kutoa kuingia kwa tovuti ya YouTube
 • Ikiwa Google itakatisha kuingia, video zinachezwa bila kuingia hadi utakapoingia tena
 • Kujisajili kutoka pia kunatoa kifaa hiki kwenye tovuti ya YouTube"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Kuingia kwenye wavuti kumeisha muda wake, jaribu kuingia tena</string>

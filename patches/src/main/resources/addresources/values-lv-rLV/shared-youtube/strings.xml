@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Animētais logotips, kas tiek rādīts lietotnes atvēršanas laikā</string>
   <string name="morphe_splash_screen_style_entry_1">Atspējots</string>
   <string name="morphe_splash_screen_style_entry_2">Krāsa</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe krāsains</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube krāsains</string>
   <string name="morphe_splash_screen_style_entry_4">Monohroms</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe monohroma</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube monohroma</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Restartējiet, lai pabeigtu konfigurēšanu</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Lai mainītu ikonu visur, veiciet lāpīšanu vēlreiz un mainiet 'Lietotnes iko
   <string name="morphe_custom_branding_notification_icon_entry_1">Saskaņot ar lietotnes ikonu</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe atskaņošana</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe paziņojums</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube paziņojums</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Jūsu skatīšanas vēsture netiek saglabāta.&lt;br&gt;&lt;br&gt;Tas, visticamāk, ir saistīts ar DNS reklāmu bloķētāju vai tīkla proksi.&lt;br&gt;&lt;br&gt;Lai to labotu, iekļaujiet &lt;b&gt;s.youtube.com&lt;/b&gt; baltajā sarakstā vai izslēdziet visus DNS bloķētājus un proksi</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Viltot video straumes</string>
@@ -210,7 +210,7 @@ Lai pieslēgtos, zemāk nospiediet pogu Turpināt"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Pierakstīšanās veiksmīga</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Autentifikācija saglabāta
 
-• Jūsu Morphe iestatījumi neimportēs/neeksportēs Android VR autentifikāciju
+• Jūsu G Tube iestatījumi neimportēs/neeksportēs Android VR autentifikāciju
 • Ja šī lietotne netiek izmantota 6 mēnešus, Google izdzēs šo autentifikāciju
 • Jums būs jāpieslēdzas vēlreiz, ja mainīsiet savu Google paroli vai noņemiet šo ierīci no saviem Google iestatījumiem"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Web pieslēgšanās</string>
@@ -230,7 +230,7 @@ Lai pieslēgtos, zemāk nospiediet pogu Turpināt"</string>
 Lai pierakstītos, nospiediet turpmākālīgo pogu \"Turpināt\""</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Pierakstīšanās saglabāta
 
-• Jūsu Morphe iestatījumos netiks importēta/eksportēta pierakstīšanās YouTube tīmekļa vietnē
+• Jūsu G Tube iestatījumos netiks importēta/eksportēta pierakstīšanās YouTube tīmekļa vietnē
 • Ja Google izbeidz sesiju, video tiks atskaņoti bez pierakstīšanās, līdz pierakstīsies atkal
 • Izrakstīšanās no šīs ierīces nozīmē arī izrakstīšanās no YouTube tīmekļa vietnes"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Tīmekļa pierakstīšanās termiņš beidzies, mēģini pierakstīties vēlreiz</string>

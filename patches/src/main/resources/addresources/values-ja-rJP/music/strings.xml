@@ -445,7 +445,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_navigation_bar_upgrade_button_title">アップグレード ボタンを非表示</string>
   <!-- 'Downloads' should be translated using the same localized wording YouTube Music displays for the tab. -->
   <string name="morphe_music_show_navigation_bar_downloads_button_title">ダウンロード ボタンを表示</string>
-  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">この設定がオンの場合、タップすると Morphe の設定を、長押しすると YouTube Music の設定を開きます。オフにすると動作が入れ替わります</string>
+  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">この設定がオンの場合、タップすると G Tube の設定を、長押しすると YouTube Music の設定を開きます。オフにすると動作が入れ替わります</string>
   <string name="morphe_music_navigation_bar_glass_summary">ナビゲーション バーを、フローティングで丸みを帯びた半透明のカプセルとして表示します</string>
   <string name="morphe_music_navigation_bar_glass_size_title">ガラス風ナビゲーション バーのサイズとスタイル</string>
   <string name="morphe_music_navigation_bar_glass_size_summary">プレビューを見ながら、ガラス風ナビゲーション バーの高さ、幅、ボタンの間隔、不透明度、縁の明るさを調整します。画面幅に収まらないボタンは非表示になります</string>
@@ -1129,7 +1129,7 @@ Cookie を貼り付ける手順:
   <string name="morphe_music_lyrics_transcribe_out_of_credits">QuickLRCのクレジットがこのトラックに対して使い切られました</string>
   <string name="morphe_music_lyrics_about_summary">"歌詞は、曲名とアーティスト名に基づいて照合されます。そのため、楽曲が通常とは異なるメタデータを持つ場合、歌詞が見つからなかったり、別のバージョンの歌詞が検出されたりすることがあります。歌詞のバージョンを切り替えるには、更新機能 (更新ボタン) をご利用ください。* 印の付いた歌詞配信サービスまたは翻訳サービスを利用するにはトークンが必要です。有効になっている歌詞配信サービスへのリクエストは、必ずしも指定した順序どおりには行われず、それぞれの応答速度に依存します。
 
-歌詞の提供元となる外部サービスは、Morphe と提携、スポンサー関係にはなく、Morphe が公式に推奨、承認しているというわけでもありません。各サービスはそれぞれが独立したサービスであり、歌詞の内容や提供状況は各サービスに依存し、利用許諾に関する権利は各サービスおよびそのライセンスの許諾元に帰属します。そのため、サービスの利用が各サービスの利用規約によって制限される場合があります。
+歌詞の提供元となる外部サービスは、G Tube と提携、スポンサー関係にはなく、G Tube が公式に推奨、承認しているというわけでもありません。各サービスはそれぞれが独立したサービスであり、歌詞の内容や提供状況は各サービスに依存し、利用許諾に関する権利は各サービスおよびそのライセンスの許諾元に帰属します。そのため、サービスの利用が各サービスの利用規約によって制限される場合があります。
 サービスに送信されるのは、曲を検索するための情報、すなわち、曲名、アーティスト名、動画 ID (そのサービスが必要とする場合) のみです。設定した場合にのみ実行される AI エンドポイントと QuickLRC (文字起こし) では、歌詞のテキストや楽曲の動画 URL が送信されます。"</string>
   <string name="morphe_music_lyrics_source_advice_summary">使用中のプロバイダーのみ有効にするか、デフォルトのままにしてください。定期的なリクエストにより小規模なコミュニティの歌詞サイトが過負荷になる可能性があります</string>
   <string name="morphe_music_lyrics_hide_info_title">クレジット行を非表示</string>

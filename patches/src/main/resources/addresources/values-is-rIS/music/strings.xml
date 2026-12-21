@@ -445,7 +445,7 @@ Að gera hlé á crossfade til að horfa á tónlistarmyndband getur skilið sum
   <string name="morphe_music_hide_navigation_bar_upgrade_button_title">Fela uppfærsluhnappinn</string>
   <!-- 'Downloads' should be translated using the same localized wording YouTube Music displays for the tab. -->
   <string name="morphe_music_show_navigation_bar_downloads_button_title">Sýna Niðurhal-hnappinn</string>
-  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Þegar virkt, opnar stutt ýtt Morphe-stillingar en langt ýtt YouTube Music-stillingar; slökktu á til að skipta</string>
+  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Þegar virkt, opnar stutt ýtt G Tube-stillingar en langt ýtt YouTube Music-stillingar; slökktu á til að skipta</string>
   <string name="morphe_music_navigation_bar_glass_summary">Sýnir eigumreglustikuna sem flotandi, lögða og gjágæga capsule</string>
   <string name="morphe_music_navigation_bar_glass_size_title">Stærð og stíll glerleiðsögustikunnar</string>
   <string name="morphe_music_navigation_bar_glass_size_summary">Stilltu hæð, breidd, hnappabil, gagnsæi og birtu randa glerleiðsögustikunnar með forskoðun. Hnappar sem komast ekki fyrir í breidd skjásins eru faldir</string>
@@ -1129,7 +1129,7 @@ Tappaðu tvífallt hér að neðan til að skrá SponsorBlock hluta"</string>
   <string name="morphe_music_lyrics_transcribe_out_of_credits">QuickLRC einingar eru búnar fyrir þetta lag</string>
   <string name="morphe_music_lyrics_about_summary">"Textar eru paraðir eftir titli og flytjanda; óvenjuleg lýsigögn geta leitt til þess að ekkert finnst eða að röngri útgáfu. Notaðu endurnýja til að skipta um útgáfu. Veitur merktar * krefjast auðkennis. Ekki eru alltaf spurðar allar virkar veitur í þeirri röð sem þú valdir, heldur svara þær eftir hraða sínum.
 
-Textar koma frá þjónustum þriðja aðila sem hvorki tengjast, eru styrktar né samþykktar af Morphe. Hver þeirra er notuð eins og hún er: textarnir, aðgengi þeirra og leyfi heyra undir þær þjónustur og rétthafa þeirra, og notkun þeirra getur lotið skilmálum þeirra. Það sem fer til virkrar þjónustu er aðeins leitin sem þú baðst um - titillinn, flytjandinn og, þar sem þjónustan þarf það, myndbandsauðkennið. Valfrjálsi AI-endapunkturinn og QuickLRC umritun keyra aðeins eftir að þú stillir þá og fá textann eða slóð myndbandsins."</string>
+Textar koma frá þjónustum þriðja aðila sem hvorki tengjast, eru styrktar né samþykktar af G Tube. Hver þeirra er notuð eins og hún er: textarnir, aðgengi þeirra og leyfi heyra undir þær þjónustur og rétthafa þeirra, og notkun þeirra getur lotið skilmálum þeirra. Það sem fer til virkrar þjónustu er aðeins leitin sem þú baðst um - titillinn, flytjandinn og, þar sem þjónustan þarf það, myndbandsauðkennið. Valfrjálsi AI-endapunkturinn og QuickLRC umritun keyra aðeins eftir að þú stillir þá og fá textann eða slóð myndbandsins."</string>
   <string name="morphe_music_lyrics_source_advice_summary">Virkjaðu einungis þær veitur sem þú notar, eða haltu sjálfgefnu stillingunni - stöðugar beiðnir geta yfirhlaðið litlar samfélagssíður með textum</string>
   <string name="morphe_music_lyrics_hide_info_title">Fela upplýsingalínu</string>
   <string name="morphe_music_lyrics_hide_info_summary">Fela upplýsingalínuna sem sýnd er fyrir neðan textann</string>

@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Անիմացիոն լոգոն, որը ցուցադրվում է հավելվածի բացման ժամանակ</string>
   <string name="morphe_splash_screen_style_entry_1">Անջատված</string>
   <string name="morphe_splash_screen_style_entry_2">Գույն</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe-ի գույնը</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube-ի գույնը</string>
   <string name="morphe_splash_screen_style_entry_4">Մոնոխրոմ</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monochrome</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monochrome</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Վերագործարկեք կարգավորումներն ավարտելու համար</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Second \"item\" text"</string>
   <string name="morphe_custom_branding_notification_icon_entry_1">Համապատասխանեցնել հավելվածի պատկերակին</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe-ի ծանուցում</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube-ի ծանուցում</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Ձեր դիտումների պատմությունը չի պահպանվում:&lt;br&gt;&lt;br&gt;Սա ամենայն հավանականությամբ պայմանավորված է DNS գովազդի արգելափակիչով կամ ցանցային պրոքսիով:&lt;br&gt;&lt;br&gt;Սա ուղղելու համար սպիտակ ցուցակում ավելացրեք &lt;b&gt;s.youtube.com&lt;/b&gt;-ը կամ անջատեք բոլոր DNS արգելափակիչները և պրոքսիները</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Կեղծել տեսանյութերի հոսքերը</string>
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Մուտքը հաջողությամբ կատարվեց</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Հավաստիացումը պահպանված է
 
-• Ձեր Morphe կարգավորումները չեն ներմուծի/արտահանի Android VR հավաստիացումը
+• Ձեր G Tube կարգավորումները չեն ներմուծի/արտահանի Android VR հավաստիացումը
 • Եթե այս հավելվածը չօգտագործվի 6 ամիս, Google-ը կհեռացնի այս հավաստիացումը
 • Ձեզ պետք կլինի նորից մուտք գործել, եթե փոխեք Google-ի ձեր գաղտնաբառը կամ հեռացնեք այս սարքը Google-ի ձեր կարգավորումներից"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Վեբ մուտք</string>
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 Մուտք գործելու համար սեղմեք ներքևում գտնվող «Շարունակել» կոճակը"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Մուտքի տվյալները պահվեցին
 
-• Ձեր Morphe կարգավորումները չեն ներմուծի/արտահանի YouTube կայքի մուտքի տվյալները
+• Ձեր G Tube կարգավորումները չեն ներմուծի/արտահանի YouTube կայքի մուտքի տվյալները
 • Եթե Google-ը դադարեցնի մուտքը, տեսանյութերը կնվագեն առանց մուտքի, մինչև նորից մուտք գործելը
 • Մուտքից դուրս գալը նաև կդուրս գցի այս սարքը YouTube կայքից"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Վեբ մուտքի ժամկետն անցել է, փորձեք նորից մուտք գործել</string>

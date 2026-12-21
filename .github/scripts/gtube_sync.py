@@ -305,6 +305,82 @@ BRANDING_ASSETS = [
 ]
 
 
+# --- G Tube label rename ---------------------------------------------------
+# Owner choice 2026-12-21: user-visible "Morphe" labels in the patched
+# apps (Settings entry title, settings screens, dialogs) read "G Tube".
+# Preference keys and internal identifiers stay untouched. Kept as-is:
+# names of the actual Morphe icon/header/glow styles (still selectable
+# upstream styles), the Spicy Lyrics catalog entry, SponsorBlock
+# import/export platform names, and the MicroG recommendation credit.
+LABEL_KEEP_KEYS = {
+    "morphe_custom_branding_icon_entry_2",
+    "morphe_custom_branding_icon_entry_3",
+    "morphe_custom_branding_icon_entry_4",
+    "morphe_custom_branding_icon_entry_5",
+    "morphe_custom_branding_icon_entry_6",
+    "morphe_custom_branding_notification_icon_entry_2",
+    "morphe_custom_branding_notification_icon_entry_3",
+    "morphe_header_logo_entry_2",
+    "morphe_header_logo_entry_4",
+    "morphe_splash_screen_style_entry_7",
+    "morphe_splash_screen_style_entry_8",
+    "morphe_music_spicylyrics_key_dialog_instruction",
+    "morphe_sb_settings_ie_summary",
+    "morphe_sb_settings_ie_summary_warning",
+    "gms_core_dialog_conflict_message",
+}
+REDDIT_SETTINGS = "patches/src/main/kotlin/app/morphe/patches/reddit/misc/settings/SettingsPatch.kt"
+
+
+def _rename_labels_in_text(text):
+    import re
+    def sub_string(m):
+        if m.group(1) in LABEL_KEEP_KEYS:
+            return m.group(0)
+        return m.group(0).replace("Morphe", "G Tube")
+    text = re.sub(r'<string name="([^"]+)"[^>]*>[^<]*Morphe[^<]*</string>',
+                  sub_string, text)
+    text = re.sub(r'<item>[^<]*Morphe[^<]*</item>',
+                  lambda m: m.group(0).replace("Morphe", "G Tube"), text)
+    return text
+
+
+def rename_morphe_labels(root, apply_changes):
+    root = Path(root)
+    base = root / "patches/src/main/resources/addresources"
+    changed = 0
+    for path in sorted(base.glob("values*/**/*.xml")):
+        text = path.read_text()
+        new = _rename_labels_in_text(text)
+        if new != text:
+            changed += 1
+            if apply_changes:
+                path.write_text(new)
+    reddit = root / REDDIT_SETTINGS
+    if reddit.is_file():
+        text = reddit.read_text()
+        old = 'strings.resourceOrNull("label_privacy_policy")?.text = "Morphe"'
+        new = 'strings.resourceOrNull("label_privacy_policy")?.text = "G Tube"'
+        if old in text:
+            changed += 1
+            if apply_changes:
+                reddit.write_text(text.replace(old, new, 1))
+    return changed
+
+
+def verify_morphe_labels(root):
+    root = Path(root)
+    title = (root / "patches/src/main/resources/addresources/values/shared/strings.xml").read_text()
+    if '<string name="morphe_settings_title" translatable="false">G Tube</string>' not in title:
+        print("STOP: label Settings belum G Tube", file=sys.stderr)
+        return 2
+    if rename_morphe_labels(root, apply_changes=False):
+        print("STOP: masih ada label Morphe terlihat user yang belum diganti", file=sys.stderr)
+        return 2
+    print("OK: label user Morphe -> G Tube terverifikasi (gaya ikon/header/glow Morphe tetap)")
+    return 0
+
+
 def apply_gtube_branding(root):
     root = Path(root)
     delta = root / ".github" / "gtube-delta"
@@ -345,6 +421,7 @@ def apply_gtube_branding(root):
         if not dst.is_file() or dst.read_bytes() != src.read_bytes():
             dst.write_bytes(src.read_bytes())
             print(f"aset branding G Tube disalin: {dst_rel}")
+    rename_morphe_labels(root, apply_changes=True)
     return verify_gtube_branding(root)
 
 
@@ -362,6 +439,8 @@ def verify_gtube_branding(root):
             print(f"STOP: aset branding G Tube tidak terverifikasi: {dst_rel}",
                   file=sys.stderr)
             return 2
+    if verify_morphe_labels(root) != 0:
+        return 2
     print("OK: branding G Tube terverifikasi (nama G Tube, ikon G, splash G; Music default upstream)")
     return 0
 

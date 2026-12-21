@@ -445,7 +445,7 @@ Pozastavenie crossfade kvôli sledovaniu hudobného videa môže spôsobiť, že
   <string name="morphe_music_hide_navigation_bar_upgrade_button_title">Skryť tlačidlo Upgrade</string>
   <!-- 'Downloads' should be translated using the same localized wording YouTube Music displays for the tab. -->
   <string name="morphe_music_show_navigation_bar_downloads_button_title">Zobraziť tlačidlo Stiahnuté</string>
-  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Keď je táto možnosť zapnutá, klepnutie otvorí nastavenia Morphe a dlhý stlačený tlak otvorí nastavenia YouTube Music; pre prepnutie vypnite</string>
+  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Keď je táto možnosť zapnutá, klepnutie otvorí nastavenia G Tube a dlhý stlačený tlak otvorí nastavenia YouTube Music; pre prepnutie vypnite</string>
   <string name="morphe_music_navigation_bar_glass_summary">Zobrazuje navigačný panel ako plávajúcu, zaoblenú, polopriehľadnú kapsulu</string>
   <string name="morphe_music_navigation_bar_glass_size_title">Veľkosť a štýl skleného navigačného panela</string>
   <string name="morphe_music_navigation_bar_glass_size_summary">Upravte výšku, šírku, rozostup tlačidiel, nepriehľadnosť a jas okrajov skleného navigačného panela s náhľadom. Tlačidlá, ktoré sa nezmestia do šírky obrazovky, sa skryjú</string>
@@ -1129,7 +1129,7 @@ Kliknite nižšie dvakrát na zaznamenanie segmentu SponsorBlock"</string>
   <string name="morphe_music_lyrics_transcribe_out_of_credits">Kredity pre QuickLRC boli pre túto skladbu vyčerpané</string>
   <string name="morphe_music_lyrics_about_summary">"Texty piesní sú porovnávané podľa názvu a interpreta, neobvyklé metadáta môžu nájsť nič alebo nesprávnu verziu. Použite obnovenie na prepínanie verzií. Poskytovatelia označení * vyžadujú token. Všetci povolení poskytovatelia nie sú vždy spúšťaní v poradí, v akom ste ich nastavili, ale reagujú podľa svojej rýchlosti.
 
-Texty piesní pochádzajú zo služieb tretích strán, ktoré nie sú spojené, sponzorované ani schválené spoločnosťou Morphe. Každá z nich sa používa taká, aká je: texty piesní, ich dostupnosť a licenčné podmienky zostávajú týmito službám a ich licencierom a ich použitie môže byť podmienené ich podmienkami služby. To, čo sa dostane k povolenému systému, je iba hľadanie, ktoré ste požadovali - názov, interpret a tam, kde to tento systém potrebuje, ID videa. Voliteľný endpoint AI a transkripcia QuickLRC sa spustia až po ich konfigurácii a prijímajú text piesne alebo URL videa skladby."</string>
+Texty piesní pochádzajú zo služieb tretích strán, ktoré nie sú spojené, sponzorované ani schválené spoločnosťou G Tube. Každá z nich sa používa taká, aká je: texty piesní, ich dostupnosť a licenčné podmienky zostávajú týmito službám a ich licencierom a ich použitie môže byť podmienené ich podmienkami služby. To, čo sa dostane k povolenému systému, je iba hľadanie, ktoré ste požadovali - názov, interpret a tam, kde to tento systém potrebuje, ID videa. Voliteľný endpoint AI a transkripcia QuickLRC sa spustia až po ich konfigurácii a prijímajú text piesne alebo URL videa skladby."</string>
   <string name="morphe_music_lyrics_source_advice_summary">Povolte iba poskytovateľov, ktoré používate, alebo ponechajte predvolené – konštantné žiadosti môžu preťažiť malé komunitné stránky s textami</string>
   <string name="morphe_music_lyrics_hide_info_title">Skryť informačný riadok</string>
   <string name="morphe_music_lyrics_hide_info_summary">Skryje informačný riadok zobrazený pod textom piesne</string>

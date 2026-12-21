@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">アプリ起動時に表示されるアニメーションロゴ</string>
   <string name="morphe_splash_screen_style_entry_1">無効</string>
   <string name="morphe_splash_screen_style_entry_2">カラー</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe（カラー）</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube（カラー）</string>
   <string name="morphe_splash_screen_style_entry_4">モノクロ</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe（モノクロ）</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube（モノクロ）</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">設定を完了するには再起動してください</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Second \"item\" text"</string>
   <string name="morphe_custom_branding_notification_icon_entry_1">アプリアイコンに合わせる</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe Play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe からの通知</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube からの通知</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">再生履歴を保存できていません。&lt;br&gt;&lt;br&gt;これはおそらく、DNS 広告ブロッカーまたはネットワーク プロキシが原因です。&lt;br&gt;&lt;br&gt;この問題を解決するには、&lt;b&gt;s.youtube.com&lt;/b&gt; をホワイトリストに追加するか、すべての DNS ブロッカーとプロキシをオフにしてください</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">動画ストリームを偽装</string>
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">ログインに成功しました</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"認証が保存されました
 
-• Morphe の設定のインポート / エクスポートには Android VR 認証は含まれません
+• G Tube の設定のインポート / エクスポートには Android VR 認証は含まれません
 • このアプリが 6 ヶ月間使用されなかった場合、Google はこの認証を削除します
 • Google アカウントのパスワードを変更した場合、または Google アカウントの設定からこのデバイスの登録を解除した場合は、再度ログインする必要があります"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">ウェブでサインイン</string>
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 サインインするには、以下で[続行]を押してください"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"サインインが保存されました
 
-• Morphe の設定で YouTube ウェブサイトのサインインをインポート/エクスポートすることはできません
+• G Tube の設定で YouTube ウェブサイトのサインインをインポート/エクスポートすることはできません
 • Google がサインインを終了した場合、再度サインインするまでビデオはサインアウト状態で再生されます
 • サインアウトすると、このデバイスの YouTube ウェブサイトからもサインアウトされます"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">ウェブのサインインが期限切れです。再度サインインしてください</string>

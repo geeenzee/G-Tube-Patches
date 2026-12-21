@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Den animerte logoen som vises mens appen åpnes ved oppstart</string>
   <string name="morphe_splash_screen_style_entry_1">Deaktivert</string>
   <string name="morphe_splash_screen_style_entry_2">Farge</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe Farge</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube Farge</string>
   <string name="morphe_splash_screen_style_entry_4">Monokrom</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monokrom</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monokrom</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Start på nytt for å fullføre oppsettet</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ For å endre ikonet overalt, må du patche på nytt og endre patch-alternativet 
   <string name="morphe_custom_branding_notification_icon_entry_1">Tilpass app-ikon</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe spill</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe-varsel</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube-varsel</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Tittelisten din blir ikke lagret.&lt;br&gt;&lt;br&gt;Dette skyldes mest sannsynlig en DNS-reklameblokker eller et nettverksproxy&lt;br&gt;&lt;br&gt;For å løse dette, legg til &lt;b&gt;s.youtube.com&lt;/b&gt; i hvitlisten eller skru av alle DNS-blokkerer og proxyer</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Forfalske videostrømmer</string>
@@ -210,7 +210,7 @@ Trykk fortsett nedenfor for å logge inn"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Logget inn</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Autentisering lagret
 
-• Dine Morphe-innstillinger vil ikke importere/eksportere Android VR-autentisering
+• Dine G Tube-innstillinger vil ikke importere/eksportere Android VR-autentisering
 • Hvis denne appen ikke brukes på 6 måneder, vil Google fjerne denne autentiseringen
 • Du må logge inn igjen hvis du endrer Google-passordet ditt eller avregistrerer denne enheten fra Google-innstillingene dine"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Pålogging via nett</string>
@@ -230,7 +230,7 @@ Trykk fortsett nedenfor for å logge inn"</string>
 Trykk fortsett nedenfor for å logge på"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Pålogging lagret
 
-• Morphe-innstillingene dine vil ikke importere/eksportere påloggingen til YouTube-nettstedet
+• G Tube-innstillingene dine vil ikke importere/eksportere påloggingen til YouTube-nettstedet
 • Hvis Google avslutter påloggingen, spilles videoer av uten pålogging til du logger inn igjen
 • Utlogging logger også denne enheten ut av YouTube-nettstedet"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Web-påloggingen utløp, prøv å logge inn igjen</string>

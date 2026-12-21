@@ -445,7 +445,7 @@ Hvis du sætter crossfade på pause for at se en musikvideo, kan nogle videoer f
   <string name="morphe_music_hide_navigation_bar_upgrade_button_title">Skjul opgraderingsknap</string>
   <!-- 'Downloads' should be translated using the same localized wording YouTube Music displays for the tab. -->
   <string name="morphe_music_show_navigation_bar_downloads_button_title">Vis Download-knappen</string>
-  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Når den er aktiveret, åbner et tryk Morphe-indstillinger, og tryk længe åbner YouTube Music-indstillinger; deaktiver for at ombytte</string>
+  <string name="morphe_music_show_navigation_bar_settings_button_type_summary">Når den er aktiveret, åbner et tryk G Tube-indstillinger, og tryk længe åbner YouTube Music-indstillinger; deaktiver for at ombytte</string>
   <string name="morphe_music_navigation_bar_glass_summary">Viser navigationsbjælken som en flydende, afrundet, gennemsigtig kapsel</string>
   <string name="morphe_music_navigation_bar_glass_size_title">Glass-navigationslinjens størrelse og stil</string>
   <string name="morphe_music_navigation_bar_glass_size_summary">Juster højden, bredden, knapafstanden, gennemsigtigheden og kanten af glass-navigationslinjen med en forhåndsvisning. Knapper, der ikke passer i skærmens bredde, skjules</string>
@@ -1129,7 +1129,7 @@ Tryk to gange nedenfor for at optage et SponsorBlock-segment"</string>
   <string name="morphe_music_lyrics_transcribe_out_of_credits">QuickLRC-kreditpoint er brugt op for dette spor</string>
   <string name="morphe_music_lyrics_about_summary">"Sangtekster findes ud fra titel og artist; usædvanlig metadata kan give ingen resultater eller den forkerte version. Brug opdater-knappen til at skifte version. Udbydere markeret med * kræver et token. Alle aktiverede udbydere anmodes ikke altid i din rækkefølge, men svarer ud fra deres hastighed.
 
-Sangteksterne stammer fra tredjepartstjenester, som ikke er tilknyttet, sponsoreret eller godkendt af Morphe. Hver bruges, som den er: sangteksterne, deres tilgængelighed og licensering forbliver hos disse tjenester og deres licensgivere, og brugen af dem kan være underlagt deres servicevilkår. Det, der sendes til en aktiveret tjeneste, er kun det opslag, du har bedt om: titlen, kunstneren og, hvor tjenesten har brug for det, video-ID'et. Det valgfrie AI-endepunkt og QuickLRC-transskription kører kun, efter du har konfigureret dem, og modtager sangteksten eller sporets video-URL."</string>
+Sangteksterne stammer fra tredjepartstjenester, som ikke er tilknyttet, sponsoreret eller godkendt af G Tube. Hver bruges, som den er: sangteksterne, deres tilgængelighed og licensering forbliver hos disse tjenester og deres licensgivere, og brugen af dem kan være underlagt deres servicevilkår. Det, der sendes til en aktiveret tjeneste, er kun det opslag, du har bedt om: titlen, kunstneren og, hvor tjenesten har brug for det, video-ID'et. Det valgfrie AI-endepunkt og QuickLRC-transskription kører kun, efter du har konfigureret dem, og modtager sangteksten eller sporets video-URL."</string>
   <string name="morphe_music_lyrics_source_advice_summary">Slå kun udbyderne til, du bruger, eller behold standardindstillingerne - konstante anmodninger kan overvælde små fællesskabssangtekstwebsider</string>
   <string name="morphe_music_lyrics_hide_info_title">Skjul kreditlinje</string>
   <string name="morphe_music_lyrics_hide_info_summary">Skjul kreditlinjen, der vises under teksterne</string>

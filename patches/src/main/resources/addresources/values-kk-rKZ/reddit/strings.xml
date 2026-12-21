@@ -340,8 +340,8 @@ Second \"item\" text"</string>
   <string name="morphe_navigation_bar_shortcut_favorite">Сүйікті</string>
   <string name="morphe_navigation_bar_shortcut_favorite_editor">Сүйікті subreddit</string>
   <string name="morphe_navigation_bar_shortcut_modqueue">Модераторлар кезекі</string>
-  <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-  <string name="morphe_navigation_bar_shortcut_morphe_editor">Morphe баптаулары</string>
+  <string name="morphe_navigation_bar_shortcut_morphe">G Tube</string>
+  <string name="morphe_navigation_bar_shortcut_morphe_editor">G Tube баптаулары</string>
   <string name="morphe_navigation_bar_shortcut_popular">Танымал</string>
   <string name="morphe_navigation_bar_shortcut_popular_editor">r/popular</string>
   <string name="morphe_navigation_bar_shortcut_saved">Сақталғандар</string>
@@ -459,8 +459,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_resources_shelf_title">Ресурстар сөресін жасыру</string>
   <string name="morphe_hide_start_a_community_shelf_title">\"Қауымдастық құру\" сөресін жасыру</string>
   <!-- layout.sidebar.settingsInSidebarPatch -->
-  <string name="morphe_settings_in_sidebar_title">Morphe баптауларын көрсету</string>
-  <string name="morphe_settings_in_sidebar_summary">Жанама панельдің жоғарғы жағында Morphe баптауларын көрсетеді</string>
+  <string name="morphe_settings_in_sidebar_title">G Tube баптауларын көрсету</string>
+  <string name="morphe_settings_in_sidebar_summary">Жанама панельдің жоғарғы жағында G Tube баптауларын көрсетеді</string>
   <!-- layout.sidepanel.postSidePanelPatch -->
   <string name="morphe_post_bottom_sheet_title">Жазбаның төменгі парағы</string>
   <string name="morphe_post_bottom_sheet_summary">Тар экрандарда жазбалар лентаның үстіндегі парақта ашылады. Жабу үшін жазбаның жоғарғы жағын төмен қарай сырғытыңыз немесе лентаны түртіңіз</string>

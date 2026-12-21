@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Az animált logó, amely az alkalmazás indításakor megjelenik</string>
   <string name="morphe_splash_screen_style_entry_1">Kikapcsolva</string>
   <string name="morphe_splash_screen_style_entry_2">Színes</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe Szín</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube Szín</string>
   <string name="morphe_splash_screen_style_entry_4">Monokróm</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monokróm</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monokróm</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Indítsa újra a beállítások befejezéséhez</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Az ikon mindenhol történő megváltoztatásához futtasd újra a javítást, �
   <string name="morphe_custom_branding_notification_icon_entry_1">Alkalmazásikon használata</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe lejátszás</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Morphe Értesítés</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">G Tube Értesítés</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">A megtekintési előzmények mentése nem történik meg.&lt;br&gt;&lt;br&gt;Ezt valószínűleg egy DNS-hirdetésblokkoló vagy hálózati proxy okozza.&lt;br&gt;&lt;br&gt;A probléma megoldásához vegye fel az engedélyezőlistára az &lt;b&gt;s.youtube.com&lt;/b&gt; domaint vagy kapcsolja ki az összes DNS-blokkolót és proxyt</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Videófolyamok hamisítása</string>
@@ -210,7 +210,7 @@ A bejelentkezéshez nyomd meg lent a folytatást"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Sikeresen bejelentkezett</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Hitelesítés elmentve
 
-• A Morphe-beállítások exportálása és importálása nem tartalmazza az Android VR-hitelesítést
+• A G Tube-beállítások exportálása és importálása nem tartalmazza az Android VR-hitelesítést
 • Ha ez az alkalmazás 6 hónapig nem használatos, a Google eltávolítja a hitelesítést
 • Újra be kell jelentkeznie, ha megváltoztatja a Google-jelszavát, vagy eltávolítja ezt az eszközt a Google-beállításaiból"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Webbe lépek</string>
@@ -230,7 +230,7 @@ A bejelentkezéshez nyomd meg lent a folytatást"</string>
 A bejelentkezéshez nyomja meg alul a folytatás gombot"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Bejelentkezés mentve
 
-• A Morphe beállításai nem importálják/exportálják a YouTube weboldal bejelentkezését
+• A G Tube beállításai nem importálják/exportálják a YouTube weboldal bejelentkezését
 • Ha a Google be tutupja a bejelentkezést, a videók kiemelvezett állapotban futnak, amíg újra be nem jelentkezesz
 • A kijelentkezés ezzel a készülékkel való kijelentkezést is eredményezi a YouTube weboldaláról"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">A webes bejelentkezés lejárt, próbáld meg újra bejelentkezni</string>

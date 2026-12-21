@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Il logo animato mostrato all\'apertura dell\'app al lancio</string>
   <string name="morphe_splash_screen_style_entry_1">Disattivato</string>
   <string name="morphe_splash_screen_style_entry_2">Colore</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe Colorato</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube Colorato</string>
   <string name="morphe_splash_screen_style_entry_4">Monocromatico</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe Monocromatico</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube Monocromatico</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Riavvia per completare la configurazione</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Per cambiare l'icona ovunque, esegui di nuovo la patch e modifica l'opzione dell
   <string name="morphe_custom_branding_notification_icon_entry_1">Abbina all\'icona dell\'app</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Avviso Morphe</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">Avviso G Tube</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">La tua cronologia di visualizzazione non sta venendo salvata.&lt;br&gt;&lt;br&gt;Questo è molto probabilmente causato da un blocco annunci DNS o da un proxy di rete.&lt;br&gt;&lt;br&gt;Per risolvere, inserisci nella whitelist &lt;b&gt;s.youtube.com&lt;/b&gt; o disattiva tutti i blocchi DNS e proxy</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Falsificazione dei flussi video</string>
@@ -210,7 +210,7 @@ Per accedere, premi su Continua di seguito"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Accesso effettuato con successo</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Autenticazione salvata
 
-• Le tue impostazioni Morphe non importeranno o esporteranno l'autenticazione per Android VR
+• Le tue impostazioni G Tube non importeranno o esporteranno l'autenticazione per Android VR
 • Se questa app non verrà utilizzata per 6 mesi, Google rimuoverà questa autenticazione
 • In caso di cambio password dell'account Google o deregistrazione di questo dispositivo dalle impostazioni Google, dovrai accedere nuovamente"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Accesso web</string>
@@ -230,7 +230,7 @@ Per accedere, premi su Continua di seguito"</string>
 Per accedere, premi continua qui sotto"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Accesso salvato
 
-• Le impostazioni di Morphe non importeranno/esporteranno l'accesso al sito web di YouTube
+• Le impostazioni di G Tube non importeranno/esporteranno l'accesso al sito web di YouTube
 • Se Google termina l'accesso, i video verranno riprodotti senza accesso finché non effettuerai nuovamente l'accesso
 • La disconnessione disconnette anche questo dispositivo dal sito web di YouTube"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Accesso web scaduto, prova ad accedere nuovamente</string>

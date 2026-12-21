@@ -28,9 +28,9 @@ Second \"item\" text"</string>
   <string name="morphe_splash_screen_style_ai_hint">Анімований логотип, що показується під час запуску застосунку</string>
   <string name="morphe_splash_screen_style_entry_1">Вимкнено</string>
   <string name="morphe_splash_screen_style_entry_2">Кольорова</string>
-  <string name="morphe_splash_screen_style_entry_3">Morphe кольорова</string>
+  <string name="morphe_splash_screen_style_entry_3">G Tube кольорова</string>
   <string name="morphe_splash_screen_style_entry_4">Монохромна</string>
-  <string name="morphe_splash_screen_style_entry_5">Morphe монохромна</string>
+  <string name="morphe_splash_screen_style_entry_5">G Tube монохромна</string>
   <!-- misc.initialization.initializationPatch -->
   <string name="morphe_restart_first_run">Перезавантажте, щоб завершити налаштування</string>
   <!-- layout.branding.baseCustomBrandingPatch -->
@@ -111,7 +111,7 @@ Second \"item\" text"</string>
   <string name="morphe_custom_branding_notification_icon_entry_1">Відповідати значку застосунку</string>
   <string name="morphe_custom_branding_notification_icon_entry_3">Morphe play</string>
   <!-- misc.dns.checkWatchHistoryDomainNameResolutionPatch -->
-  <string name="morphe_check_watch_history_domain_name_dialog_title">Повідомлення Morphe</string>
+  <string name="morphe_check_watch_history_domain_name_dialog_title">Повідомлення G Tube</string>
   <string name="morphe_check_watch_history_domain_name_dialog_message">Ваша історія переглядів не зберігається.&lt;br&gt;&lt;br&gt;Швидше за все, це спричинено блокувальником реклами DNS або мережевим проксі.&lt;br&gt;&lt;br&gt;Щоб це виправити, додайте &lt;b&gt;s.youtube.com&lt;/b&gt; у білий список блокувальника або вимкніть усі DNS блокувальники та проксі</string>
   <!-- misc.spoof.spoofVideoStreamsPatch -->
   <string name="morphe_spoof_video_streams_screen_title">Підміна відеопотоків</string>
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_title">Вхід виконано успішно</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_success_dialog_message">"Автентифікацію збережено
 
-• Налаштування Morphe не імпортують/експортують автентифікацію Android VR
+• Налаштування G Tube не імпортують/експортують автентифікацію Android VR
 • Якщо застосунок не використовується 6 місяців, Google видалить цю автентифікацію
 • Вам потрібно буде увійти знову, якщо ви зміните пароль Google або скасуєте реєстрацію цього пристрою в налаштуваннях Google"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_about_title">Вхід через вебверсію</string>
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 Щоб увійти, натисніть \"Продовжити\" нижче"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_success_dialog_message">"Вхід збережено
 
-• Налаштування Morphe не імпортують і не експортують вхід на вебсайт YouTube
+• Налаштування G Tube не імпортують і не експортують вхід на вебсайт YouTube
 • Якщо Google завершить вхід, відео відтворюватимуться без входу, доки ви не увійдете знову
 • Вихід з облікового запису також виконає вихід із вебсайту YouTube на цьому пристрої"</string>
   <string name="morphe_spoof_video_streams_sign_in_mweb_toast_expired">Термін дії входу у вебверсії минув, спробуйте ввійти знову</string>

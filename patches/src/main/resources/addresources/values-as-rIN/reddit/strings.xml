@@ -340,8 +340,8 @@ Second \"item\" text"</string>
   <string name="morphe_navigation_bar_shortcut_favorite">প্ৰিয়</string>
   <string name="morphe_navigation_bar_shortcut_favorite_editor">প্ৰিয় subreddit</string>
   <string name="morphe_navigation_bar_shortcut_modqueue">মড কিউ</string>
-  <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-  <string name="morphe_navigation_bar_shortcut_morphe_editor">Morphe ছেটিংছ</string>
+  <string name="morphe_navigation_bar_shortcut_morphe">G Tube</string>
+  <string name="morphe_navigation_bar_shortcut_morphe_editor">G Tube ছেটিংছ</string>
   <string name="morphe_navigation_bar_shortcut_popular">জনপ্ৰিয়</string>
   <string name="morphe_navigation_bar_shortcut_popular_editor">r/popular</string>
   <string name="morphe_navigation_bar_shortcut_saved">সংৰক্ষিত</string>
@@ -459,8 +459,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_resources_shelf_title">সম্পদ শ্বেলফটো লুকুৱাওক</string>
   <string name="morphe_hide_start_a_community_shelf_title">\'Start a community\' শ্বেল্ফটো লুকুৱাওক</string>
   <!-- layout.sidebar.settingsInSidebarPatch -->
-  <string name="morphe_settings_in_sidebar_title">Morphe ছেটিংছ দেখুওৱক</string>
-  <string name="morphe_settings_in_sidebar_summary">চাইডবাৰৰ একেবাৰে ওপৰত Morphe ছেটিংছ দেখুৱায়</string>
+  <string name="morphe_settings_in_sidebar_title">G Tube ছেটিংছ দেখুওৱক</string>
+  <string name="morphe_settings_in_sidebar_summary">চাইডবাৰৰ একেবাৰে ওপৰত G Tube ছেটিংছ দেখুৱায়</string>
   <!-- layout.sidepanel.postSidePanelPatch -->
   <string name="morphe_post_bottom_sheet_title">পোষ্ট বটম শ্বিট</string>
   <string name="morphe_post_bottom_sheet_summary">সৰু স্ক্ৰীনত, পোষ্টবোৰ ফিডৰ ওপৰত এখন শ্বিটত খোল খাই থাকে। ইয়াক বন্ধ কৰিবলৈ পোষ্টৰ ওপৰত তললৈ সোয়াইপ কৰক, অথবা ফিডত টেপ কৰক</string>
