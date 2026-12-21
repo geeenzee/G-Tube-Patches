@@ -143,6 +143,8 @@ STRINGS_YOUTUBE = "patches/src/main/resources/addresources/values/youtube/string
 ARRAYS_YOUTUBE = "patches/src/main/resources/addresources/values/youtube/arrays.xml"
 EXT_DISCORD_RPC = "extensions/shared-youtube/library/src/main/java/app/morphe/extension/shared/discordrpc/DiscordRpcPatch.java"
 STRINGS_SHARED = "patches/src/main/resources/addresources/values/shared-youtube/strings.xml"
+EXT_SETTINGS = "extensions/shared-youtube/library/src/main/java/app/morphe/extension/shared/settings/SharedYouTubeSettings.java"
+BASE_THEME = "patches/src/main/kotlin/app/morphe/patches/shared/layout/theme/BaseThemePatch.kt"
 
 BRANDING_EDITS = [
     (BRANDING_BASE,
@@ -287,7 +289,29 @@ BRANDING_EDITS = [
     (STRINGS_SHARED,
      '<string name="morphe_custom_branding_icon_entry_7">Custom</string>',
      '<string name="morphe_custom_branding_icon_entry_7">G Tube</string>'),
+    # G Tube aurora default theme colors (owner 2026-12-21): deep
+    # violet-blue dark background, soft lavender light background.
+    # Defaults only; the user can change them in G Tube settings.
+    (EXT_SETTINGS,
+     'public static final EnumSetting<ThemeColorDark> THEME_COLOR_DARK = new EnumSetting<>("morphe_theme_color_dark", ThemeColorDark.PURE_BLACK, true);',
+     'public static final EnumSetting<ThemeColorDark> THEME_COLOR_DARK = new EnumSetting<>("morphe_theme_color_dark", ThemeColorDark.CUSTOM, true); // G Tube aurora default'),
+    (EXT_SETTINGS,
+     'public static final EnumSetting<ThemeColorLight> THEME_COLOR_LIGHT = new EnumSetting<>("morphe_theme_color_light", ThemeColorLight.WHITE, true);',
+     'public static final EnumSetting<ThemeColorLight> THEME_COLOR_LIGHT = new EnumSetting<>("morphe_theme_color_light", ThemeColorLight.CUSTOM, true); // G Tube aurora default'),
+    (EXT_SETTINGS,
+     'new StringSetting("morphe_theme_color_dark_custom", "#0F0F0F", true,',
+     'new StringSetting("morphe_theme_color_dark_custom", "#1B1233", true,'),
+    (EXT_SETTINGS,
+     'new StringSetting("morphe_theme_color_light_custom", "#FFFFFF", true,',
+     'new StringSetting("morphe_theme_color_light_custom", "#ECE7FF", true,'),
+    (BASE_THEME,
+     'internal const val DEFAULT_THEME_COLOR_DARK = "@android:color/black"',
+     'internal const val DEFAULT_THEME_COLOR_DARK = "#1B1233" // G Tube aurora'),
+    (BASE_THEME,
+     'internal const val DEFAULT_THEME_COLOR_LIGHT = "@android:color/white"',
+     'internal const val DEFAULT_THEME_COLOR_LIGHT = "#ECE7FF" // G Tube aurora'),
 ]
+
 
 # Delta asset (relative to .github/gtube-delta) -> resource path in repo.
 BRANDING_ASSETS = [

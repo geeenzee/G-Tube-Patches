@@ -148,8 +148,8 @@ private const val THEME_COLOR_LIGHT = "morphe_theme_color_light"
  * The splash screen is drawn by the system before the app can select a color,
  * so it always uses the color of the default setting value.
  */
-internal const val DEFAULT_THEME_COLOR_DARK = "@android:color/black"
-internal const val DEFAULT_THEME_COLOR_LIGHT = "@android:color/white"
+internal const val DEFAULT_THEME_COLOR_DARK = "#1B1233" // G Tube aurora
+internal const val DEFAULT_THEME_COLOR_LIGHT = "#ECE7FF" // G Tube aurora
 
 /**
  * The default of both color options. It is not a color because an option can only hold a string.
