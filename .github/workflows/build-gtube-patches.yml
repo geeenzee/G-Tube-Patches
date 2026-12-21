@@ -29,15 +29,13 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Cache Gradle
-        uses: burrunan/gradle-cache-action@v3
-
       - name: Build patches bundle
         env:
           MORPHE_SIGNING_KEY: ${{ secrets.MORPHE_SIGNING_KEY }}
         run: |
           set -euo pipefail
           chmod +x ./gradlew
+          ./gradlew :patches:clean --no-daemon
           ./gradlew :patches:generatePatchesList --no-daemon
           ./gradlew :patches:buildAndroid --no-daemon
           ls -lh patches/build/libs/
@@ -51,6 +49,25 @@ jobs:
           echo "Built bundle: $MPP (version $V)"
           cp "$MPP" "G-Tube-Patches-${V}.mpp"
           cp patches-list.json "G-Tube-Patches-${V}-patches-list.json"
+          python3 - "$MPP" <<'PYEOF'
+          import sys, zipfile, json
+          z = zipfile.ZipFile(sys.argv[1]); names = z.namelist()
+          required = ['META-INF/MANIFEST.MF', 'META-INF/morphe/patch-classes', 'classes.dex']
+          missing = [r for r in required if r not in names]
+          ext = [n for n in names if n.startswith('extensions/') and n.endswith('.mpe')]
+          classes = [n for n in names if n.endswith('.class')]
+          print(f'entries={len(names)} classes={len(classes)} extensions={ext} missing={missing}')
+          assert not missing, f'bundle incomplete, missing {missing}'
+          assert len(ext) >= 5, 'extensions missing from bundle'
+          assert len(classes) > 3000, 'patch classes missing from bundle'
+          pc = z.read('META-INF/morphe/patch-classes').decode().splitlines()
+          print('patch-classes lines:', len(pc))
+          assert len(pc) > 300
+          pl = json.load(open('patches-list.json'))
+          patches = pl['patches'] if isinstance(pl, dict) else pl
+          print('patches-list count:', len(patches))
+          assert len(patches) == 311
+          PYEOF
           sha256sum "G-Tube-Patches-${V}.mpp"
           ls -lh "G-Tube-Patches-${V}"*
 
