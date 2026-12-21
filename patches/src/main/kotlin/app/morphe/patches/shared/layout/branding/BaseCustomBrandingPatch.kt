@@ -479,12 +479,18 @@ internal fun baseCustomBrandingPatch(
                         if (useCustomName) {
                             // Use custom name everywhere.
                             customName!!
-                        } else {
+                        } else if (isYouTubeMusic) {
                             // The YT application name can appear in some places alongside the system
                             // YouTube app, such as the settings app list and in the "open with" file picker.
                             // Because the YouTube app cannot be completely uninstalled and only disabled,
                             // use a custom name for this situation to disambiguate which app is which.
                             "@string/morphe_custom_branding_name_entry_2"
+                        } else {
+                            // G Tube: literal application label, so the manager's
+                            // patched-result screen and the system app list read
+                            // "G Tube" straight from the manifest instead of
+                            // resolving the preset string resource.
+                            "G Tube"
                         }
                     )
                 }

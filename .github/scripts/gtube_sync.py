@@ -140,6 +140,8 @@ BRANDING_STARTUP = "patches/src/main/kotlin/app/morphe/patches/shared/layout/bra
 EXT_BRANDING = "extensions/shared-youtube/library/src/main/java/app/morphe/extension/shared/patches/CustomBrandingPatch.java"
 EXT_SPLASH = "extensions/shared-youtube/library/src/main/java/app/morphe/extension/shared/patches/SplashAnimationPatch.java"
 STRINGS_YOUTUBE = "patches/src/main/resources/addresources/values/youtube/strings.xml"
+ARRAYS_YOUTUBE = "patches/src/main/resources/addresources/values/youtube/arrays.xml"
+EXT_DISCORD_RPC = "extensions/shared-youtube/library/src/main/java/app/morphe/extension/shared/discordrpc/DiscordRpcPatch.java"
 STRINGS_SHARED = "patches/src/main/resources/addresources/values/shared-youtube/strings.xml"
 
 BRANDING_EDITS = [
@@ -243,9 +245,39 @@ BRANDING_EDITS = [
      "        // Morphe Rive glow. Glow styles stay selectable in settings.\n"
      "        return getDefaultLottieStyle();\n"
      "    }"),
+    (BRANDING_BASE,
+     "                        } else {\n"
+     "                            // The YT application name can appear in some places alongside the system\n"
+     "                            // YouTube app, such as the settings app list and in the \"open with\" file picker.\n"
+     "                            // Because the YouTube app cannot be completely uninstalled and only disabled,\n"
+     "                            // use a custom name for this situation to disambiguate which app is which.\n"
+     "                            \"@string/morphe_custom_branding_name_entry_2\"\n"
+     "                        }",
+     "                        } else if (isYouTubeMusic) {\n"
+     "                            // The YT application name can appear in some places alongside the system\n"
+     "                            // YouTube app, such as the settings app list and in the \"open with\" file picker.\n"
+     "                            // Because the YouTube app cannot be completely uninstalled and only disabled,\n"
+     "                            // use a custom name for this situation to disambiguate which app is which.\n"
+     "                            \"@string/morphe_custom_branding_name_entry_2\"\n"
+     "                        } else {\n"
+     "                            // G Tube: literal application label, so the manager's\n"
+     "                            // patched-result screen and the system app list read\n"
+     "                            // \"G Tube\" straight from the manifest instead of\n"
+     "                            // resolving the preset string resource.\n"
+     "                            \"G Tube\"\n"
+     "                        }"),
     (STRINGS_YOUTUBE,
      '<string name="morphe_custom_branding_name_entry_2" translatable="false">YouTube Morphe</string>',
      '<string name="morphe_custom_branding_name_entry_2" translatable="false">G Tube</string>'),
+    (STRINGS_YOUTUBE,
+     '<string name="morphe_custom_branding_name_entry_3" translatable="false">YT Morphe</string>',
+     '<string name="morphe_custom_branding_name_entry_3" translatable="false">YT G Tube</string>'),
+    (ARRAYS_YOUTUBE,
+     "        <item>YouTube</item>\n        <item>YouTube Morphe</item>",
+     "        <item>YouTube</item>\n        <item>G Tube</item>"),
+    (EXT_DISCORD_RPC,
+     '        YOUTUBE_MORPHE("YouTube Morphe"),',
+     '        YOUTUBE_MORPHE("G Tube"),'),
     (STRINGS_SHARED,
      '<string name="morphe_splash_screen_style_entry_3">Morphe Color</string>',
      '<string name="morphe_splash_screen_style_entry_3">G Tube Color</string>'),

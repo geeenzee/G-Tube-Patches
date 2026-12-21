@@ -27,7 +27,7 @@ public final class DiscordRpcPatch {
      */
     public enum ActivityName {
         YOUTUBE("YouTube"),
-        YOUTUBE_MORPHE("YouTube Morphe"),
+        YOUTUBE_MORPHE("G Tube"),
         YOUTUBE_MUSIC("YouTube Music"),
         YOUTUBE_MUSIC_MORPHE("YouTube Music Morphe"),
         YT_MUSIC("YT Music"),
