@@ -25,7 +25,7 @@ Kalau kamu mau menambahkan bundle ini sebagai source sendiri di G Tube
 ## Kredit & lisensi
 
 Fork dari [Morphe Patches](https://github.com/MorpheApp/morphe-patches)
-(base v2.6.0), dirawat untuk G Tube. Morphe Patches sendiri dibangun di atas
+(base v2.8.0), dirawat untuk G Tube. Morphe Patches sendiri dibangun di atas
 karya [ReVanced](https://github.com/ReVanced). Terima kasih kepada kedua
 proyek dan para kontributornya.
 

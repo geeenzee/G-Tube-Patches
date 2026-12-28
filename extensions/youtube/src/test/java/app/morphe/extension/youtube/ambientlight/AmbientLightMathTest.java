@@ -236,6 +236,32 @@ public class AmbientLightMathTest {
         assertTrue(veil >>> 24 > 0 && veil >>> 24 < 0xFF);
     }
 
+    @Test
+    public void surfacesLighterThanALightPageAreMostlyOpaque() {
+        // The white feed cards on the gray the server sends for the light home feed.
+        int card = AmbientLightMath.raisedOnLightPage(LIGHT_PAGE, 0xFFF2F2F2);
+        assertEquals(0xFFFFFF, card & 0xFFFFFF);
+        assertTrue(card >>> 24 > AmbientLightMath.seeThroughColor(0xFF272727, DARK_PAGE, DARK_PAGE) >>> 24
+                && card >>> 24 < 0xFF);
+        // The page itself, a page of the app color and a darker surface are not raised.
+        assertEquals(0, AmbientLightMath.raisedOnLightPage(0xFFF2F2F2, 0xFFF2F2F2));
+        assertEquals(0, AmbientLightMath.raisedOnLightPage(LIGHT_PAGE, LIGHT_PAGE));
+        assertEquals(0, AmbientLightMath.raisedOnLightPage(0xFFE5E5E5, 0xFFF2F2F2));
+        // Not on a dark page, and not a translucent surface.
+        assertEquals(0, AmbientLightMath.raisedOnLightPage(0xFF272727, DARK_PAGE));
+        assertEquals(0, AmbientLightMath.raisedOnLightPage(0x80FFFFFF, 0xFFF2F2F2));
+    }
+
+    @Test
+    public void cardsOfTheColorOfALightPageLookLikeTheGrayCards() {
+        assertEquals(AmbientLightMath.seeThroughColor(0xFFF2F2F2, LIGHT_PAGE, LIGHT_PAGE),
+                AmbientLightMath.cardOnLightPage(LIGHT_PAGE, LIGHT_PAGE));
+        // Not a surface of another color, a dark page or a translucent surface.
+        assertEquals(0, AmbientLightMath.cardOnLightPage(0xFFE5E5E5, LIGHT_PAGE));
+        assertEquals(0, AmbientLightMath.cardOnLightPage(DARK_PAGE, DARK_PAGE));
+        assertEquals(0, AmbientLightMath.cardOnLightPage(0x80FFFFFF, LIGHT_PAGE));
+    }
+
     @SuppressWarnings("SameParameterValue")
     private static float[] flatLight(int width, int height, float gammaBrightness) {
         float[] light = new float[3 * width * height];
@@ -251,7 +277,7 @@ public class AmbientLightMathTest {
     @Test
     public void brightLightIsCoveredDownToAReadableBrightnessOnADarkPage() {
         float cover = AmbientLightMath.readabilityCover(flatLight(10, 10, 1f), 10, 10, 0, 0, 0, 10, true);
-        assertEquals(0.5f, 1f - cover, 0.02f);
+        assertEquals(0.4f, 1f - cover, 0.02f);
     }
 
     @Test

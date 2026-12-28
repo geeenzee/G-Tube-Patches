@@ -56,7 +56,6 @@ internal fun discordRpcPatch(
             SwitchPreference("morphe_discord_rpc_enabled"),
             NonInteractivePreference(
                 key = "morphe_discord_rpc_account",
-                titleKey = "morphe_discord_rpc_account_title",
                 summaryKey = null,
                 tag = "app.morphe.extension.shared.settings.preference.DiscordAccountPreference",
                 selectable = true
@@ -67,6 +66,7 @@ internal fun discordRpcPatch(
                     SwitchPreference("morphe_discord_rpc_show_timestamps", summary = true),
                     SwitchPreference("morphe_discord_rpc_show_buttons", summary = true),
                     SwitchPreference("morphe_discord_rpc_hide_when_paused", summary = true),
+                    SwitchPreference("morphe_discord_rpc_animated_artwork", summary = true),
                 ) + extraDisplayPreferences,
                 sorting = Sorting.UNSORTED
             ),
@@ -74,8 +74,18 @@ internal fun discordRpcPatch(
                 key = "morphe_discord_rpc_templates_category",
                 preferences = setOf(
                     ListPreference("morphe_discord_rpc_activity_name"),
-                    TextPreference("morphe_discord_rpc_details_template"),
-                    TextPreference("morphe_discord_rpc_state_template"),
+                    TextPreference(
+                        "morphe_discord_rpc_custom_activity_name",
+                        summaryKey = "morphe_discord_rpc_placeholders_summary"
+                    ),
+                    TextPreference(
+                        "morphe_discord_rpc_details_template",
+                        summaryKey = "morphe_discord_rpc_placeholders_summary"
+                    ),
+                    TextPreference(
+                        "morphe_discord_rpc_state_template",
+                        summaryKey = "morphe_discord_rpc_placeholders_summary"
+                    ),
                     TextPreference("morphe_discord_rpc_button_label")
                 ),
                 sorting = Sorting.UNSORTED
@@ -86,7 +96,6 @@ internal fun discordRpcPatch(
                     NonInteractivePreference(
                         key = "morphe_discord_rpc_about",
                         titleKey = null,
-                        summaryKey = "morphe_discord_rpc_about_summary"
                     )
                 )
             )

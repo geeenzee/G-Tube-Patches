@@ -298,12 +298,14 @@ BRANDING_EDITS = [
     (EXT_SETTINGS,
      'public static final EnumSetting<ThemeColorLight> THEME_COLOR_LIGHT = new EnumSetting<>("morphe_theme_color_light", ThemeColorLight.WHITE, true);',
      'public static final EnumSetting<ThemeColorLight> THEME_COLOR_LIGHT = new EnumSetting<>("morphe_theme_color_light", ThemeColorLight.CUSTOM, true); // G Tube aurora default'),
+    # Upstream v2.7+ dropped the availability argument from these
+    # StringSetting constructors (sync gagal 2026-12-23..28 karenanya).
     (EXT_SETTINGS,
-     'new StringSetting("morphe_theme_color_dark_custom", "#0F0F0F", true,',
-     'new StringSetting("morphe_theme_color_dark_custom", "#1B1233", true,'),
+     'new StringSetting("morphe_theme_color_dark_custom", "#0F0F0F", true);',
+     'new StringSetting("morphe_theme_color_dark_custom", "#1B1233", true); // G Tube aurora'),
     (EXT_SETTINGS,
-     'new StringSetting("morphe_theme_color_light_custom", "#FFFFFF", true,',
-     'new StringSetting("morphe_theme_color_light_custom", "#ECE7FF", true,'),
+     'new StringSetting("morphe_theme_color_light_custom", "#FFFFFF", true);',
+     'new StringSetting("morphe_theme_color_light_custom", "#ECE7FF", true); // G Tube aurora'),
     (BASE_THEME,
      'internal const val DEFAULT_THEME_COLOR_DARK = "@android:color/black"',
      'internal const val DEFAULT_THEME_COLOR_DARK = "#1B1233" // G Tube aurora'),

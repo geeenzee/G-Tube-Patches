@@ -66,7 +66,7 @@ jobs:
           pl = json.load(open('patches-list.json'))
           patches = pl['patches'] if isinstance(pl, dict) else pl
           print('patches-list count:', len(patches))
-          assert len(patches) == 311
+          assert len(patches) == 332  # upstream Morphe v2.8.0 patch count
           PYEOF
           sha256sum "G-Tube-Patches-${V}.mpp"
           ls -lh "G-Tube-Patches-${V}"*

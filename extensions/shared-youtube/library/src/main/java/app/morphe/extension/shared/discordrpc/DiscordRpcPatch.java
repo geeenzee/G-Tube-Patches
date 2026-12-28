@@ -11,8 +11,12 @@ import android.media.session.PlaybackState;
 
 import androidx.annotation.Nullable;
 
+import java.io.IOException;
+import java.util.List;
+
 import app.morphe.extension.shared.Logger;
 import app.morphe.extension.shared.Utils;
+import app.morphe.extension.shared.settings.Setting;
 import app.morphe.extension.shared.settings.SharedYouTubeSettings;
 
 /**
@@ -39,7 +43,11 @@ public final class DiscordRpcPatch {
         /**
          * Title of the song or video.
          */
-        TITLE(null);
+        TITLE(null),
+        /**
+         * Custom text with the same placeholders as the templates.
+         */
+        CUSTOM(null);
 
         /**
          * The fixed name, or null if the name is from the track.
@@ -53,8 +61,59 @@ public final class DiscordRpcPatch {
 
         String getText(Track track) {
             if (text != null) return text;
-            return this == AUTHOR ? track.author : track.title;
+            return switch (this) {
+                case AUTHOR -> track.author;
+                case CUSTOM -> DiscordPresence.renderTemplate(
+                        SharedYouTubeSettings.DISCORD_RPC_CUSTOM_ACTIVITY_NAME, track);
+                default -> track.title;
+            };
         }
+    }
+
+    /**
+     * The custom activity name is only used if it is the chosen activity name.
+     */
+    public static final class CustomActivityNameAvailability implements Setting.Availability {
+        @Override
+        public boolean isAvailable() {
+            return SharedYouTubeSettings.DISCORD_RPC_ENABLED.get()
+                    && SharedYouTubeSettings.DISCORD_RPC_ACTIVITY_NAME.get() == ActivityName.CUSTOM;
+        }
+
+        @Override
+        public List<Setting<?>> getParentSettings() {
+            return List.of(SharedYouTubeSettings.DISCORD_RPC_ENABLED,
+                    SharedYouTubeSettings.DISCORD_RPC_ACTIVITY_NAME);
+        }
+    }
+
+    /**
+     * The animated artwork is uploaded to Discord, which needs the login.
+     */
+    public static final class AnimatedArtworkAvailability implements Setting.Availability {
+        @Override
+        public boolean isAvailable() {
+            return SharedYouTubeSettings.DISCORD_RPC_ENABLED.get() && DiscordAuth.isLoggedIn();
+        }
+
+        @Override
+        public List<Setting<?>> getParentSettings() {
+            return List.of(SharedYouTubeSettings.DISCORD_RPC_ENABLED,
+                    SharedYouTubeSettings.DISCORD_RPC_REFRESH_TOKEN);
+        }
+    }
+
+    /**
+     * Creates the animated artwork of a track, which is shown instead of the preview of the video.
+     */
+    public interface AnimatedArtworkSource {
+        /**
+         * Called on a background thread, and only if the artwork is shown.
+         * The thread is interrupted if the artwork is no longer needed.
+         *
+         * @return Animated WebP image.
+         */
+        byte[] createImage() throws IOException;
     }
 
     /**
@@ -83,6 +142,20 @@ public final class DiscordRpcPatch {
         DiscordRpcManager current = getManager();
         if (current != null) {
             current.onTrackChanged(track);
+        }
+    }
+
+    /**
+     * Called by the app specific patch when the animated artwork of the track is found,
+     * and when the track no longer has one.
+     *
+     * @param source Null if there is no animated artwork.
+     */
+    public static void setAnimatedArtwork(String videoId, @Nullable AnimatedArtworkSource source) {
+        Utils.verifyOnMainThread();
+        DiscordRpcManager current = getManager();
+        if (current != null) {
+            current.setAnimatedArtwork(videoId, source);
         }
     }
 

@@ -24,6 +24,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: sync-morphe
@@ -91,6 +92,13 @@ jobs:
           cp -r .github/workflows /tmp/gtube-workflows
           cp -r .github/gtube-delta /tmp/gtube-delta
           cp .github/scripts/gtube_sync.py /tmp/gtube_sync.py
+          # Our identity files must survive the upstream tree replace:
+          # G README, our bundle metadata, and our version line
+          # (upstream gradle.properties carries the upstream version,
+          # bumping that would rename our release line).
+          cp README.md /tmp/gtube-README.md
+          cp patches-bundle.json /tmp/gtube-patches-bundle.json
+          cp gradle.properties /tmp/gtube-gradle.properties
           git checkout upstream-latest -- .
           # Remove files upstream deleted since our base (tree replace):
           git ls-tree -r --name-only upstream-latest | sort > /tmp/upstream-files.txt
@@ -105,10 +113,14 @@ jobs:
           cp /tmp/gtube-workflows/*.yml .github/workflows/
           cp -r /tmp/gtube-delta .github/gtube-delta
           cp /tmp/gtube_sync.py .github/scripts/gtube_sync.py
+          cp /tmp/gtube-README.md README.md
+          cp /tmp/gtube-patches-bundle.json patches-bundle.json
           # Our delta; fails loudly on upstream shape change/conflict.
           python3 .github/scripts/gtube_sync.py apply-sponsorblock-off .
           python3 .github/scripts/gtube_sync.py apply-gtube-branding .
-          NEW_VERSION=$(python3 .github/scripts/gtube_sync.py bump-version gradle.properties)
+          NEW_VERSION=$(python3 .github/scripts/gtube_sync.py bump-version /tmp/gtube-gradle.properties)
+          sed -i "s/^version = .*/version = ${NEW_VERSION}/" gradle.properties
+          grep '^version' gradle.properties
           echo "new_version=$NEW_VERSION" >> "$GITHUB_OUTPUT"
           echo "${{ steps.check.outputs.latest }}" > "$STATE_FILE"
           git add -A
@@ -187,3 +199,18 @@ jobs:
             --title "G Tube Patches ${V}" \
             --notes-file /tmp/draft-notes.md
           echo "Draft release v${V} dibuat. Publish menunggu ACC owner." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Laporkan kegagalan sync sebagai issue (jangan diam-diam)
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          TITLE="Sync Morphe gagal — perlu dicek"
+          BODY="Workflow sync-morphe gagal pada run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} (upstream latest vs base di .github/gtube-upstream-base.txt). Kemungkinan pola delta kita tidak lagi cocok dengan tree upstream, atau gate patcher menahan sync. Tidak ada build/release yang dibuat dari run ini."
+          NUM=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number // empty')
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "$BODY"
+          else
+            gh issue create --title "$TITLE" --body "$BODY"
+          fi
