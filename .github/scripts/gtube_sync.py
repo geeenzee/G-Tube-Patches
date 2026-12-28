@@ -21,11 +21,15 @@ Subcommands:
       upstream shape change; never silently overwrites.
   verify-gtube-branding <repo-root>
       Exit 0 only if the branding delta is fully applied.
+  verify-bundle-manifest <.mpp> <version>
+      Exit 0 only if the built bundle MANIFEST.MF is ours (Name
+      "G Tube Patches", author/source/website geeenzee) at <version>.
   bump-version <gradle.properties>
       Bump patch version in gradle.properties, print the new version.
 """
 import re
 import sys
+import zipfile
 from pathlib import Path
 
 SPONSORBLOCK_FILES = [
@@ -147,6 +151,23 @@ EXT_SETTINGS = "extensions/shared-youtube/library/src/main/java/app/morphe/exten
 BASE_THEME = "patches/src/main/kotlin/app/morphe/patches/shared/layout/theme/BaseThemePatch.kt"
 
 BRANDING_EDITS = [
+    # Bundle metadata (MANIFEST.MF Name/Author/Source/Website shown in
+    # G Tube Sources). Sync tree replacement restored upstream Morphe
+    # values in 1.0.7, so the imported bundle read "Morphe Patches";
+    # this delta reapplies ours and verify fails if it ever slips again.
+    ("patches/build.gradle.kts",
+     '        name = providers.gradleProperty("patchesName").getOrElse("Morphe Patches")\n'
+     '        description = "Patches for Morphe"\n'
+     '        source = "git@github.com:MorpheApp/morphe-patches.git"\n'
+     '        author = "MorpheApp"\n'
+     '        contact = "na"\n'
+     '        website = "https://morphe.software"',
+     '        name = providers.gradleProperty("patchesName").getOrElse("G Tube Patches")\n'
+     '        description = "Patches for G Tube (fork of Morphe Patches)"\n'
+     '        source = "git@github.com:geeenzee/G-Tube-Patches.git"\n'
+     '        author = "geeenzee"\n'
+     '        contact = "na"\n'
+     '        website = "https://github.com/geeenzee/G-Tube-Patches"'),
     (BRANDING_BASE,
      "                val iconStyle = resolveIconStyle(appIconStyle, customIcon)\n\n                // The icon the app starts with",
      "                val iconStyle = resolveIconStyle(appIconStyle, customIcon, isYouTubeMusic)\n\n                // The icon the app starts with"),
@@ -490,6 +511,51 @@ def verify_gtube_branding(root):
     return 0
 
 
+
+EXPECTED_MANIFEST = {
+    "Name": "G Tube Patches",
+    "Description": "Patches for G Tube (fork of Morphe Patches)",
+    "Source": "git@github.com:geeenzee/G-Tube-Patches.git",
+    "Author": "geeenzee",
+    "Website": "https://github.com/geeenzee/G-Tube-Patches",
+}
+
+
+def verify_bundle_manifest(mpp_path, expected_version):
+    """Fail if a built .mpp would import under the upstream name.
+
+    Reads META-INF/MANIFEST.MF (the metadata G Tube Sources shows) and
+    checks it is ours, at the expected version. Guards the 1.0.7 bug
+    where sync restored Morphe metadata and the bundle imported as
+    "Morphe Patches".
+    """
+    try:
+        with zipfile.ZipFile(mpp_path) as z:
+            raw = z.read("META-INF/MANIFEST.MF").decode("utf-8", "replace")
+    except Exception as e:
+        print(f"STOP: MANIFEST.MF tidak terbaca dari {mpp_path}: {e}", file=sys.stderr)
+        return 2
+    # Unfold continuation lines (leading space) per jar manifest spec.
+    unfolded = re.sub(r"\r?\n ", "", raw)
+    manifest = {}
+    for line in unfolded.splitlines():
+        if ": " in line:
+            key, value = line.split(": ", 1)
+            manifest[key.strip()] = value.strip()
+    expected = dict(EXPECTED_MANIFEST, Version=expected_version)
+    bad = {k: (manifest.get(k), v) for k, v in expected.items()
+           if manifest.get(k) != v}
+    if bad:
+        for key, (got, want) in bad.items():
+            print(f"STOP: MANIFEST {key}={got!r}, harusnya {want!r}. "
+                  f"Bundle akan tampil salah nama di Sources; build ditolak.",
+                  file=sys.stderr)
+        return 2
+    print(f"OK: MANIFEST bundle G Tube Patches {expected_version} "
+          f"(Name/Author/Source/Website ours)")
+    return 0
+
+
 def main(argv):
     if len(argv) < 2:
         print(__doc__, file=sys.stderr)
@@ -509,6 +575,8 @@ def main(argv):
         return verify_gtube_branding(args[0])
     if cmd == "bump-version" and len(args) == 1:
         return bump_version(*args)
+    if cmd == "verify-bundle-manifest" and len(args) == 2:
+        return verify_bundle_manifest(*args)
     print(__doc__, file=sys.stderr)
     return 2
 

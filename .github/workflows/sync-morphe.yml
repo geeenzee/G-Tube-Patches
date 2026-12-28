@@ -160,6 +160,7 @@ jobs:
           test -n "$MPP"
           cp "$MPP" "G-Tube-Patches-${V}.mpp"
           cp patches-list.json "G-Tube-Patches-${V}-patches-list.json"
+          python3 .github/scripts/gtube_sync.py verify-bundle-manifest "G-Tube-Patches-${V}.mpp" "$V"
           sha256sum "G-Tube-Patches-${V}.mpp"
           ls -lh "G-Tube-Patches-${V}"*
 

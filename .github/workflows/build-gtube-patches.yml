@@ -68,6 +68,7 @@ jobs:
           print('patches-list count:', len(patches))
           assert len(patches) == 332  # upstream Morphe v2.8.0 patch count
           PYEOF
+          python3 .github/scripts/gtube_sync.py verify-bundle-manifest "G-Tube-Patches-${V}.mpp" "$V"
           sha256sum "G-Tube-Patches-${V}.mpp"
           ls -lh "G-Tube-Patches-${V}"*
 
