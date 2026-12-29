@@ -1,12 +1,17 @@
 # G Tube Patches
 
-Bundle patch untuk [G Tube](https://github.com/geeenzee/G-Tube): **311 patch**
+Bundle patch untuk [G Tube](https://github.com/geeenzee/G-Tube): **332 patch** (bundle 1.0.11)
 untuk **YouTube, YouTube Music, dan Reddit**, dengan delta khas G:
 
 - **SponsorBlock mati secara bawaan** — tidak ada segmen yang di-skip kecuali
   kamu menghidupkannya sendiri di pengaturan aplikasi hasil patch.
 - **Branding G Tube** — nama, ikon, dan splash bawaan G Tube untuk YouTube
   hasil patch.
+- **Sinkron G MicroG** — vendor `app.gtube`: aplikasi hasil patch berpasangan
+  dengan [G MicroG](https://github.com/geeenzee/G-Tube/releases/download/g-microg-8.0.1/G-MicroG-8.0.1.apk)
+  (`app.gtube.android.gms`), mengenalinya sebagai MicroG resmi, dan prompt
+  download MicroG langsung membuka release G MicroG. Token stream lokal
+  secara bawaan.
 - **Sinkron otomatis dari upstream** — workflow harian memeriksa rilis
   upstream terbaru; kalau patch upstream butuh versi patcher lebih baru dari
   yang dibawa G Tube, sinkronisasi berhenti dan G Tube diperbarui dulu.
