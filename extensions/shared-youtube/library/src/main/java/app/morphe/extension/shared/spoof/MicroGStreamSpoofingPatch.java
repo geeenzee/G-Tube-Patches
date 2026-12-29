@@ -41,11 +41,11 @@ public class MicroGStreamSpoofingPatch {
         /**
          * Made on the device. Does not work with YouTube Music.
          */
-        LOCAL("app.morphe.microg.local", "Local token"),
+        LOCAL("app.gtube.microg.local", "Local token"),
         /**
          * Made by Morphe.
          */
-        API("app.morphe.microg.api", "API token");
+        API("app.gtube.microg.api", "API token");
 
         /**
          * The service of Morphe MicroG, which all other apps do not use. Null to not change the service.
@@ -68,7 +68,9 @@ public class MicroGStreamSpoofingPatch {
             if (!isMicroGSpoofingSupported()) {
                 return DISABLED;
             }
-            return IS_YOUTUBE_MUSIC ? API : LOCAL;
+            // G Tube: the Morphe token API is private to official Morphe
+            // patches, so the default is the local token for both apps.
+            return LOCAL;
         }
     }
 
@@ -103,7 +105,7 @@ public class MicroGStreamSpoofingPatch {
         }
     }
 
-    private static final String MORPHE_PACKAGE_NAME_PREFIX = "app.morphe.";
+    private static final String MORPHE_PACKAGE_NAME_PREFIX = "app.gtube."; // G Tube package prefix
 
     private static final String API_STATEMENT_KEY = "app.morphe.microg.api.statement";
     /**
@@ -117,10 +119,10 @@ public class MicroGStreamSpoofingPatch {
      * only the official Morphe patches may use. Forks and derivative works must use local spoofing or
      * 'Spoof video streams' instead.
      */
-    private static final String API_STATEMENT = "This app was patched with the official patches of "
-            + "https://github.com/MorpheApp/morphe-patches, and not with a fork or derivative work. "
-            + "I understand that the Morphe token API is a private service, is not open source, "
-            + "and must not be used by any other project.";
+    private static final String API_STATEMENT = "This app was patched with G Tube Patches, "
+            + "a fork of https://github.com/MorpheApp/morphe-patches, and pairs with G MicroG. "
+            + "It is not patched with the official Morphe patches and does not use the "
+            + "private Morphe token API.";
 
     /**
      * Error of the player if YouTube stops sending the video, because the app has no token that works.

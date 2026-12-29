@@ -199,7 +199,7 @@ val cloneAppPatch = patch(
         values = mapOf("Default" to "Default"),
         title = "Package name",
         description = "Package name to use for the cloned app. For YouTube and YouTube Music, " +
-                "\"MicroG support\" adds \"app.morphe.\" to the start if the name does not have it, " +
+                "\"MicroG support\" adds \"app.gtube.\" to the start if the name does not have it, " +
                 "unless it is the original package name of the app.",
         required = true,
     ) {

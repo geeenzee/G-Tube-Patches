@@ -24,8 +24,8 @@ import app.morphe.extension.shared.spoof.MicroGStreamSpoofingPatch.MicroGStreamS
 
 public class MicroGStreamSpoofingPatchTest {
 
-    private static final String TOKEN_ACTION = "app.morphe.android.gms.potokens.service.START";
-    private static final String OTHER_ACTION = "app.morphe.android.gms.droidguard.service.START";
+    private static final String TOKEN_ACTION = "app.gtube.android.gms.potokens.service.START";
+    private static final String OTHER_ACTION = "app.gtube.android.gms.droidguard.service.START";
 
     @BeforeClass
     public static void bootstrapSettings() {
@@ -40,11 +40,11 @@ public class MicroGStreamSpoofingPatchTest {
 
     @Test
     public void eachModeHasItsOwnService() {
-        assertEquals("app.morphe.microg.api.potokens.service.START",
+        assertEquals("app.gtube.microg.api.potokens.service.START",
                 MicroGStreamSpoofingPatch.getOverriddenServiceAction(TOKEN_ACTION));
 
         SharedYouTubeSettings.MICROG_STREAM_SPOOFING.save(MicroGStreamSpoofing.LOCAL);
-        assertEquals("app.morphe.microg.local.potokens.service.START",
+        assertEquals("app.gtube.microg.local.potokens.service.START",
                 MicroGStreamSpoofingPatch.getOverriddenServiceAction(TOKEN_ACTION));
 
         SharedYouTubeSettings.MICROG_STREAM_SPOOFING.save(MicroGStreamSpoofing.DISABLED);

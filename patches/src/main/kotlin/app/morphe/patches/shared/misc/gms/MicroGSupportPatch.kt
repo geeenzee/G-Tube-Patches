@@ -62,12 +62,13 @@ private const val OLD_MICROG_ACTIVITY_CLASS_NAME =
     "app.morphe.extension.shared.patches.OldMicroGActivity"
 
 /**
- * Package name prefix of Morphe MicroG 8.0 and later. Older versions use "app.revanced".
+ * Package name prefix of G MicroG (our GmsCore fork, app.gtube.android.gms).
+ * Upstream Morphe uses "app.morphe"; G Tube patches pair with G MicroG.
  */
-internal const val GMS_CORE_VENDOR_GROUP_ID = "app.morphe"
+internal const val GMS_CORE_VENDOR_GROUP_ID = "app.gtube"
 
 /**
- * Package name prefix Morphe MicroG requires, unless an app has its original package name.
+ * Package name prefix G MicroG requires, unless an app has its original package name.
  */
 private const val MORPHE_PACKAGE_NAME_PREFIX = "$GMS_CORE_VENDOR_GROUP_ID."
 

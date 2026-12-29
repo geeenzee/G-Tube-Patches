@@ -105,14 +105,14 @@ public class MicroGSupportPatch {
      * instead of the GitHub API, which has a low rate limit for requests without a login.
      */
     private static final String MICROG_LATEST_RELEASE_URL =
-            "https://raw.githubusercontent.com/MorpheApp/MicroG-RE/main/microg-release.json";
+            "https://raw.githubusercontent.com/geeenzee/G-Tube-Patches/main/microg-release.json"; // G MicroG releases
 
     /**
      * SHA-256 digest of the signing certificate used by official Morphe MicroG releases.
      * Verified against the release APKs (e.g. 7.1.0 and 7.1.1).
      */
     private static final String OFFICIAL_MICROG_SIGNING_CERT_SHA256 =
-            "0b6c9515afb195fac59601696ba0a7907a0b217ccf720b43148427ccf64343e7";
+            "8a7911685a9d501ea5ba108635a8081da37054869e6ddf92ffff9758335a33ea"; // G MicroG signing cert
 
     /**
      * Morphe MicroG settings activity. It checks for updates and shows its own update dialog
@@ -1049,13 +1049,13 @@ public class MicroGSupportPatch {
     private static String getGmsCoreDownload() {
         //noinspection SwitchStatementWithTooFewBranches
         return switch (getGmsCoreVendorGroupId()) {
-            case "app.morphe" -> "https://morphe.software/microg";
+            case "app.gtube" -> "https://github.com/geeenzee/G-Tube-Patches"; // G MicroG download page
             default -> getGmsCoreVendorGroupId() + ".android.gms";
         };
     }
 
     @SuppressWarnings("SameReturnValue")
     public static String getGmsCoreVendorGroupId() {
-        return "app.morphe"; // Modified during patching.
+        return "app.gtube"; // Modified during patching. G Tube pairs with G MicroG.
     }
 }

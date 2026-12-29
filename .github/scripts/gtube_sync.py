@@ -21,6 +21,12 @@ Subcommands:
       upstream shape change; never silently overwrites.
   verify-gtube-branding <repo-root>
       Exit 0 only if the branding delta is fully applied.
+  apply-gmicrog-vendor <repo-root>
+      Point MicroG support at G MicroG (vendor app.gtube, package
+      app.gtube.android.gms, account type app.gtube) instead of Morphe
+      MicroG. Fails loudly on upstream shape change.
+  verify-gmicrog-vendor <repo-root>
+      Exit 0 only if the G MicroG vendor delta is fully applied.
   verify-bundle-manifest <.mpp> <version>
       Exit 0 only if the built bundle MANIFEST.MF is ours (Name
       "G Tube Patches", author/source/website geeenzee) at <version>.
@@ -512,6 +518,163 @@ def verify_gtube_branding(root):
 
 
 
+
+# --- G MicroG vendor delta --------------------------------------------------
+# Owner choice 2026-12-29: patched apps pair with G MicroG (our GmsCore
+# fork, package app.gtube.android.gms, account type app.gtube), not
+# Morphe MicroG. The vendor constant drives package/authorities/
+# permissions/account type; the extension PoTokens service prefixes and
+# the default patched package names are hard-coded upstream and are
+# repointed here too. The Morphe token API statement is replaced with an
+# honest fork statement (its NOTICE terms require that) and the default
+# token mode is Local, since the Morphe API is private to official
+# Morphe patches. API_STATEMENT_KEY stays as G MicroG expects it.
+
+GMS_PATCH = "patches/src/main/kotlin/app/morphe/patches/shared/misc/gms/MicroGSupportPatch.kt"
+YT_CONSTANTS = "patches/src/main/kotlin/app/morphe/patches/youtube/misc/gms/Constants.kt"
+MUSIC_CONSTANTS = "patches/src/main/kotlin/app/morphe/patches/music/misc/gms/Constants.kt"
+CLONE_PATCH = "patches/src/main/kotlin/app/morphe/patches/all/misc/clone/CloneAppPatch.kt"
+EXT_GMS = "extensions/shared-youtube/library/src/main/java/app/morphe/extension/shared/patches/MicroGSupportPatch.java"
+EXT_SPOOF = "extensions/shared-youtube/library/src/main/java/app/morphe/extension/shared/spoof/MicroGStreamSpoofingPatch.java"
+EXT_SPOOF_TEST = "extensions/shared-youtube/library/src/test/java/app/morphe/extension/shared/spoof/MicroGStreamSpoofingPatchTest.java"
+FIX_PKG_TEST = "patches/src/test/kotlin/app/morphe/patches/shared/misc/gms/FixMicroGPackageNameTest.kt"
+
+MICROG_EDITS = [
+    (GMS_PATCH,
+     '/**\n * Package name prefix of Morphe MicroG 8.0 and later. Older versions use "app.revanced".\n */\n'
+     'internal const val GMS_CORE_VENDOR_GROUP_ID = "app.morphe"',
+     '/**\n * Package name prefix of G MicroG (our GmsCore fork, app.gtube.android.gms).\n'
+     ' * Upstream Morphe uses "app.morphe"; G Tube patches pair with G MicroG.\n */\n'
+     'internal const val GMS_CORE_VENDOR_GROUP_ID = "app.gtube"'),
+    (GMS_PATCH,
+     '/**\n * Package name prefix Morphe MicroG requires, unless an app has its original package name.\n */\n'
+     'private const val MORPHE_PACKAGE_NAME_PREFIX = "$GMS_CORE_VENDOR_GROUP_ID."',
+     '/**\n * Package name prefix G MicroG requires, unless an app has its original package name.\n */\n'
+     'private const val MORPHE_PACKAGE_NAME_PREFIX = "$GMS_CORE_VENDOR_GROUP_ID."'),
+    (YT_CONSTANTS,
+     'const val MORPHE_YOUTUBE_PACKAGE_NAME = "app.morphe.android.youtube"',
+     'const val MORPHE_YOUTUBE_PACKAGE_NAME = "app.gtube.android.youtube" // G Tube default package'),
+    (MUSIC_CONSTANTS,
+     'internal const val MORPHE_MUSIC_PACKAGE_NAME = "app.morphe.android.apps.youtube.music"',
+     'internal const val MORPHE_MUSIC_PACKAGE_NAME = "app.gtube.android.apps.youtube.music" // G Tube default package'),
+    (CLONE_PATCH,
+     '"\\"MicroG support\\" adds \\"app.morphe.\\" to the start if the name does not have it, " +',
+     '"\\"MicroG support\\" adds \\"app.gtube.\\" to the start if the name does not have it, " +'),
+    (EXT_GMS,
+     '            case "app.morphe" -> "https://morphe.software/microg";',
+     '            case "app.gtube" -> "https://github.com/geeenzee/G-Tube-Patches"; // G MicroG download page'),
+    (EXT_GMS,
+     '        return "app.morphe"; // Modified during patching.',
+     '        return "app.gtube"; // Modified during patching. G Tube pairs with G MicroG.'),
+    (EXT_SPOOF,
+     '        LOCAL("app.morphe.microg.local", "Local token"),',
+     '        LOCAL("app.gtube.microg.local", "Local token"),'),
+    (EXT_SPOOF,
+     '        API("app.morphe.microg.api", "API token");',
+     '        API("app.gtube.microg.api", "API token");'),
+    (EXT_SPOOF,
+     '            return IS_YOUTUBE_MUSIC ? API : LOCAL;',
+     '            // G Tube: the Morphe token API is private to official Morphe\n'
+     '            // patches, so the default is the local token for both apps.\n'
+     '            return LOCAL;'),
+    (EXT_SPOOF,
+     '    private static final String MORPHE_PACKAGE_NAME_PREFIX = "app.morphe.";',
+     '    private static final String MORPHE_PACKAGE_NAME_PREFIX = "app.gtube."; // G Tube package prefix'),
+    (EXT_SPOOF,
+     '    private static final String API_STATEMENT = "This app was patched with the official patches of "\n'
+     '            + "https://github.com/MorpheApp/morphe-patches, and not with a fork or derivative work. "\n'
+     '            + "I understand that the Morphe token API is a private service, is not open source, "\n'
+     '            + "and must not be used by any other project.";',
+     '    private static final String API_STATEMENT = "This app was patched with G Tube Patches, "\n'
+     '            + "a fork of https://github.com/MorpheApp/morphe-patches, and pairs with G MicroG. "\n'
+     '            + "It is not patched with the official Morphe patches and does not use the "\n'
+     '            + "private Morphe token API.";'),
+    (EXT_SPOOF_TEST,
+     '    private static final String TOKEN_ACTION = "app.morphe.android.gms.potokens.service.START";',
+     '    private static final String TOKEN_ACTION = "app.gtube.android.gms.potokens.service.START";'),
+    (EXT_SPOOF_TEST,
+     '    private static final String OTHER_ACTION = "app.morphe.android.gms.droidguard.service.START";',
+     '    private static final String OTHER_ACTION = "app.gtube.android.gms.droidguard.service.START";'),
+    (EXT_SPOOF_TEST,
+     '        assertEquals("app.morphe.microg.api.potokens.service.START",',
+     '        assertEquals("app.gtube.microg.api.potokens.service.START",'),
+    (EXT_SPOOF_TEST,
+     '        assertEquals("app.morphe.microg.local.potokens.service.START",',
+     '        assertEquals("app.gtube.microg.local.potokens.service.START",'),
+    (EXT_GMS,
+     '    private static final String MICROG_LATEST_RELEASE_URL =\n'
+     '            "https://raw.githubusercontent.com/MorpheApp/MicroG-RE/main/microg-release.json";',
+     '    private static final String MICROG_LATEST_RELEASE_URL =\n'
+     '            "https://raw.githubusercontent.com/geeenzee/G-Tube-Patches/main/microg-release.json"; // G MicroG releases'),
+    (EXT_GMS,
+     '    private static final String OFFICIAL_MICROG_SIGNING_CERT_SHA256 =\n'
+     '            "0b6c9515afb195fac59601696ba0a7907a0b217ccf720b43148427ccf64343e7";',
+     '    private static final String OFFICIAL_MICROG_SIGNING_CERT_SHA256 =\n'
+     '            "8a7911685a9d501ea5ba108635a8081da37054869e6ddf92ffff9758335a33ea"; // G MicroG signing cert'),
+    ("patches/src/main/resources/addresources/values/shared/strings.xml",
+     'Tap to uninstall it, then reopen this app and install MicroG RE"',
+     'Tap to uninstall it, then reopen this app and install G MicroG"'),
+]
+
+
+def _apply_edits(root, edits, label):
+    root = Path(root)
+    for rel, old, new in edits:
+        path = root / rel
+        if not path.is_file():
+            print(f"STOP: file {label} tidak ada: {rel}", file=sys.stderr)
+            return 2
+        text = path.read_text()
+        if new in text:
+            if text.count(new) != 1:
+                print(f"STOP: delta {label} dobel di {rel}. Konflik — sync dibatalkan.",
+                      file=sys.stderr)
+                return 2
+            print(f"sudah {label}: {rel} ({new[:48]}...)")
+            continue
+        if text.count(old) != 1:
+            print(
+                f"STOP: pola upstream berubah di {rel} "
+                f"(pola ditemukan {text.count(old)}x). "
+                f"Konflik delta {label} — sync dibatalkan, tidak ditimpa diam-diam.",
+                file=sys.stderr,
+            )
+            return 2
+        path.write_text(text.replace(old, new, 1))
+        print(f"{label} diterapkan: {rel}")
+    return 0
+
+
+def apply_gmicrog_vendor(root):
+    rc = _apply_edits(root, MICROG_EDITS, "vendor G MicroG")
+    if rc != 0:
+        return rc
+    # The package-name fixer test encodes the vendor prefix in every
+    # expectation; rewrite its literals wholesale (idempotent).
+    test = Path(root) / FIX_PKG_TEST
+    if test.is_file():
+        text = test.read_text()
+        new = text.replace('"app.morphe.', '"app.gtube.')
+        if new != text:
+            test.write_text(new)
+            print(f"vendor G MicroG diterapkan: {FIX_PKG_TEST}")
+    return verify_gmicrog_vendor(root)
+
+
+def verify_gmicrog_vendor(root):
+    root = Path(root)
+    for rel, _old, new in MICROG_EDITS:
+        if (root / rel).read_text().count(new) != 1:
+            print(f"STOP: vendor G MicroG tidak terverifikasi di {rel}", file=sys.stderr)
+            return 2
+    test = root / FIX_PKG_TEST
+    if test.is_file() and '"app.morphe.' in test.read_text():
+        print(f"STOP: vendor G MicroG tidak terverifikasi di {FIX_PKG_TEST}", file=sys.stderr)
+        return 2
+    print("OK: vendor G MicroG terverifikasi (app.gtube.android.gms, account type app.gtube, PoTokens lokal)")
+    return 0
+
+
 EXPECTED_MANIFEST = {
     "Name": "G Tube Patches",
     "Description": "Patches for G Tube (fork of Morphe Patches)",
@@ -573,6 +736,10 @@ def main(argv):
         return apply_gtube_branding(args[0])
     if cmd == "verify-gtube-branding" and len(args) == 1:
         return verify_gtube_branding(args[0])
+    if cmd == "apply-gmicrog-vendor" and len(args) == 1:
+        return apply_gmicrog_vendor(args[0])
+    if cmd == "verify-gmicrog-vendor" and len(args) == 1:
+        return verify_gmicrog_vendor(args[0])
     if cmd == "bump-version" and len(args) == 1:
         return bump_version(*args)
     if cmd == "verify-bundle-manifest" and len(args) == 2:

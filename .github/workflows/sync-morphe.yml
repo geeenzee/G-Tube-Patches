@@ -118,6 +118,7 @@ jobs:
           # Our delta; fails loudly on upstream shape change/conflict.
           python3 .github/scripts/gtube_sync.py apply-sponsorblock-off .
           python3 .github/scripts/gtube_sync.py apply-gtube-branding .
+          python3 .github/scripts/gtube_sync.py apply-gmicrog-vendor .
           NEW_VERSION=$(python3 .github/scripts/gtube_sync.py bump-version /tmp/gtube-gradle.properties)
           sed -i "s/^version = .*/version = ${NEW_VERSION}/" gradle.properties
           grep '^version' gradle.properties
@@ -150,6 +151,7 @@ jobs:
           # Re-verify our delta survived the build inputs untouched.
           python3 .github/scripts/gtube_sync.py verify-sponsorblock-off .
           python3 .github/scripts/gtube_sync.py verify-gtube-branding .
+          python3 .github/scripts/gtube_sync.py verify-gmicrog-vendor .
 
       - name: Prepare draft assets
         if: steps.check.outputs.changed == 'true'
