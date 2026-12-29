@@ -1049,7 +1049,7 @@ public class MicroGSupportPatch {
     private static String getGmsCoreDownload() {
         //noinspection SwitchStatementWithTooFewBranches
         return switch (getGmsCoreVendorGroupId()) {
-            case "app.gtube" -> "https://github.com/geeenzee/G-Tube-Patches"; // G MicroG download page
+            case "app.gtube" -> "https://github.com/geeenzee/G-Tube/releases/download/g-microg-8.0.1/G-MicroG-8.0.1.apk"; // G MicroG download
             default -> getGmsCoreVendorGroupId() + ".android.gms";
         };
     }

@@ -562,7 +562,7 @@ MICROG_EDITS = [
      '"\\"MicroG support\\" adds \\"app.gtube.\\" to the start if the name does not have it, " +'),
     (EXT_GMS,
      '            case "app.morphe" -> "https://morphe.software/microg";',
-     '            case "app.gtube" -> "https://github.com/geeenzee/G-Tube-Patches"; // G MicroG download page'),
+     '            case "app.gtube" -> "https://github.com/geeenzee/G-Tube/releases/download/g-microg-8.0.1/G-MicroG-8.0.1.apk"; // G MicroG download'),
     (EXT_GMS,
      '        return "app.morphe"; // Modified during patching.',
      '        return "app.gtube"; // Modified during patching. G Tube pairs with G MicroG.'),
